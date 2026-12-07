@@ -9,9 +9,9 @@ import { sectorFr, countryFr } from "./labels";
  *
  * Every line is ASSEMBLED FROM FIELDS, never translated prose, which is what
  * makes a French version possible at all across the whole index. The long
- * `use_case` paragraph stays in the language of its sources (English); this
- * block is the part that answers "who runs what, how autonomously, on what
- * evidence", and it answers it in the reader's language.
+ * `use_case` paragraph carries its own French in the store (`use_case_fr`);
+ * this block is the part that answers "who runs what, how autonomously, on
+ * what evidence", and it answers it in the reader's language.
  *
  * Nothing here is new information: it is the fiche's own data, said plainly.
  * If a field is missing the line is dropped rather than padded.

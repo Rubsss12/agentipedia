@@ -67,8 +67,8 @@ export function faq(count: number, sectors: number, countries: number): Qa[] {
     {
       qEn: "Are the entries written in French?",
       qFr: "Les fiches sont-elles rédigées en français ?",
-      aEn: "The interface, the key-facts block and the CODA™ score card are bilingual. The description of what each agent does stays in English, the language of the sources it quotes, so nothing is lost or softened in translation.",
-      aFr: "L'interface, le bloc « ce qu'il faut retenir » et la score card CODA™ sont bilingues. La description de ce que fait l'agent reste en anglais, la langue des sources qu'elle cite, pour que rien ne soit perdu ou adouci par la traduction.",
+      aEn: "Yes. The interface, the description of what each agent does, the key-facts block, the CODA™ score card, the reported outcomes and the reason behind every confidence score all read in both languages. Only the sources keep their own language: a title and a publisher are quoted as published, so the path back to the evidence is never softened by translation.",
+      aFr: "Oui. L'interface, la description de ce que fait l'agent, le bloc « ce qu'il faut retenir », la score card CODA™, les résultats rapportés et la raison de chaque score de confiance se lisent dans les deux langues. Seules les sources gardent leur langue : un titre et un éditeur sont cités tels que publiés, pour que le chemin vers la preuve ne soit jamais adouci par la traduction.",
     },
     {
       qEn: "How can a company be added to the index?",

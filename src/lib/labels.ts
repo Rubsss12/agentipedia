@@ -1,8 +1,9 @@
 // French labels for the taxonomies that live in the data as English strings.
-// The fiches themselves stay in English (they quote English-language sources),
-// but everything the site *derives* from the data (the takeaway block, the
-// figures page) reads in the language the visitor picked. That matters for
-// discovery: the audience for this index searches in French.
+// The prose of a fiche now carries its own French in the store (use_case_fr,
+// confidence_reason_fr, department_fr…), and everything the site *derives*
+// from the data (the takeaway block, the figures page) reads in the language
+// the visitor picked. Only the sources stay in their own language. That
+// matters for discovery: the audience for this index searches in French.
 //
 // A sector or region absent from these maps falls back to its English string
 // rather than throwing, so adding a taxonomy value never breaks a page.

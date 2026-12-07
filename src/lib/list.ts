@@ -33,6 +33,7 @@ export interface ListEntry {
   solution_named?: boolean;
   vendor: string;
   use_case: string;
+  use_case_fr?: string;
   department: string;
   industry: string;
   deployment_stage: Entry["deployment_stage"];
@@ -55,6 +56,7 @@ export function toListEntry(e: Entry): ListEntry {
     ...(e.solution_named === false ? { solution_named: false as const } : {}),
     vendor: e.vendor,
     use_case: e.use_case,
+    ...(e.use_case_fr ? { use_case_fr: e.use_case_fr } : {}),
     department: e.department,
     industry: e.industry,
     deployment_stage: e.deployment_stage,

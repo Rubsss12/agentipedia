@@ -86,7 +86,7 @@ const STR = {
     az: "Company A to Z", newest: "Most recent proof first", conf: "Confidence first", proof: "Made public",
     of: "of", deployments: "deployments", reset: "Reset all filters",
     showMore: "Show more", showAll: "Show all", showing: "Showing",
-    dataNote: "Entry records are written in English.",
+    dataNote: "Sources are quoted in their own language.",
     fn: "Function", allFns: "All functions", withResult: "With quantified results",
     more: "More filters", less: "Fewer filters",
   },
@@ -105,7 +105,7 @@ const STR = {
     az: "Entreprise A à Z", newest: "Preuves les plus récentes", conf: "Confiance d'abord", proof: "Rendu public en",
     of: "sur", deployments: "déploiements", reset: "Réinitialiser les filtres",
     showMore: "Voir plus", showAll: "Tout afficher", showing: "Affichage",
-    dataNote: "Les fiches sont rédigées en anglais.",
+    dataNote: "Les sources citées restent dans leur langue.",
     fn: "Fonction", allFns: "Toutes les fonctions", withResult: "Avec résultat chiffré",
     more: "Plus de filtres", less: "Moins de filtres",
   },
@@ -135,7 +135,7 @@ function matches(e: ListEntry, f: Filters): boolean {
   if (f.confidence === "independent" && e.sources.every((s) => MARKETING.has(s.source_type)))
     return false;
   if (f.q) {
-    const hay = [e.company, e.solution_name, e.vendor, e.use_case, e.company_country, e.industry, e.sector, sectorFr(e.sector)]
+    const hay = [e.company, e.solution_name, e.vendor, e.use_case, e.use_case_fr, e.company_country, e.industry, e.sector, sectorFr(e.sector)]
       .join(" ")
       .toLowerCase();
     if (!hay.includes(f.q.toLowerCase())) return false;
@@ -516,7 +516,7 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
                   </span>
                 </div>
                 <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-soft">
-                  {e.use_case}
+                  <Bi en={e.use_case} fr={e.use_case_fr || e.use_case} />
                 </p>
                 <div className="mt-4 flex flex-wrap items-center gap-2">
                   {e.coda && <CodaBadge coda={e.coda} />}

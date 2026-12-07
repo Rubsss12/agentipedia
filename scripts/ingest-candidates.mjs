@@ -61,6 +61,7 @@ function shapeCandidate(rawIn) {
     solution_name: normalizeName(raw.solution_name),
     vendor: normalizeName(raw.vendor ?? ""),
     use_case: normalizeName(raw.use_case),
+    use_case_fr: normalizeName(raw.use_case_fr ?? ""),
     department: normalizeName(raw.department ?? ""),
     department_fr: normalizeName(raw.department_fr ?? ""),
     industry: normalizeName(raw.industry ?? ""),

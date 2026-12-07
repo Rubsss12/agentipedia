@@ -124,7 +124,7 @@ if (!fresh.length) {
       const q = e.coda ? QUADRANT[codaQuadrant(e.coda)] : null;
       const badge = d ? ` · N${d} ${EN ? q.en : q.fr}` : "";
       lines.push(`${e.company}, ${e.solution_name} (${countryLabel(e.company_country)})${badge}`);
-      lines.push(oneSentence(e.use_case));
+      lines.push(oneSentence(EN ? e.use_case : e.use_case_fr || e.use_case));
       const outcome = e.reported_outcomes?.[0];
       // The store holds both languages for an outcome, so the French digest
       // quotes the French metric and value rather than the English ones.

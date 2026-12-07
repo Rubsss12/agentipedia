@@ -61,7 +61,7 @@ ${sectors.map((s) => `- [${s.name}](${SITE_URL}/sector/${sectorSlug(s.name)}/): 
 
 ## Entries
 
-Every deployment has its own page at ${SITE_URL}/entry/{id}/ carrying a "Key facts" block in English and French, a CODA(TM) score card, the reported outcomes and the full source list. The complete list of URLs is in ${SITE_URL}/sitemap.xml.
+Every deployment has its own page at ${SITE_URL}/entry/{id}/ carrying what the agent does and a "Key facts" block in English and French, a CODA(TM) score card, the reported outcomes and the full source list. The complete list of URLs is in ${SITE_URL}/sitemap.xml.
 
 ## Citation
 

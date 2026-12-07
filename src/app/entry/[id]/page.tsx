@@ -177,8 +177,9 @@ export default async function EntryPage({ params }: Props) {
         <h2 className="kicker text-[#c4157a]">
           <Bi en="What the agent does" fr="Ce que fait l'agent" />
         </h2>
-        <p className="mt-2 text-lg leading-relaxed text-ink">{entry.use_case}</p>
-        <p className="lang-fr mt-1 text-xs text-muted">Fiche rédigée en anglais.</p>
+        <p className="mt-2 text-lg leading-relaxed text-ink">
+          <Bi en={entry.use_case} fr={entry.use_case_fr || entry.use_case} />
+        </p>
       </section>
 
       {/* Key facts next: the block a reader, or a model, can lift whole,

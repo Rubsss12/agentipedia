@@ -53,6 +53,16 @@ export interface Entry {
   solution_named?: boolean;
   vendor: string;
   use_case: string;
+  /**
+   * The same description, in French. The use_case is the longest prose on a
+   * fiche, read out again on the Explorer cards and in the weekly digest, so
+   * leaving it in English put an English paragraph at the top of every fiche
+   * a French reader opened. Like department_fr and the outcomes, its French
+   * lives in the store rather than in a map, because the curation engine
+   * writes new prose on nearly every run. A fiche without it falls back to
+   * the English; engine/validate.mjs requires it on every engine entry.
+   */
+  use_case_fr?: string;
   department: string;
   /**
    * The department and the industry in French. Both fields are free text

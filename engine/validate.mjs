@@ -424,6 +424,38 @@ for (const e of [...store.entries, ...manual]) {
   }
 }
 
+// The use_case is the longest prose on a fiche, shown again on the Explorer
+// cards and in the weekly digest, and it was stored in English only: a French
+// reader opened 676 fiches whose first paragraph was English. The French is
+// now a store field, so it is checked like the rest: same numbers in either
+// notation, reads as French, is not the English copied across, and carries an
+// accent once it is long enough that accent-free French does not happen.
+// Hand-added cases are exempt, as above: their form is French already.
+for (const e of store.entries) {
+  const en = (e.use_case || "").trim();
+  if (!en) continue;
+  const fr = (e.use_case_fr || "").trim();
+  if (!fr) {
+    failures++;
+    console.error(`\u2717 ${e.id}: use_case has no use_case_fr, so a French reader is shown the English paragraph`);
+    continue;
+  }
+  if (outcomeNums(en) !== outcomeNums(fr)) {
+    failures++;
+    console.error(
+      `\u2717 ${e.id}: use_case_fr does not carry the same numbers as the English (EN [${outcomeNums(en)}] FR [${outcomeNums(fr)}])`,
+    );
+  }
+  if (fr === en || !FRENCH_WORD.test(fr)) {
+    failures++;
+    console.error(`\u2717 ${e.id}: use_case_fr does not read as French`);
+  }
+  if (fr.length >= 120 && !ACCENT.test(fr)) {
+    failures++;
+    console.error(`\u2717 ${e.id}: use_case_fr is a paragraph of French with no accented character in it`);
+  }
+}
+
 const n = store.entries.length + manual.length;
 if (failures) {
   console.error(`validate: ${failures} problem(s) in ${n} entries`);
