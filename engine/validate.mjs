@@ -206,28 +206,18 @@ if (fnBody(schemaSrc, "isAnonymizedByArticle") !== fnBody(worker, "isAnonymizedB
 }
 
 // French prose of a paragraph's length always carries an accent. 292 fiches
-// written in August and November 2026 carry none: "l'infirmiere dispense le
-// soin", "modelisation geologique". No code strips them, so this is a content
-// debt rather than a live defect, and repairing it means rewriting 292
+// written in August and November 2026 carried none: "l'infirmiere dispense le
+// soin", "modelisation geologique". No code strips them, so it was a content
+// debt rather than a live defect, and repairing it meant rewriting 292
 // paragraphs by hand, not running a script: "a" is both a and à, "des" is
-// both des and dès. The count is reported on every run so the debt stays
-// visible, and any fiche entering the index from CUTOFF on has to be correct.
+// both des and dès. They were rewritten on 2026-12-07, so the test is now
+// absolute: a proof line with no accented character is not French.
 const ACCENT = /[éèêëàâäîïôöùûüçœÉÈÊÀÇŒ]/;
-const ACCENT_CUTOFF = "2026-12-07";
-const unaccented = [...store.entries, ...manual].filter(
-  (e) => e.coda?.basis_fr && !ACCENT.test(e.coda.basis_fr),
-);
-for (const e of unaccented) {
-  if ((e.first_seen_date ?? "") >= ACCENT_CUTOFF) {
+for (const e of [...store.entries, ...manual]) {
+  if (e.coda?.basis_fr && !ACCENT.test(e.coda.basis_fr)) {
     failures++;
     console.error(`✗ ${e.id}: coda.basis_fr has no accented character, so it is not written in French`);
   }
-}
-const legacyUnaccented = unaccented.filter((e) => (e.first_seen_date ?? "") < ACCENT_CUTOFF).length;
-if (legacyUnaccented) {
-  console.warn(
-    `! ${legacyUnaccented} fiches carry a French proof line with no accent at all (known debt, predates ${ACCENT_CUTOFF})`,
-  );
 }
 
 const n = store.entries.length + manual.length;
