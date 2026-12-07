@@ -201,8 +201,8 @@ export default async function EntryPage({ params }: Props) {
 
       <section className="mt-8 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
         <Fact label={<Bi en="Sector" fr="Secteur" />} value={<Bi en={entry.sector} fr={sectorFr(entry.sector)} />} />
-        <Fact label={<Bi en="Industry" fr="Industrie" />} value={entry.industry} />
-        <Fact label={<Bi en="Department" fr="Département" />} value={entry.department} />
+        <Fact label={<Bi en="Industry" fr="Industrie" />} value={entry.industry ? <Bi en={entry.industry} fr={entry.industry_fr || entry.industry} /> : ""} />
+        <Fact label={<Bi en="Department" fr="Département" />} value={entry.department ? <Bi en={entry.department} fr={entry.department_fr || entry.department} /> : ""} />
         <Fact label={<Bi en="Vendor" fr="Éditeur" />} value={entry.vendor} />
         <Fact label={<Bi en="Country" fr="Pays" />} value={entry.company_country ? <Bi en={entry.company_country} fr={countryFr(entry.company_country)} /> : ""} />
         <Fact label={<Bi en="Region" fr="Région" />} value={entry.region ? <Bi en={entry.region} fr={regionFr(entry.region)} /> : ""} />

@@ -109,3 +109,30 @@ export const COUNTRY_FR: Record<string, string> = {
 export const sectorFr = (s: string) => SECTOR_FR[s] ?? s;
 export const regionFr = (s: string) => REGION_FR[s] ?? s;
 export const countryFr = (s: string) => COUNTRY_FR[s] ?? s;
+
+// Department and industry are free text, written in English by the curation
+// engine, and both are shown on a fiche. Their French lives in the store
+// (department_fr, industry_fr) rather than in a map here, because the engine
+// invents new values on nearly every run and no table could keep up.
+//
+// These are the terms whose French is the English, letter for letter:
+// words French borrowed whole, and the proper name of a business unit.
+// engine/validate.mjs refuses a French label identical to its English one
+// unless it is in this list, which is what stops a value from quietly
+// shipping untranslated.
+export const SAME_IN_BOTH: string[] = [
+  "Architecture",
+  "Aviation",
+  "Bancassurance",
+  "Coaching",
+  "Construction",
+  "Design",
+  "Distribution",
+  "E-commerce",
+  "Finance",
+  "Fintech",
+  "Hitachi Digital Services",
+  "Maintenance",
+  "Marketing",
+  "Streaming",
+];

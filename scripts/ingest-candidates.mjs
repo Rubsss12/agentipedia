@@ -62,7 +62,9 @@ function shapeCandidate(rawIn) {
     vendor: normalizeName(raw.vendor ?? ""),
     use_case: normalizeName(raw.use_case),
     department: normalizeName(raw.department ?? ""),
+    department_fr: normalizeName(raw.department_fr ?? ""),
     industry: normalizeName(raw.industry ?? ""),
+    industry_fr: normalizeName(raw.industry_fr ?? ""),
     deployment_stage: raw.deployment_stage ?? "unknown",
     reported_outcomes: Array.isArray(raw.reported_outcomes)
       ? raw.reported_outcomes.map((o) => ({

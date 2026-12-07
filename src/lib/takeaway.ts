@@ -48,7 +48,7 @@ export function takeaways(e: Entry): Takeaway[] {
       `Stage: ${STAGE_LABELS[e.deployment_stage].toLowerCase()}.`,
     fr:
       `${e.company}${country ? ` (${countryFr(country)})` : ""} exploite ${named ? "un agent sans nom public" : e.solution_name}` +
-      `${vendorFr} sur le périmètre ${e.department || e.industry || sectorFr(e.sector)}. ` +
+      `${vendorFr} sur le périmètre ${e.department_fr || e.department || e.industry_fr || e.industry || sectorFr(e.sector)}. ` +
       `Statut : ${STAGE_LABELS_FR[e.deployment_stage].toLowerCase()}.`,
   });
 

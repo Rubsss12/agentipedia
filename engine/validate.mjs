@@ -323,6 +323,41 @@ for (const e of [...store.entries, ...manual]) {
   }
 }
 
+// The department and the industry are free text in English, and both are
+// shown on a fiche: in the facts row, and inside the French takeaway line
+// ("sur le périmètre Customer service", which 482 fiches read like). Their
+// French lives in the store because the engine invents new values on nearly
+// every run, so every engine entry has to carry it. Cases added by hand
+// through /admin are not checked here: they are typed into a French form and
+// fall back to that text in both languages.
+const labelsSrc = fs.readFileSync(path.join(ROOT, "src", "lib", "labels.ts"), "utf8");
+const sameFrom = labelsSrc.indexOf("export const SAME_IN_BOTH");
+const sameInBoth = new Set(
+  [...labelsSrc.slice(sameFrom, labelsSrc.indexOf("];", sameFrom)).matchAll(/"([^"]+)"/g)].map((m) => m[1]),
+);
+if (sameFrom < 0 || sameInBoth.size < 5) {
+  failures++;
+  console.error("\u2717 src/lib/labels.ts: SAME_IN_BOTH could not be read, so the label check below is blind");
+}
+for (const e of store.entries) {
+  for (const field of ["department", "industry"]) {
+    const en = (e[field] || "").trim();
+    if (!en) continue;
+    const fr = (e[`${field}_fr`] || "").trim();
+    if (!fr) {
+      failures++;
+      console.error(`\u2717 ${e.id}: ${field} "${en}" has no ${field}_fr, so a French reader is shown English`);
+      continue;
+    }
+    if (fr === en && !sameInBoth.has(en)) {
+      failures++;
+      console.error(
+        `\u2717 ${e.id}: ${field}_fr repeats the English "${en}"; add it to SAME_IN_BOTH in src/lib/labels.ts if that really is the French`,
+      );
+    }
+  }
+}
+
 // French prose of a paragraph's length always carries an accent. 292 fiches
 // written in August and November 2026 carried none: "l'infirmiere dispense le
 // soin", "modelisation geologique". No code strips them, so it was a content

@@ -77,7 +77,9 @@ After searching, reply with ONE fenced \`\`\`json code block containing an array
   "vendor": "…",
   "use_case": "one clear sentence, in your own words, of what the agent does for the company",
   "department": "…",
+  "department_fr": "the same department, in French",
   "industry": "…",
+  "industry_fr": "the same industry, in French",
   "deployment_stage": one of ${JSON.stringify(DEPLOYMENT_STAGES)},
   "reported_outcomes": [{ "metric": "…", "value": "…", "source_type": one of ${JSON.stringify(SOURCE_TYPES)} }],
   "sources": [{ "url": "…", "title": "…", "publisher": "…", "source_type": one of ${JSON.stringify(SOURCE_TYPES)} }],
@@ -168,7 +170,9 @@ function shapeCandidate(raw) {
     vendor: normalizeName(raw.vendor ?? ""),
     use_case: normalizeName(raw.use_case),
     department: normalizeName(raw.department ?? ""),
+    department_fr: normalizeName(raw.department_fr ?? ""),
     industry: normalizeName(raw.industry ?? ""),
+    industry_fr: normalizeName(raw.industry_fr ?? ""),
     deployment_stage: raw.deployment_stage ?? "unknown",
     reported_outcomes: Array.isArray(raw.reported_outcomes)
       ? raw.reported_outcomes.map((o) => ({

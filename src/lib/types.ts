@@ -44,7 +44,16 @@ export interface Entry {
   vendor: string;
   use_case: string;
   department: string;
+  /**
+   * The department and the industry in French. Both fields are free text
+   * written in English by the curation engine, and both are displayed: on the
+   * fiche, and inside the French takeaway line ("sur le périmètre …"). A
+   * fiche without them falls back to the English, which is what hand-added
+   * cases do; engine/validate.mjs requires them on every engine entry.
+   */
+  department_fr?: string;
   industry: string;
+  industry_fr?: string;
   deployment_stage: DeploymentStage;
   /**
    * CODA score (HUB Institute matrix): observed autonomy N1-N4, documented
