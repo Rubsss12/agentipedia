@@ -271,11 +271,11 @@ export default async function EntryPage({ params }: Props) {
         <h2 className="text-xl font-black uppercase tracking-tight">
           <Bi en="Confidence:" fr="Confiance :" /> {confidencePercent(entry.confidence)}
         </h2>
-        {/* Part of this paragraph is written by code, and the generators do
-            not all write in the same language: it is paired back into both
-            rather than shown raw. See lib/confidence-reason. */}
+        {/* Curator prose comes from confidence_reason_fr for a French
+            reader; the sentences the generators write are paired into both
+            languages at render time. See lib/confidence-reason. */}
         <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-          <Bi {...confidenceReason(entry.confidence_reason)} />
+          <Bi {...confidenceReason(entry.confidence_reason, entry.confidence_reason_fr)} />
         </p>
         {isVendorSourced(entry) && (
           <p className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-sm font-semibold text-warn">

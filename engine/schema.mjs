@@ -345,13 +345,23 @@ export function onlyMarketingSources(e) {
 // kept at capped confidence rather than thrown away.
 export function applyConfidencePolicy(e) {
   if (typeof e.confidence === "number" && onlyMarketingSources(e) && e.confidence > VENDOR_CONFIDENCE_CAP) {
-    return {
+    const capped = {
       ...e,
       confidence: VENDOR_CONFIDENCE_CAP,
       confidence_reason: normalizeName(
         `${e.confidence_reason ?? ""} Capped at ${VENDOR_CONFIDENCE_CAP}: only vendor marketing sources.`,
       ),
     };
+    // A fiche that carries its own French paragraph gets the note in French
+    // too. The page reads confidence_reason_fr instead of confidence_reason
+    // for a French reader, so a note appended only to the English one would
+    // be invisible to exactly the reader the cap is meant to warn.
+    if (normalizeName(e.confidence_reason_fr ?? "")) {
+      capped.confidence_reason_fr = normalizeName(
+        `${e.confidence_reason_fr} Plafonné à ${String(VENDOR_CONFIDENCE_CAP).replace(".", ",")} : uniquement des sources marketing éditeur.`,
+      );
+    }
+    return capped;
   }
   return e;
 }

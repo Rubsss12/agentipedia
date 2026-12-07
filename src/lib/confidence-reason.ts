@@ -11,9 +11,14 @@
 // Rather than translate the store, the generated fragments are paired here
 // and swapped at render time. A fragment is matched against the stored text,
 // never against a partly translated result, so a paragraph that already mixes
-// the two languages comes out whole in each. Anything not in the table is
-// curator prose and is left exactly as written, in both languages: this
-// renders what the field says, it does not translate it.
+// the two languages comes out whole in each.
+//
+// Curator prose is not translated here: it is translated in the store. The
+// 546 fiches whose paragraph is HUB Institute analysis rather than a
+// generated sentence carry a confidence_reason_fr, written by hand, and the
+// French side reads that field instead. A fiche without one falls back to the
+// English text in both languages, which is what the 130 wholly generated
+// fiches need and all this file ever has to do for them.
 //
 // engine/validate.mjs checks that every sentence the generators can write is
 // in this table, so adding one there without pairing it here fails the build.
@@ -58,12 +63,17 @@ export const GENERATED_FRAGMENTS: BilingualText[] = [
 ];
 
 /**
- * The stored confidence paragraph, with every generated sentence said in the
- * reader's language. Curator prose is returned unchanged in both.
+ * The stored confidence paragraph in both languages: `raw` is
+ * `confidence_reason`, `rawFr` the fiche's `confidence_reason_fr` when it has
+ * one. Every generated sentence comes out in the reader's language; curator
+ * prose comes from whichever field that language has.
  */
-export function confidenceReason(raw: string): BilingualText {
+export function confidenceReason(raw: string, rawFr?: string): BilingualText {
   let en = raw;
-  let fr = raw;
+  // Without a French paragraph the English text stands in for it, so a fiche
+  // whose reason is wholly generated still reads whole in French once the
+  // fragments below are swapped.
+  let fr = rawFr?.trim() ? rawFr : raw;
   // French to English reads the stored text, never the partly rewritten
   // result, so a sentence cannot be translated twice or translated back.
   for (const f of GENERATED_FRAGMENTS) {
@@ -73,7 +83,9 @@ export function confidenceReason(raw: string): BilingualText {
   // worker write the same English sentence two different ways in French: the
   // first pair listed wins, and once it has been swapped the second no longer
   // matches. French fragments never contain an English sentence, so no
-  // replacement here can trigger another.
+  // replacement here can trigger another. This pass also covers a generated
+  // sentence appended to confidence_reason_fr in English, which is how the
+  // marketing cap reaches a French paragraph.
   for (const f of GENERATED_FRAGMENTS) {
     if (fr.includes(f.en)) fr = fr.replace(f.en, f.fr);
   }

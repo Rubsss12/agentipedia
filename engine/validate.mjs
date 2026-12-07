@@ -249,12 +249,77 @@ generated.push([
   "engine/schema.mjs",
   probe.confidence_reason.replace("@@SENTINEL@@", "").trim(),
 ]);
+// Capping a fiche that carries a French paragraph appends the note there too,
+// in French, so that sentence has to be in the table as well.
+const probeFr = applyConfidencePolicy({
+  confidence: 1,
+  confidence_reason: "@@SENTINEL@@",
+  confidence_reason_fr: "@@SENTINEL@@",
+  sources: [{ source_type: MARKETING_SOURCE_TYPES[0] }],
+});
+generated.push([
+  "engine/schema.mjs",
+  probeFr.confidence_reason_fr.replace("@@SENTINEL@@", "").trim(),
+]);
 for (const [file, sentence] of generated) {
   if (!reasonTable.includes(sentence)) {
     failures++;
     console.error(
       `\u2717 ${file} writes a confidence_reason sentence that src/lib/confidence-reason.ts cannot pair:\n    ${sentence}`,
     );
+  }
+}
+
+// The French half of the confidence paragraph. 546 fiches carry curator prose
+// there, which no fragment table can translate, so the French is written by
+// hand into confidence_reason_fr and the page reads that field for a French
+// reader. Three things are checked, because a paragraph that silently falls
+// back to English is exactly the defect this field was added to fix.
+//
+//   1. a fiche whose paragraph is more than the sentences the generators
+//      write must carry a French one;
+//   2. the French must say the same numbers as the English, in either
+//      notation, which catches a figure dropped or drifted in translation;
+//   3. the French must read as French and not as a copy of the English.
+const fragments = [...reasonTable.matchAll(/^\s+(?:en|fr): "([^"]+)",$/gm)].map((m) => m[1]);
+if (fragments.length < 10) {
+  failures++;
+  console.error(
+    `\u2717 src/lib/confidence-reason.ts: only ${fragments.length} fragment strings found, so the French check below cannot tell generated prose from curator prose`,
+  );
+}
+// A comma or point joins digits only between them ("20,000", "4.6"), a space
+// only before exactly three ("20 000"), so "Apr 17, 2025" is two numbers in
+// both languages and 0.5 matches 0,5.
+const reasonNums = (t) =>
+  (t.match(/\d+(?:[.,]\d+|[\u00a0 ]\d{3})*/g) || [])
+    .map((n) => n.replace(/[.,\u00a0 ]/g, ""))
+    .sort()
+    .join("|");
+const FRENCH_WORD =
+  /\b(le|la|les|un|une|des|du|de|est|sont|par|pour|dans|avec|sur|aux|et|ou|qui|que|ne|pas|plus|son|ses|cette|leur|sans|donc|chiffres?|presse|entreprise|source|sources)\b/i;
+for (const e of [...store.entries, ...manual]) {
+  const en = e.confidence_reason || "";
+  const fr = (e.confidence_reason_fr || "").trim();
+  let prose = en;
+  for (const f of fragments) prose = prose.split(f).join(" ");
+  if (prose.replace(/[\s.,;:()]/g, "") && !fr) {
+    failures++;
+    console.error(
+      `\u2717 ${e.id}: confidence_reason is curator prose with no confidence_reason_fr, so a French reader is shown English`,
+    );
+    continue;
+  }
+  if (!fr) continue;
+  if (reasonNums(en) !== reasonNums(fr)) {
+    failures++;
+    console.error(
+      `\u2717 ${e.id}: confidence_reason_fr says different numbers than the English (EN [${reasonNums(en)}] FR [${reasonNums(fr)}])`,
+    );
+  }
+  if (fr === en.trim() || !FRENCH_WORD.test(fr)) {
+    failures++;
+    console.error(`\u2717 ${e.id}: confidence_reason_fr does not read as French`);
   }
 }
 

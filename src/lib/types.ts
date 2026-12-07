@@ -64,6 +64,13 @@ export interface Entry {
   confidence: number;
   confidence_reason: string;
   /**
+   * The confidence paragraph in French, for the 546 fiches whose reason is
+   * curator prose rather than a sentence written by code. Absent on a fiche
+   * whose paragraph is wholly generated: src/lib/confidence-reason.ts pairs
+   * those sentences into both languages on its own.
+   */
+  confidence_reason_fr?: string;
+  /**
    * How the entry entered the index. Absent (or "engine") means the curation
    * engine found it on the live web; "manual" means the HUB Institute team
    * added it by hand via `npm run add-case`, shown with a badge on the fiche.
