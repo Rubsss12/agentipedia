@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <style>
   :root {
     /* brand hexes, sampled from the HUBFORUM Paris "Lead the Next" site
@@ -357,7 +358,6 @@
   .modal .badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
   .modal h4 { margin:24px 0 0; text-transform:uppercase; letter-spacing:.03em; font-size:.72rem; color:var(--text-muted); }
   .modal .use { margin:8px 0 0; font-size:1.05rem; color:var(--text-soft); }
-  .modal .datanote { margin:6px 0 0; font-size:.74rem; color:var(--text-muted); }
   .facts { display:grid; gap:10px; grid-template-columns:repeat(3,1fr); margin-top:12px; }
   @media (max-width:620px){ .facts { grid-template-columns:repeat(2,1fr); } }
   .facts .f { background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:11px 13px; }
@@ -824,10 +824,37 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       d.toLocaleTimeString(loc,{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC"; }
     return bi(esc(one("en-GB")),esc(one("fr-FR"))); }
 
+  /* The confidence paragraph is part curator prose, part sentences written by
+     code: scripts/add-case.mjs and the /admin worker open a hand-added fiche
+     in French, the engine appends its marketing cap in English. Rendering the
+     field raw showed French to an English reader on 130 fiches. Same pairs as
+     src/lib/confidence-reason.ts, swapped the same way in both directions:
+     each side is matched against the stored text, never against a partly
+     rewritten result, so a sentence is never translated twice. */
+  var CR_PAIRS=[
+    ["Added by hand by the HUB Institute team, on the basis of the sources cited.",
+     "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."],
+    ["Added by hand by the HUB Institute team, on the basis of the sources cited.",
+     "Ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."],
+    ["Added by hand by the HUB Institute team; vendor marketing sources only, confidence capped.",
+     "Ajoutée à la main par l'équipe HUB Institute ; sources marketing uniquement, confiance plafonnée."],
+    ["Client-sourced: shared with HUB Institute by the company, with no public source to date.",
+     "Source client : transmis au HUB Institute par l'entreprise, sans source publique à ce jour."],
+    ["Capped at 0.5: only vendor marketing sources.",
+     "Plafonné à 0,5 : uniquement des sources marketing éditeur."],
+    ["The article is signed as branded content, so it is recorded as company-supplied material rather than independent reporting.",
+     "L'article est signé comme contenu de marque, il est donc enregistré comme matériel fourni par l'entreprise plutôt que comme un travail de presse indépendant."]
+  ];
+  function confReason(e){
+    var raw=e.confidence_reason||"", en=raw, fr=(e.confidence_reason_fr||"").trim()||raw;
+    CR_PAIRS.forEach(function(p){ if(raw.indexOf(p[1])>=0) en=en.replace(p[1],p[0]); });
+    CR_PAIRS.forEach(function(p){ if(fr.indexOf(p[0])>=0) fr=fr.replace(p[0],p[1]); });
+    return {en:en.trim(),fr:fr.trim()}; }
   function confBadge(e){ var v=vendorSourced(e), c=e.confidence;
     var cls=v?"b-vendor":(c>=0.7?"b-confirmed":"b-reported");
     var lab=v?bi("Vendor-sourced","Source éditeur"):(c>=0.7?bi("Confirmed","Confirmé"):bi("Reported","Rapporté"));
-    return '<span class="badge '+cls+'" title="'+esc(e.confidence_reason)+'">'+lab+"<span>· "+pct(c)+"</span></span>"; }
+    var cr=confReason(e);
+    return '<span class="badge '+cls+'" title="'+esc(lang==="fr"?cr.fr:cr.en)+'">'+lab+"<span>· "+pct(c)+"</span></span>"; }
   function unnamedBadge(e){ return e.solution_named===false
     ? '<span class="badge b-unnamed">'+bi("Unnamed agent","Agent sans nom")+"</span>" : ""; }
   function stageBadge(s){ return '<span class="badge '+(STAGECLS[s]||"b-unknown")+'">'+bi(esc(STAGE_EN[s]||s),esc(STAGE_FR[s]||s))+"</span>"; }
@@ -937,7 +964,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     if(els.confidence.value==="medium" && e.confidence<0.5) return false;
     if(els.confidence.value==="independent" && e.sources.every(function(s){return MKT[s.source_type];})) return false;
     var q=els.q.value.trim().toLowerCase();
-    if(q){ var hay=[e.company,e.solution_name,e.vendor,e.use_case,e.company_country,e.industry,e.sector].join(" ").toLowerCase();
+    if(q){ var hay=[e.company,e.solution_name,e.vendor,e.use_case,e.use_case_fr||"",e.company_country,e.industry,e.industry_fr||"",e.sector].join(" ").toLowerCase();
       if(hay.indexOf(q)<0) return false; }
     return true;
   }
@@ -976,7 +1003,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       '<div class="top"><div><div class="company">'+esc(e.company)+"</div>"+
       '<div class="sol">'+esc(e.solution_name)+vend+"</div></div>"+
       '<span class="tr">'+miniMap(e.coda)+'<span class="chip region">'+esc(e.region)+"</span></span></div>"+
-      '<p class="use">'+esc(e.use_case)+"</p>"+
+      '<p class="use">'+bi(esc(e.use_case),esc(e.use_case_fr||e.use_case))+"</p>"+
       '<div class="meta">'+codaBadge(e)+unnamedBadge(e)+stageBadge(e.deployment_stage)+confBadge(e)+
       '<span class="srcs">'+e.sources.length+" source"+(e.sources.length>1?"s":"")+(e.sources[0]?" · "+esc(host(e.sources[0].url)):"")+"</span></div>"+
       "</button></li>";
@@ -1209,7 +1236,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     var vend=(e.vendor && e.vendor!==e.solution_name)?' <span class="vendor">· '+bi("vendor:","éditeur :")+" "+esc(e.vendor)+"</span>":"";
     var out = e.reported_outcomes.length ? e.reported_outcomes.map(function(o){
       var claimed = MKT[o.source_type];
-      return '<div class="o"><div><div class="metric">'+esc(o.metric)+'</div><div class="value">'+esc(o.value)+'</div></div>'+
+      return '<div class="o"><div><div class="metric">'+bi(esc(o.metric),esc(o.metric_fr||o.metric))+'</div><div class="value">'+bi(esc(o.value),esc(o.value_fr||o.value))+'</div></div>'+
         '<div style="text-align:right">'+stype(o.source_type)+'<div class="note">'+
         (claimed?bi("claimed, not independently confirmed","déclaré, non confirmé indépendamment")
           :bi("as reported by this source type","tel que rapporté par ce type de source"))+"</div></div></div>";
@@ -1233,17 +1260,16 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       (e.solution_named===false?'<p style="margin:10px 0 0;background:#fdeadf;color:#b5451f;border-radius:10px;padding:8px 12px;font-size:.82rem;font-weight:700">'+
         bi("The deployment is verified by non-marketing sources, but the agent has no public product name. The descriptor above is ours; nothing is guessed.",
            "Le déploiement est vérifié par des sources non marketing, mais l'agent n'a pas de nom public. Le descriptif ci-dessus est le nôtre ; rien n'est deviné.")+"</p>":"")+
-      "<h4>"+bi("What the agent does","Ce que fait l'agent")+"</h4><p class=\"use\">"+esc(e.use_case)+"</p>"+
-      '<p class="datanote lang-fr">Fiche rédigée en anglais.</p>'+
-      '<div class="facts">'+fact(bi("Sector","Secteur"),e.sector)+fact(bi("Industry","Industrie"),e.industry)+
-        fact(bi("Department","Département"),e.department)+fact(bi("Vendor","Éditeur"),e.vendor)+
+      "<h4>"+bi("What the agent does","Ce que fait l'agent")+"</h4><p class=\"use\">"+bi(esc(e.use_case),esc(e.use_case_fr||e.use_case))+"</p>"+
+      '<div class="facts">'+fact(bi("Sector","Secteur"),e.sector)+fact(bi("Industry","Industrie"),e.industry,e.industry?bi(esc(e.industry),esc(e.industry_fr||e.industry)):null)+
+        fact(bi("Department","Département"),e.department,e.department?bi(esc(e.department),esc(e.department_fr||e.department)):null)+fact(bi("Vendor","Éditeur"),e.vendor)+
         fact(bi("Country","Pays"),e.company_country)+fact(bi("Region","Région"),e.region)+
         fact(bi("First catalogued","Ajouté le"),null,fmtDual(e.first_seen_date))+"</div>"+
       scoreCardHtml(e)+
       (function(){ var rg=regimeOf(e); if(!rg) return "";
         return '<div class="conf" style="margin-top:12px"><h4 style="margin:0;color:var(--text)">'+bi("AI regulation context","Cadre réglementaire IA")+"</h4><p><b>"+bi(esc(rg.en),esc(rg.fr))+"</b> · "+bi(esc(rg.nEn),esc(rg.nFr))+" "+bi("Derived from the organization's home country; jurisdictional context, not a compliance assessment.","Déduit du pays de l'organisation ; contexte juridictionnel, pas une évaluation de conformité.")+"</p></div>"; })()+
       "<h4>"+bi("Reported outcomes","Résultats rapportés")+"</h4><div class=\"out\">"+out+"</div>"+
-      '<div class="conf"><h4 style="margin:0;color:var(--text)">'+bi("Confidence: ","Confiance : ")+pct(e.confidence)+"</h4><p>"+esc(e.confidence_reason)+"</p>"+vendNote+"</div>"+
+      '<div class="conf"><h4 style="margin:0;color:var(--text)">'+bi("Confidence: ","Confiance : ")+pct(e.confidence)+"</h4><p>"+(function(){var cr=confReason(e);return bi(esc(cr.en),esc(cr.fr));})()+"</p>"+vendNote+"</div>"+
       "<h4>Sources</h4><div class=\"sources\">"+srcs+"</div>";
     overlay.classList.add("open"); document.getElementById("close").focus();
     openEntryId=id; writeHash();
@@ -1271,12 +1297,12 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       c.font="700 34px "+F;var tw=c.measureText(lab).width,cw=tw+64,ch=74,cyy=y+14;
       c.fillStyle=(qo.color||"#6b2bd9");if(c.roundRect){c.beginPath();c.roundRect(x,cyy,cw,ch,37);c.fill();}else c.fillRect(x,cyy,cw,ch);
       c.fillStyle="#ffffff";c.fillText(lab,x+32,cyy+48);y=cyy+ch+42;}
-    c.fillStyle="#2c313b";c.font="400 40px "+F;_wrap(c,e.use_case,x,y+8,MW,54,4);
+    c.fillStyle="#2c313b";c.font="400 40px "+F;_wrap(c,e.use_case_fr||e.use_case,x,y+8,MW,54,4);
     c.strokeStyle="#e4e7ee";c.lineWidth=2;c.beginPath();c.moveTo(x,H-190);c.lineTo(W-PAD,H-190);c.stroke();
     var by=H-118;
     if(e.reported_outcomes&&e.reported_outcomes.length){var o=e.reported_outcomes[0];
-      c.fillStyle="#6b2bd9";c.font="800 52px "+F;c.fillText(String(o.value),x,by);
-      c.fillStyle="#6b7280";c.font="500 28px "+F;_wrap(c,o.metric,x,by+40,MW*0.6,34,2);}
+      c.fillStyle="#6b2bd9";c.font="800 52px "+F;c.fillText(String(o.value_fr||o.value),x,by);
+      c.fillStyle="#6b7280";c.font="500 28px "+F;_wrap(c,o.metric_fr||o.metric,x,by+40,MW*0.6,34,2);}
     else{c.fillStyle="#9aa3b2";c.font="italic 30px "+F;c.fillText("Aucun résultat chiffré rapporté.",x,by);}
     c.textAlign="right";c.fillStyle="#8b93a3";c.font="600 26px "+F;
     c.fillText("Confiance "+Math.round((e.confidence||0)*100)+"%   ·   "+((e.sources&&e.sources[0])?host(e.sources[0].url):""),W-PAD,by);
