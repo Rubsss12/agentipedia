@@ -38,7 +38,7 @@ ${updated ? `Last updated: ${updated}\n` : ""}
 - Declared at N3 or above: ${f.byLevel[2].n + f.byLevel[3].n} of ${f.scored} scored
 ${f.byLevel.map((r) => `- ${r.labelEn}: ${r.n}`).join("\n")}
 ${f.byQuadrant.map((r) => `- Quadrant ${r.labelEn}: ${r.n}`).join("\n")}
-- Instrumenting 6 or fewer of 10 value-chain links: ${f.byScope[0].n + f.byScope[1].n}
+- Narrow scope, instrumenting fewer than 6 of 10 value-chain links: ${f.narrowScope}
 - Disclosing a measurable outcome: ${f.withOutcomes}
 - Resting on vendor marketing alone: ${f.vendorOnly}
 

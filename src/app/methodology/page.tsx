@@ -4,6 +4,7 @@ import Bi from "@/components/Bi";
 import { OG_IMAGE, PUBLISHER, SITE_URL } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
 import { CODA, CODA_ORDER, LEVELS, type CodaLevel } from "@/lib/coda";
+import { getSectors } from "@/lib/sectors";
 
 export const metadata: Metadata = {
   title: "Methodology",
@@ -75,6 +76,9 @@ const jsonLd = {
 };
 
 export default function MethodologyPage() {
+  // Counted, not written down: a fifteenth sector would have made this page
+  // contradict the sector list it sits next to.
+  const sectorCount = getSectors().length;
   return (
     <main className="mx-auto max-w-3xl px-6 pb-8 pt-12">
       <JsonLd data={jsonLd} />
@@ -152,8 +156,8 @@ export default function MethodologyPage() {
         </ol>
         <p className="mt-4 text-sm leading-relaxed text-ink-soft">
           <Bi
-            en="If either field is missing, generic or unverifiable against a source that was actually opened and read, the candidate is rejected. Accepted entries are filed in exactly one of 14 sectors, so the index can be browsed the way analysts actually look for precedents: by industry."
-            fr="Si l'un des deux champs manque, reste générique ou ne peut pas être vérifié dans une source réellement ouverte et lue, le candidat est rejeté. Les fiches acceptées sont rangées dans un seul des 14 secteurs, pour parcourir l'index comme les analystes cherchent leurs précédents : par industrie."
+            en={`If either field is missing, generic or unverifiable against a source that was actually opened and read, the candidate is rejected. Accepted entries are filed in exactly one of ${sectorCount} sectors, so the index can be browsed the way analysts actually look for precedents: by industry.`}
+            fr={`Si l'un des deux champs manque, reste générique ou ne peut pas être vérifié dans une source réellement ouverte et lue, le candidat est rejeté. Les fiches acceptées sont rangées dans un seul des ${sectorCount} secteurs, pour parcourir l'index comme les analystes cherchent leurs précédents : par industrie.`}
           />
         </p>
       </section>

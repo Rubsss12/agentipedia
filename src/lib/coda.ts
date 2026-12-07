@@ -428,9 +428,18 @@ export function codaDeclared(a: CodaScore): CodaLevel {
 }
 
 /** Quadrant from the two axes; high autonomy = N3+, broad scope = 6+ links. */
+/**
+ * Where broad scope begins on the 1 to 10 axis, as the methodology states it:
+ * "broad scope means 6 Maillons or more". It lived as a bare 6 in quadrantOf
+ * while /figures and llms.txt described everything up to and including 6 as
+ * narrow, so 40 entries were counted as narrow on one page and placed in a
+ * broad quadrant on another. Both now read this.
+ */
+export const BROAD_SCOPE = 6;
+
 export function quadrantOf(level: CodaLevel, scope: number): CodaKey {
-  if (level >= 3) return scope >= 6 ? "A" : "D";
-  return scope >= 6 ? "O" : "C";
+  if (level >= 3) return scope >= BROAD_SCOPE ? "A" : "D";
+  return scope >= BROAD_SCOPE ? "O" : "C";
 }
 
 /** The entry's official quadrant, computed on the DECLARED level. */

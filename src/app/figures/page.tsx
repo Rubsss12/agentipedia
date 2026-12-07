@@ -104,6 +104,7 @@ function Stat({ n, en, fr }: { n: string; en: string; fr: string }) {
 
 export default function FiguresPage() {
   const f = getFigures();
+  const declaredN3Plus = f.byLevel[2].n + f.byLevel[3].n;
   const updated = getStore().updated_at;
 
   const jsonLd = {
@@ -182,14 +183,22 @@ export default function FiguresPage() {
         <ul className="mt-3 grid gap-2.5 text-sm leading-relaxed">
           <li>
             <Bi
-              en={`Autonomy is rare: ${f.byLevel[2].n + f.byLevel[3].n} of ${f.scored} scored deployments (${Math.round(((f.byLevel[2].n + f.byLevel[3].n) / Math.max(1, f.scored)) * 100)}%) are declared at N3 or above. The overwhelming majority still validate every action with a human.`}
-              fr={`L'autonomie reste rare : ${f.byLevel[2].n + f.byLevel[3].n} des ${f.scored} déploiements scorés (${Math.round(((f.byLevel[2].n + f.byLevel[3].n) / Math.max(1, f.scored)) * 100)}%) sont déclarés à N3 ou au-delà. L'immense majorité fait encore valider chaque action par un humain.`}
+              en={
+                declaredN3Plus === 0
+                  ? `Autonomy is claimed, not earned: not one of the ${f.scored} scored deployments is declared at N3 or above. ${f.observedN3Plus} are observed acting there, and every one is capped because its published governance does not authorise the level.`
+                  : `Autonomy is rare: ${declaredN3Plus} of ${f.scored} scored deployments (${Math.round((declaredN3Plus / Math.max(1, f.scored)) * 100)}%) are declared at N3 or above, against ${f.observedN3Plus} observed acting there. The rest still validate every action with a human.`
+              }
+              fr={
+                declaredN3Plus === 0
+                  ? `L'autonomie est revendiquée, pas acquise : aucun des ${f.scored} déploiements scorés n'est déclaré à N3 ou au-delà. ${f.observedN3Plus} y sont observés, et tous sont plafonnés parce que leur gouvernance publiée n'autorise pas ce niveau.`
+                  : `L'autonomie reste rare : ${declaredN3Plus} des ${f.scored} déploiements scorés (${Math.round((declaredN3Plus / Math.max(1, f.scored)) * 100)}%) sont déclarés à N3 ou au-delà, contre ${f.observedN3Plus} qui y sont observés. Les autres font encore valider chaque action par un humain.`
+              }
             />
           </li>
           <li>
             <Bi
-              en={`Scope is narrow: ${f.byScope[0].n + f.byScope[1].n} deployments instrument 6 or fewer of the 10 links of their value chain. Agents are being deployed on segments of a process, not on whole processes.`}
-              fr={`La portée est étroite : ${f.byScope[0].n + f.byScope[1].n} déploiements instrumentent 6 Maillons ou moins sur les 10 de leur chaîne de valeur. Les agents sont déployés sur des segments de processus, pas sur des processus entiers.`}
+              en={`Scope is narrow: ${f.narrowScope} deployments instrument fewer than 6 of the 10 links of their value chain. Agents are being deployed on segments of a process, not on whole processes.`}
+              fr={`La portée est étroite : ${f.narrowScope} déploiements instrumentent moins de 6 Maillons sur les 10 de leur chaîne de valeur. Les agents sont déployés sur des segments de processus, pas sur des processus entiers.`}
             />
           </li>
           <li>

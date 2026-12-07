@@ -2,7 +2,7 @@
 // store at build time. There is no second source of truth to keep in sync, so
 // the page cannot quote a number the index does not actually contain.
 import { getEntries } from "./data";
-import { codaDeclared, codaQuadrant, codaScope, CODA, LEVELS, type CodaKey, type CodaLevel } from "./coda";
+import { codaDeclared, codaQuadrant, codaScope, BROAD_SCOPE, CODA, LEVELS, type CodaKey, type CodaLevel } from "./coda";
 import { isVendorSourced } from "./types";
 import type { DeploymentStage } from "./types";
 
@@ -45,6 +45,9 @@ export function getFigures() {
   // Scope bands, on the 1-10 value-chain axis.
   const scopes = scored.map((e) => codaScope(e.coda!.links));
   const band = (lo: number, hi: number) => scopes.filter((s) => s >= lo && s <= hi).length;
+  // The deployments the matrix calls narrow, which is NOT the first two bands:
+  // the bands break at 6, the quadrant breaks at 6 the other way round.
+  const narrowScope = scopes.filter((s) => s < BROAD_SCOPE).length;
   const byScope: Row[] = [
     { key: "1-2", labelEn: "Restricted · 1 to 2 links", labelFr: "Restreint · 1 à 2 Maillons", n: band(1, 2) },
     { key: "3-6", labelEn: "Intermediate · 3 to 6 links", labelFr: "Intermédiaire · 3 à 6 Maillons", n: band(3, 6) },
@@ -99,6 +102,9 @@ export function getFigures() {
   const vendorOnly = entries.filter((e) => e.sources.length > 0 && isVendorSourced(e)).length;
   const unnamed = entries.filter((e) => e.solution_named === false).length;
   const cappedByLocks = scored.filter((e) => e.coda!.observed > codaDeclared(e.coda!)).length;
+  // The declared count alone reads as "no autonomy anywhere", which is the
+  // wrong story: the autonomy is observed, the locks are what withhold it.
+  const observedN3Plus = scored.filter((e) => e.coda!.observed >= 3).length;
   const sourceCount = entries.reduce((n, e) => n + e.sources.length, 0);
 
   return {
@@ -114,8 +120,10 @@ export function getFigures() {
     vendorOnly,
     unnamed,
     cappedByLocks,
+    observedN3Plus,
     byLevel,
     byQuadrant,
+    narrowScope,
     byScope,
     byStage,
     bySector,
