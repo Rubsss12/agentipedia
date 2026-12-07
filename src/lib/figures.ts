@@ -90,7 +90,12 @@ export function getFigures() {
     })),
   ).slice(0, 15);
 
-  const withOutcomes = entries.filter((e) => e.reported_outcomes.length > 0).length;
+  // Only measured outcomes count as evidence. An entry whose every figure is
+  // a target or an expectation discloses an intention, not a result, and must
+  // not be counted among the deployments that published one.
+  const withOutcomes = entries.filter((e) =>
+    e.reported_outcomes.some((o) => !o.forecast),
+  ).length;
   const vendorOnly = entries.filter((e) => e.sources.length > 0 && isVendorSourced(e)).length;
   const unnamed = entries.filter((e) => e.solution_named === false).length;
   const cappedByLocks = scored.filter((e) => e.coda!.observed > codaDeclared(e.coda!)).length;

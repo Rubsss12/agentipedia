@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T08:26:23.071Z",
+ "updated_at": "2026-12-07T10:30:40.446Z",
  "entries": {
   "1-800accountant--agentforce": "2025-08-04",
   "1st-central-group--motivo-kai-assistant": "2026-10-21",
@@ -18,6 +18,7 @@
   "aia-philippines--ai-roleplay": "2026-05-14",
   "aib-allied-irish-banks--microsoft-365-copilot": "2025-07-10",
   "aig--claims-assist": "2026-11-04",
+  "aig--underwriting-by-aig-assist": "2025-04-30",
   "air-india--ai-g": "2023-11-10",
   "air-new-zealand--unnamed-meal-tray-image-recognition-ai": "2025-03-14",
   "airasia--ask-bo": "2023-02-08",
@@ -42,6 +43,7 @@
   "associated-press--rover": "2025-07-18",
   "asymbl--agentforce": "2025-08-04",
   "at-t--ask-at-t-workflows": "2025-11-13",
+  "australian-gas-infrastructure-group--aggie": "2026-12-03",
   "australian-public-service-digital-transformation-agency--govai-chat": "2025-11-11",
   "autism-queensland--paige": "2026-09-11",
   "autozone--gemini-enterprise": "2026-04-22",
@@ -80,6 +82,7 @@
   "blue-star-families--star-saving-time-and-resources-agent-on-agentforce": "2025-12-02",
   "bmo--ai-agent-assist": "2026-11-06",
   "bmw--bmw-intelligent-personal-assistant-with-alexa": "2026-01-09",
+  "bmw--figure-02": "2026-06-25",
   "bny--eliza": "2025-09-29",
   "bny--unnamed-payment-repair-digital-employee": "2026-09-30",
   "bojangles--bo-linda-ai-order-taker": "2023-11-22",
@@ -108,10 +111,12 @@
   "casper--sierra": "2024-10-01",
   "caterpillar--cat-ai-assistant": "2026-01-06",
   "cathay-financial-holdings--chatgpt-enterprise": "2026-04-07",
+  "cfc--lane-assist": "2026-04-15",
   "chief-digital-and-artificial-intelligence-office-cdao--gemini-enterprise": "2026-10-08",
   "china-life-insurance-overseas--oneservice-app-ai-assistant-deepseek-v3-based": "2026-02-27",
   "china-unicom--c-h-converged-agent-tone-household-ai-agent": "2025-03-05",
   "chipotle-mexican-grill--ava-cado": "2025-06-15",
+  "choice-hotels-international--charlie": "2026-05-07",
   "cia-hering--herica": "2026-04-22",
   "citigroup--citi-sky": "2026-04-22",
   "citigroup--citi-stylus-workspaces": "2025-09-23",
@@ -277,6 +282,7 @@
   "kroger--google-gemini-enterprise": "2026-01-11",
   "kuehne-nagel--kn-swiftlog-cloud-native-logistics-platform": "2026-07-22",
   "l-oreal--beauty-genius": "2025-07-02",
+  "lakeland-electric--cayla": "2026-03-04",
   "laliga--ai-pods": "2025-11-06",
   "land-o-lakes--oz": "2025-11-12",
   "latam-airlines--cosmos": "2026-04-22",
@@ -362,6 +368,7 @@
   "olukai--sierra": "2024-02-13",
   "omnicom--omni": "2026-01-08",
   "on--gemini-enterprise": "2026-10-13",
+  "one-new-zealand--network-concierge": "2025-12-01",
   "opentable--agentforce": "2025-08-04",
   "optum-unitedhealth-group--optum-real": "2025-10-22",
   "oracle-red-bull-racing--unnamed-pit-wall-rules-agent": "2026-11-19",
@@ -392,6 +399,8 @@
   "publicis-groupe--coreai": "2024-01-25",
   "qantas--unnamed-ai-operations-suite": "2026-01-15",
   "qatar-ministry-of-commerce-and-industry--ai-agent-factory": "2026-02-07",
+  "qbe--aurora": "2026-03-19",
+  "qbe--cyber-underwriting-ai-assistant": "2024-08-01",
   "qiaokou-district-wuhan--baidu-dazi": "2026-11-12",
   "rakuten--openai-codex": "2026-09-14",
   "rakuten--rakuten-ai": "2025-10-23",
@@ -4399,6 +4408,98 @@
   "https://www.nbcchicago.com/news/business/money-report/goldman-sachs-is-piloting-its-first-autonomous-coder-in-major-ai-milestone-for-wall-street/3787263/": {
    "date": "2025-07-11",
    "how": "page"
+  },
+  "https://www.cfc.com/en-gb/knowledge/news/2026/04/cfc-pilots-agentic-underwriting-with-launch-of-lane-assist-and-quotes-first-policy/": {
+   "date": "2026-04-15",
+   "how": "url"
+  },
+  "https://media.choicehotels.com/2026-05-07-Choice-Hotels-International-Unveils-New-Technologies-and-AI-Powered-Solutions-to-Help-Owners-Capture-More-Demand-and-Operational-Excellence": {
+   "date": "2026-05-07",
+   "how": "url"
+  },
+  "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels": {
+   "date": null,
+   "how": "http 403"
+  },
+  "https://aimagazine.com/news/audi-and-cerence-ai-launch-microsoft-365-car-work-agent": {
+   "date": null,
+   "how": "http 403"
+  },
+  "https://www.insurancebusinessmag.com/uk/news/cyber/cfc-pilots-agentic-ai-system-that-underwrites-in-seconds-572447.aspx": {
+   "date": "2026-04-21",
+   "how": "page"
+  },
+  "https://itwire.com/business-it-news/data/agigs-ai-agent-aggie-wins-national-cx-award-for-turning-a-gas-meter-letter-into-a-qr-code-booking": {
+   "date": "2026-12-03",
+   "how": "page"
+  },
+  "https://www.lkldnow.com/lakeland-electrics-newest-customer-service-rep-isnt-human/": {
+   "date": "2026-03-04",
+   "how": "page"
+  },
+  "https://group.accor.com/en/news-stories/accor-leading-hospitality-ai": {
+   "date": null,
+   "how": "none"
+  },
+  "https://www.press.bmwgroup.com/global/article/detail/T0458778EN?language=en": {
+   "date": "2026-06-25",
+   "how": "page"
+  },
+  "https://media.one.nz/networkconcierge": {
+   "date": "2025-12-01",
+   "how": "page"
+  },
+  "https://web.archive.org/web/20260927170117/https://personal.nedbank.co.za/contact/Enbi-chat.html": {
+   "date": null,
+   "how": "none"
+  },
+  "https://web.archive.org/web/20261009213120/https://www.telefonica.com/en/transformation-handbooks/innovation-handbook/aura-telefonicas-artificial-intelligence/": {
+   "date": "2025-02-24",
+   "how": "page"
+  },
+  "https://www.insurancejournal.com/news/national/2025/04/30/821952.htm": {
+   "date": "2025-04-30",
+   "how": "url"
+  },
+  "https://cirmagazine.com/cir/c2026031903.php": {
+   "date": "2026-03-19",
+   "how": "page"
+  },
+  "https://www.insurancebusinessmag.com/uk/news/breaking-news/qbe-aurora-unveil-algorithmic-underwriting-deal-569298.aspx": {
+   "date": "2026-03-20",
+   "how": "page"
+  },
+  "https://www.insurancebusinessmag.com/uk/news/breaking-news/qbe-expands-ai-to-boost-underwriting-efficiency-499804.aspx": {
+   "date": "2024-08-01",
+   "how": "page"
+  },
+  "https://www.reinsurancene.ws/qbe-and-aurora-launch-fully-automated-underwriting-for-complex-marine-risks/": {
+   "date": "2026-03-20",
+   "how": "page"
+  },
+  "https://www.pymnts.com/news/artificial-intelligence/2026/unilever-cuts-order-processing-to-90-seconds-with-ai-agents/": {
+   "date": "2026-10-29",
+   "how": "page"
+  },
+  "https://claude.com/customers/aig-case-study": {
+   "date": null,
+   "how": "none"
+  },
+  "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C528-A459-487778521FA3%7D": {
+   "date": null,
+   "how": "fetch failed"
+  },
+  "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B3054E6A1-0000-CF18-A52D-3CEAF3E2C1EB%7D": {
+   "date": null,
+   "how": "fetch failed"
+  },
+  "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2010EAA1-0000-C835-B923-DF25317F8D8D%7D": {
+   "date": null,
+   "how": "fetch failed"
+  },
+  "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C71A-BD0C-AD424B340092%7D": {
+   "date": null,
+   "how": "fetch failed"
   }
  }
 }

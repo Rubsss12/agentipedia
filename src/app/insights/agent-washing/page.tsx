@@ -29,9 +29,9 @@ const LOCK_SHORT: Record<string, { en: string; fr: string }> = {
 };
 
 export default function AgentWashingInsight() {
-  const { washed, total, observedN3, noLocks } = getAgentWashing();
+  const { washed, total, observedN3Plus, noLocks } = getAgentWashing();
   const n = washed.length;
-  const pctOfN3 = Math.round((100 * n) / Math.max(1, observedN3));
+  const pctOfN3 = Math.round((100 * n) / Math.max(1, observedN3Plus));
   const date = new Date(`${CURRENT_INSIGHT.date}T00:00:00Z`);
   const dateFr = date.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const dateEn = date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -62,14 +62,14 @@ export default function AgentWashingInsight() {
       <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-soft">
         <Bi
           en={
-            n === observedN3
-              ? `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3} are observed acting with delegated autonomy (N3): they execute and commit without a person validating each step. Not one of them documents the governance that level requires. Every declared level is capped at N2.`
-              : `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3} are observed acting with delegated autonomy (N3): they execute and commit without a person validating each step. Yet ${n} of them, ${pctOfN3} %, do not document the governance that level requires. Their declared level is capped at N2.`
+            n === observedN3Plus
+              ? `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3Plus} are observed acting with delegated autonomy, at N3 or above: they execute and commit without a person validating each step. Not one of them documents all three locks that level requires. Every declared level is capped at N2.`
+              : `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3Plus} are observed acting with delegated autonomy, at N3 or above: they execute and commit without a person validating each step. Yet ${n} of them, ${pctOfN3} %, do not document the governance that level requires. Their declared level is capped at N2.`
           }
           fr={
-            n === observedN3
-              ? `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3} sont observés en autonomie déléguée (N3) : ils exécutent et engagent sans qu'un humain valide chaque étape. Aucun d'entre eux ne documente la gouvernance qu'exige ce niveau. Tous les niveaux déclarés sont plafonnés à N2.`
-              : `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3} sont observés en autonomie déléguée (N3) : ils exécutent et engagent sans qu'un humain valide chaque étape. Or ${n} d'entre eux, soit ${pctOfN3} %, ne documentent pas la gouvernance qu'exige ce niveau. Leur niveau déclaré est plafonné à N2.`
+            n === observedN3Plus
+              ? `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3Plus} sont observés en autonomie déléguée, à N3 ou au-delà : ils exécutent et engagent sans qu'un humain valide chaque étape. Aucun d'entre eux ne documente les trois verrous qu'exige ce niveau. Tous les niveaux déclarés sont plafonnés à N2.`
+              : `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3Plus} sont observés en autonomie déléguée, à N3 ou au-delà : ils exécutent et engagent sans qu'un humain valide chaque étape. Or ${n} d'entre eux, soit ${pctOfN3} %, ne documentent pas la gouvernance qu'exige ce niveau. Leur niveau déclaré est plafonné à N2.`
           }
         />
       </p>
@@ -77,7 +77,7 @@ export default function AgentWashingInsight() {
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         {[
           { v: n, en: "agents above their governance", fr: "agents au-dessus de leur gouvernance" },
-          { v: `${pctOfN3} %`, en: "of the agents observed at N3", fr: "des agents observés à N3" },
+          { v: `${pctOfN3} %`, en: "of the agents observed at N3 or above", fr: "des agents observés à N3 ou au-delà" },
           { v: noLocks, en: "document none of the three locks", fr: "ne documentent aucun des trois verrous" },
         ].map((k) => (
           <div key={k.en} className="rounded-2xl border border-lavender-line bg-paper p-5">

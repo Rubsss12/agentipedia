@@ -78,7 +78,10 @@ export const VENDOR_CONFIDENCE_CAP = 0.5;
 // Phrases that mark a company name as generic / anonymized. Matched against
 // the normalized full name, not substrings of real brands.
 const GENERIC_COMPANY_PATTERNS = [
-  /^(a|an|the|one|some|several|many)\s/i,
+  // "one" only when it opens a generic descriptor ("one major telco"), never
+  // as the first word of a real brand such as One New Zealand or One Medical.
+  /^(a|an|the|some|several|many)\s/i,
+  /^one\s+(of|such|large|major|leading|big|global|top|unnamed|undisclosed)\b/i,
   /\b(unnamed|undisclosed|anonymous|confidential|stealth)\b/i,
   /\b(leading|major|large|big|global|top|fortune\s*\d+)\s+(retailer|bank|insurer|airline|telco|telecom|company|brand|manufacturer|firm|enterprise|player|operator)s?\b/i,
   /^(retailer|bank|insurer|airline|telco|company|enterprise|client|customer|organization|organisation)s?$/i,
@@ -257,6 +260,12 @@ export function validateEntry(e, opts = {}) {
       if (!normalizeName(o?.metric)) errors.push(`reported_outcomes[${i}].metric missing`);
       if (!normalizeName(String(o?.value ?? ""))) errors.push(`reported_outcomes[${i}].value missing`);
       if (!SOURCE_TYPES.includes(o?.source_type)) errors.push(`reported_outcomes[${i}].source_type invalid`);
+      // Optional, but when present it must be a real boolean: a target
+      // recorded as if it were a measurement is the one error this field
+      // exists to prevent.
+      if (o?.forecast !== undefined && typeof o.forecast !== "boolean") {
+        errors.push(`reported_outcomes[${i}].forecast must be a boolean when present`);
+      }
     });
   }
 

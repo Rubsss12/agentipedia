@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:02:09.753Z",
+  "updated_at": "2026-12-07T10:28:51.936Z",
   "entries": [
     {
       "id": "1-800accountant--agentforce",
@@ -185,7 +185,8 @@
         {
           "metric": "Expected increase in membership retention from cross-sell/upsell targeting",
           "value": "5%",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-31",
@@ -551,6 +552,110 @@
       "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
     },
     {
+      "id": "accor--the-butler",
+      "first_seen_date": "2026-12-07",
+      "company": "Accor",
+      "solution_name": "The Butler",
+      "company_country": "France",
+      "region": "Europe",
+      "sector": "Hospitality & Food",
+      "vendor": "",
+      "department": "Hotel operations",
+      "industry": "Hotel groups",
+      "deployment_stage": "announced",
+      "use_case": "An AI assistant for hotel teams rather than for guests, meant to answer technical, commercial and loyalty questions, help with onboarding, automate workflows and personalise guest welcomes, giving step-by-step guides so teams lean less on technical support. Accor's chief commercial, digital and tech officer frames the target: she puts the share of hotel team tasks invisible to the guest at 40 to 50 percent, and that is the share the group means to automate.",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://group.accor.com/en/news-stories/accor-leading-hospitality-ai",
+          "title": "Accor, leading hospitality AI",
+          "publisher": "Accor",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.45,
+      "confidence_reason": "The two sources disagree about whether this exists yet. Trade press reports that Accor launched The Butler on 24 September 2026; Accor's own AI page says the group is creating an AI Butler, in the present progressive. A company describing its own agent as still being built is the more conservative of the two claims and the harder one to dismiss, so the entry is held at announced and the contradiction is recorded rather than resolved.",
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "What is described is a guide: it answers operational questions and walks teams through steps, which is informational, so N2 at most. The automated workflows and personalised welcomes are stated as intentions for the assistant, not as things it has been seen to do, and the group's own page has it still under construction. Nothing would justify a higher level, and no lock is documented.",
+        "basis_fr": "Ce qui est décrit est un guide : il répond aux questions opérationnelles et déroule les étapes pour les équipes, ce qui est informationnel, donc N2 au plus. Les workflows automatisés et les accueils personnalisés sont énoncés comme des intentions prêtées à l'assistant, pas comme des faits observés, et la page du groupe le donne encore en construction. Rien ne justifierait un niveau supérieur, et aucun verrou n'est documenté."
+      }
+    },
+    {
+      "id": "accor--unnamed-oracle-opera-cloud-pms-assistant",
+      "first_seen_date": "2026-12-07",
+      "company": "Accor",
+      "solution_name": "Unnamed Oracle OPERA Cloud PMS assistant",
+      "solution_named": false,
+      "company_country": "France",
+      "region": "Europe",
+      "sector": "Hospitality & Food",
+      "vendor": "Oracle (OPERA Cloud PMS)",
+      "department": "Hotel operations",
+      "industry": "Hotel groups",
+      "deployment_stage": "pilot",
+      "use_case": "An assistant that gives hotel teams natural-language access to the information in Oracle OPERA Cloud, the property management system, together with operational guidance and what Accor calls workflow execution. It was piloted in Fairmont and MEAPAC hotels, where Accor reports a 76 percent satisfaction rate. The group expects it to cut property management system support requests by a quarter, shorten onboarding by a third and save each employee half an hour to an hour a day, but those three are targets rather than results.",
+      "reported_outcomes": [
+        {
+          "metric": "Satisfaction rate in pilot",
+          "value": "76%",
+          "source_type": "company_official"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://group.accor.com/en/news-stories/accor-leading-hospitality-ai",
+          "title": "Accor, leading hospitality AI",
+          "publisher": "Accor",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "Accor names the system it plugs into, the hotels it piloted in and a measured satisfaction rate, which is more than most pilots disclose. Against that, the agent has no public name, the page is the group's own AI showcase, nobody independent has looked at it, and three of the four figures on the page are expectations that this entry deliberately does not record as outcomes.",
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "Accor's page says the assistant offers information, operational guidance and workflow execution. Workflow execution would put this at N3, and it is not promoted, because the phrase is a product descriptor on the group's own showcase page and not an observation of the agent committing anything. Nothing describes what a workflow is here, what it changes, or whether a person approves it first. Held at validated execution until someone outside Accor watches it run. No lock is documented.",
+        "basis_fr": "La page d'Accor dit que l'assistant offre information, guidage opérationnel et exécution de workflows. L'exécution de workflows placerait la fiche en N3, et elle n'est pas promue, parce que la formule est un descriptif produit sur la vitrine IA du groupe et non l'observation d'un agent qui engage quoi que ce soit. Rien ne décrit ce qu'est ici un workflow, ce qu'il modifie, ni si une personne l'approuve d'abord. Tenu à l'exécution validée jusqu'à ce qu'un tiers le voie tourner. Aucun verrou documenté."
+      }
+    },
+    {
       "company": "ADNOC",
       "company_country": "United Arab Emirates",
       "region": "Middle East",
@@ -565,7 +670,8 @@
         {
           "metric": "Expected time to produce a complex field development plan, company expectation not a measured result",
           "value": "hours rather than months",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         },
         {
           "metric": "ChatGPT Enterprise users at ADNOC",
@@ -1031,9 +1137,20 @@
       "department": "Operations",
       "solution_name": "Claims Assist",
       "vendor": "",
-      "use_case": "An AI solution used by AIG's claims adjusters to streamline and accelerate claims adjustment. The chief executive says it helps adjusters cut through complexity and respond faster. The same call credits AI with underwriters reviewing more submissions and quoting faster, without naming the tool behind that.",
+      "use_case": "An AI solution used by AIG's claims adjusters to streamline and accelerate claims adjustment. The chief executive says it helps adjusters cut through complexity and respond faster. The same call credited AI with underwriters reviewing more submissions and quoting faster: that tool is Underwriting by AIG Assist, which now has an entry of its own. The model vendor's case study calls this one Claims by AIG Assist and places it in early pilots, where the earnings call presents it as in use, a disagreement this entry records rather than settles.",
       "deployment_stage": "production",
-      "reported_outcomes": [],
+      "reported_outcomes": [
+        {
+          "metric": "Time to respond to a client after a claim is filed, in early pilots",
+          "value": "from days to hours",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Coverage reviews, in early pilots",
+          "value": "from hours to minutes",
+          "source_type": "vendor_case_study"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/aig-group-aig-q3-2026-earnings-call-transcript/",
@@ -1041,6 +1158,13 @@
           "publisher": "The Motley Fool",
           "source_type": "earnings_call",
           "retrieved_date": "2026-11-23"
+        },
+        {
+          "url": "https://claude.com/customers/aig-case-study",
+          "title": "Reinventing commercial underwriting",
+          "publisher": "Anthropic",
+          "source_type": "vendor_case_study",
+          "retrieved_date": "2026-12-07"
         }
       ],
       "coda": {
@@ -1066,7 +1190,90 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
+      "confidence_reason": "The agent and its purpose come from AIG's own earnings call, which is the strongest kind of source this index gets, and the model vendor's case study adds two figures. They do not agree on how far along it is: the vendor says early pilots, the call implies it is in use by adjusters. Confidence is held where it was because that question is open."
+    },
+    {
+      "id": "aig--underwriting-by-aig-assist",
+      "first_seen_date": "2026-12-07",
+      "company": "AIG",
+      "solution_name": "Underwriting by AIG Assist",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Insurance",
+      "vendor": "Anthropic (Claude) with Palantir",
+      "department": "Underwriting",
+      "industry": "Commercial insurance",
+      "deployment_stage": "production",
+      "use_case": "Before this, underwriters spent weeks gathering data from brokers, clients and third parties in every format imaginable, and AIG simply did not have the people to look at every submission that arrived, which it counted as lost growth. Underwriting by AIG Assist processes and analyses the data from every submission in the lines where it runs, so an underwriter opens each review with a risk summary already assembled and a full audit trail behind it. It began on Claude 2.0 and has reached eight lines of business. AIG is separately exploring a team of purpose-built agents, one extracting data, one checking risk against the guidelines, one benchmarking pricing against portfolio targets and one pulling their work together, but that configuration is a scenario under consideration rather than something running.",
+      "reported_outcomes": [
+        {
+          "metric": "Submission review time where deployed",
+          "value": "down more than 90%",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Applicable submissions reviewed",
+          "value": "100%",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Lines of business using it",
+          "value": "eight",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Quoted submissions in Lexington Middle Market Property, as of 31 March 2026",
+          "value": "up more than 30%",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Time-to-quote in Lexington Middle Market Property, as of 31 March 2026",
+          "value": "down 55%",
+          "source_type": "vendor_case_study"
+        },
+        {
+          "metric": "Submissions bound in Lexington Middle Market Property, as of 31 March 2026",
+          "value": "up 40%",
+          "source_type": "vendor_case_study"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://claude.com/customers/aig-case-study",
+          "title": "Reinventing commercial underwriting",
+          "publisher": "Anthropic",
+          "source_type": "vendor_case_study",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/national/2025/04/30/821952.htm",
+          "title": "AIG: Turning One Human Underwriter Into Five, 'Turbocharging' E&S",
+          "publisher": "Insurance Journal",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.7,
+      "confidence_reason": "The detailed figures come from the model vendor's own customer page, which is marketing, but they are dated to a stated cut-off and attributed to a named business unit rather than floated as round numbers. What lifts this above the vendor's word is independent trade coverage of AIG's investor day, where an executive said on the record that the tools let AIG review every private and non-profit submission it receives without adding underwriters, and the company's chief executive has repeated the substance on an earnings call.",
+      "coda": {
+        "chain": "vente",
+        "links": [
+          0,
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The agent reads every submission and hands the underwriter a finished risk summary; the underwriter then decides. That is preparation taken to an industrial scale, not delegation, so N2, and the figures themselves say so: what improves is how many submissions get quoted and how fast, which are measures of human throughput. The audit trail is worth noting, because full journaling is one of the three things the supervision lock asks for and almost no entry in this index has it. It is not enough on its own: nobody is named as the agent's owner, no review cadence is published, and the trail is described as a by-product of the summary rather than as a supervised record. The locks stay open.",
+        "basis_fr": "L'agent lit chaque soumission et remet au souscripteur un résumé de risque achevé ; le souscripteur décide ensuite. C'est de la préparation portée à l'échelle industrielle, pas de la délégation : donc N2, et les chiffres le disent eux-mêmes, puisque ce qui progresse est le nombre de soumissions cotées et la vitesse, deux mesures du débit humain. La piste d'audit mérite d'être relevée, car la journalisation complète est l'une des trois exigences du verrou de supervision et presque aucune fiche de cet index ne l'a. Elle ne suffit pas seule : personne n'est nommé propriétaire de l'agent, aucune cadence de revue n'est publiée, et la piste est décrite comme un produit dérivé du résumé, non comme un registre supervisé. Les verrous restent ouverts."
+      }
     },
     {
       "id": "air-india--ai-g",
@@ -1392,7 +1599,8 @@
         {
           "metric": "shopping time reduction target",
           "value": "from ~46 minutes to as little as 4",
-          "source_type": "company_official"
+          "source_type": "company_official",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -1830,17 +2038,20 @@
         {
           "metric": "Level 1 alert review time, projected by the bank rather than measured after deployment",
           "value": "down more than 90%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         },
         {
           "metric": "Level 2 case investigation time, projected",
           "value": "down about 98%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         },
         {
           "metric": "Suspicious activity report narrative preparation, projected",
           "value": "down more than 80%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         }
       ],
       "sources": [
@@ -2821,6 +3032,51 @@
       }
     },
     {
+      "id": "australian-gas-infrastructure-group--aggie",
+      "first_seen_date": "2026-12-07",
+      "company": "Australian Gas Infrastructure Group",
+      "solution_name": "Aggie",
+      "company_country": "Australia",
+      "region": "Oceania",
+      "sector": "Energy & Utilities",
+      "vendor": "Synechron (on Salesforce Agentforce, Field Service and Experience Cloud)",
+      "department": "Customer operations",
+      "industry": "Gas distribution networks",
+      "deployment_stage": "production",
+      "use_case": "Gas meters must be replaced at regular intervals, and a technician can only turn up unannounced when the meter is freely accessible. For every other case the network has to agree a time with the household. The letter AGIG posts now carries a QR code tied to that specific meter change, and Aggie takes the customer through booking, rescheduling or cancelling without any login or account. Each booking is checked against AGIG's scheduling rules: crew capacity by service territory and postcode, a sixty day booking window, no appointments on weekends or public holidays. The rules used to live in contact centre spreadsheets; they now sit in the platform, so the web and the phone draw on a single pool of crew time. Aggie runs on top of the existing Field Service scheduling and the Maximo integration, neither of which was changed.",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://itwire.com/business-it-news/data/agigs-ai-agent-aggie-wins-national-cx-award-for-turning-a-gas-meter-letter-into-a-qr-code-booking",
+          "title": "AGIG's AI agent Aggie wins national CX award for turning a gas meter letter into a QR code booking",
+          "publisher": "iTWire",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.6,
+      "confidence_reason": "Named network, named agent, named build partner, and the Customer Service Institute of Australia named it Digital Customer Experience of the Year in November 2026, which is third-party recognition rather than a vendor claim. Against that, the account is a trade-press write-up whose substance plainly comes from the integrator's award entry, no outcome figure is published, and the later phases are unspecified.",
+      "coda": {
+        "chain": "care",
+        "links": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "observed": 3,
+        "locks": [],
+        "basis_en": "Aggie commits a technician's time. Booking, rescheduling and cancelling write into a shared capacity pool that the contact centre draws on too, and no human validates each booking: the checks are machine checks against the scheduling rules. That is execution and commitment, so observed is N3. The locks are a closer call here than anywhere else in this sector, and they still fail. There is a perimeter and there are numbered bounds, a sixty day window, no weekends or public holidays, capacity by postcode, and a testable prohibition follows from each. But nobody is named as the owner of this use case, nothing is signed, there is no journaling or reviewed KPI on the record, and no data quality is measured on the agent's own perimeter. Scheduling rules configured in a platform are not a mandate, so the declared level falls back to N2 and this entry is capped.",
+        "basis_fr": "Aggie engage le temps d'un technicien. Réserver, déplacer ou annuler écrit dans un pool de capacité partagé auquel le centre d'appels puise aussi, et aucun humain ne valide chaque réservation : les contrôles sont des contrôles machine sur les règles de planification. C'est de l'exécution avec engagement, donc N3 observé. Les verrous sont ici plus proches d'être tenus que partout ailleurs dans ce secteur, et ils échouent quand même. Il y a un périmètre et des bornes chiffrées, fenêtre de soixante jours, ni week-ends ni jours fériés, capacité par code postal, et chacune se traduit en interdiction testable. Mais personne n'est nommé propriétaire du cas d'usage, rien n'est signé, aucune journalisation ni KPI revu ne figure au dossier, et aucune qualité de données n'est mesurée sur le périmètre de l'agent. Des règles de planification configurées dans une plateforme ne sont pas un mandat : le niveau déclaré retombe à N2 et cette fiche est plafonnée."
+      }
+    },
+    {
       "id": "australian-public-service-digital-transformation-agency--govai-chat",
       "company": "Australian Public Service (Digital Transformation Agency)",
       "company_country": "Australia",
@@ -3091,7 +3347,8 @@
         {
           "metric": "Global rollout target",
           "value": "140,000 employees",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         },
         {
           "metric": "Countries covered by first summer",
@@ -5202,12 +5459,14 @@
         {
           "metric": "Target reduction in client inquiry resolution time",
           "value": "20% to 30%",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         },
         {
           "metric": "Target share of eligible credit refund requests processed automatically",
           "value": "about 40%",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "sources": [
@@ -5296,6 +5555,62 @@
         "locks": [],
         "basis_en": "The reporter asked the car to close the windows and it complied immediately, and the assistant explains of its own accord why it declines the action on American vehicles. It acts on command rather than proposing, so the level is validated execution. The rollout itself is still announced for the second half of 2026.",
         "basis_fr": "Le journaliste a demandé à la voiture de fermer les vitres et elle s'est exécutée immédiatement, l'assistant expliquant de lui-même pourquoi il refuse l'action sur les véhicules américains. Il agit sur commande au lieu de proposer : le niveau est l'exécution validée. Le déploiement, lui, reste annoncé pour le second semestre 2026."
+      }
+    },
+    {
+      "id": "bmw--figure-02",
+      "first_seen_date": "2026-12-07",
+      "company": "BMW",
+      "solution_name": "Figure 02",
+      "company_country": "Germany",
+      "region": "North America",
+      "sector": "Automotive & Mobility",
+      "vendor": "Figure AI",
+      "department": "Body shop production",
+      "industry": "Automotive Manufacturing",
+      "deployment_stage": "pilot",
+      "use_case": "A humanoid robot put to work in the body shop at Plant Spartanburg, where it inserted sheet-metal parts for the welding process, a task BMW describes as demanding high speed and accuracy and physically taxing for a person. It supported the production of more than 30,000 BMW X3 vehicles over ten months in 2025. BMW calls the exercise a pilot and considers it closed: it says the collaboration showed humanoid robots can safely perform precise, repeatable work steps under real production conditions, and the findings now feed the successor, Figure 03, which starts at the same plant on complex sequencing in logistics.",
+      "reported_outcomes": [
+        {
+          "metric": "Vehicles whose production the robot supported",
+          "value": "more than 30,000 BMW X3",
+          "source_type": "press_release"
+        },
+        {
+          "metric": "Duration of the deployment",
+          "value": "ten months in 2025",
+          "source_type": "press_release"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.press.bmwgroup.com/global/article/detail/T0458778EN?language=en",
+          "title": "BMW Group advances the use of Physical AI in production with Figure 03 project in Spartanburg",
+          "publisher": "BMW Group",
+          "source_type": "press_release",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "The carmaker describes its own shop floor with unusual specificity, gives a vehicle count and a duration, and says plainly that this was a pilot rather than dressing it as a rollout. But it is a press release whose occasion is the launch of the next robot, no independent observer watched the line, and the parts and operating-hour totals circulating elsewhere come from the robot's maker and are deliberately left out of this entry. That same marketing-only evidence is why the autonomy is not promoted above validated execution.",
+      "coda": {
+        "chain": "ops",
+        "links": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "An embodied agent that does real production work: it inserted sheet-metal parts for welding in the body shop, across the production of more than 30,000 saleable cars over ten months, which is a long way past a demonstration. The level is nonetheless held at validated execution, because the single source is a press release whose occasion is the launch of the successor robot and which carries the robot maker's chief executive, and because nothing in it states that the placements ran without a human validating them. Treating the absence of a statement as evidence of autonomy is exactly the inference this index refuses, so the promotion to execution and commitment is withheld until something outside the announcement attests it. The scope is deliberately tiny, one station in the body shop, which is the honest shape of the thing. No lock is documented: safety is asserted as a conclusion of the collaboration, not as a measured perimeter, a signed mandate or a named owner with journaling and reviewed KPIs.",
+        "basis_fr": "Un agent incarné qui fait un vrai travail de production : il a inséré des pièces de tôle pour le soudage dans l'atelier de tôlerie, sur une production de plus de 30 000 voitures vendables en dix mois, ce qui dépasse largement la démonstration. Le niveau reste néanmoins tenu à l'exécution validée, parce que la source unique est un communiqué dont l'occasion est le lancement du robot successeur et qui porte la parole du dirigeant du fabricant, et parce que rien n'y indique que les placements se faisaient sans validation humaine. Prendre l'absence d'affirmation pour une preuve d'autonomie est précisément l'inférence que cet index refuse : la promotion vers l'exécution avec engagement est donc suspendue jusqu'à ce qu'une source extérieure à l'annonce l'atteste. La portée est volontairement minuscule, un poste dans l'atelier de tôlerie, ce qui est la forme honnête de la chose. Aucun verrou documenté : la sécurité est affirmée comme une conclusion de la collaboration, pas comme un périmètre mesuré, un mandat signé ou un propriétaire nommé avec journalisation et KPI revus."
       }
     },
     {
@@ -7175,6 +7490,58 @@
       }
     },
     {
+      "id": "cfc--lane-assist",
+      "first_seen_date": "2026-12-07",
+      "company": "CFC",
+      "solution_name": "Lane Assist",
+      "company_country": "United Kingdom",
+      "region": "Europe",
+      "sector": "Insurance",
+      "vendor": "",
+      "department": "Cyber underwriting",
+      "industry": "Specialty insurance",
+      "deployment_stage": "pilot",
+      "use_case": "An agentic underwriting pilot that carries a broker submission from the inbound email through to a quote recommendation, automating the data extraction and the quote construction on low complexity, high volume cyber risks using CFC's established underwriting rules. It went live inside the cyber underwriting team on a small number of real new business submissions in live workflows, producing real quotes, and every recommendation is reviewed, checked and approved by an underwriter before anything is issued. CFC frames it as the first step toward scaling agentic underwriting and says the narrow scope is what lets it validate outcomes before any broader rollout.",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://www.cfc.com/en-gb/knowledge/news/2026/04/cfc-pilots-agentic-underwriting-with-launch-of-lane-assist-and-quotes-first-policy/",
+          "title": "CFC pilots agentic underwriting with launch of Lane Assist and quotes first policy",
+          "publisher": "CFC",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/cyber/cfc-pilots-agentic-ai-system-that-underwrites-in-seconds-572447.aspx",
+          "title": "CFC pilots agentic AI system that underwrites in seconds",
+          "publisher": "Insurance Business",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.7,
+      "confidence_reason": "A first-person account from the insurer, corroborated by independent trade press, with a named executive accountable and an unusually candid scope: a pilot, a small number of submissions, one underwriting team. The limit on confidence is that CFC has disclosed no performance target or result, so nothing about how well it works can be checked.",
+      "coda": {
+        "chain": "vente",
+        "links": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The company states the gate itself: every recommendation is reviewed, checked and approved by an underwriter before anything is issued. The agent reads the submission and builds the quote, which is preparation, and the commitment stays with a person, so this is N2 and the source leaves no room for argument. On the locks, the perimeter is unusually explicit, one team and low complexity submissions only, and complex risks are routed to underwriters. What is missing is the rest of the test: nothing is signed by a use-case owner, no bound is numbered, and CFC has expressly disclosed no performance target, so there is no tracked KPI to review. A candid scope is not yet a mandate.",
+        "basis_fr": "L'entreprise énonce elle-même le verrou humain : chaque recommandation est revue, vérifiée et approuvée par un souscripteur avant toute émission. L'agent lit la soumission et construit le devis, ce qui relève de la préparation, et l'engagement reste à une personne : c'est N2, et la source ne laisse aucune place à la discussion. Sur les verrous, le périmètre est exceptionnellement explicite, une seule équipe et des soumissions de faible complexité, et les risques complexes repartent vers les souscripteurs. Manque tout le reste du test : rien n'est signé par un propriétaire de cas d'usage, aucune borne n'est chiffrée, et CFC déclare expressément n'avoir publié aucun objectif de performance, donc aucun KPI suivi à revoir. Un périmètre franc n'est pas encore un mandat."
+      }
+    },
+    {
       "company": "Charles Schwab",
       "company_country": "United States",
       "region": "North America",
@@ -7613,6 +7980,58 @@
         "locks": [],
         "basis_en": "Ava Cado chats with candidates, collects information, schedules interviews and sends offers, cutting hiring from 12 to 4 days and lifting completion from ~50% to 85%; it commits scheduling and offers autonomously.",
         "basis_fr": "Ava Cado dialogue avec les candidats, collecte des informations, planifie les entretiens et envoie les offres, reduisant l'embauche de 12 a 4 jours et portant la completion de ~50% a 85%; il engage rendez-vous et offres de maniere autonome."
+      }
+    },
+    {
+      "id": "choice-hotels-international--charlie",
+      "first_seen_date": "2026-12-07",
+      "company": "Choice Hotels International",
+      "solution_name": "CHARLIE",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Hospitality & Food",
+      "vendor": "Amazon Web Services (AgentCore); Salesforce (Agentforce)",
+      "department": "Franchisee and hotel operations",
+      "industry": "Hotel franchising",
+      "deployment_stage": "production",
+      "use_case": "A virtual teammate offered to franchisees and hotel teams through Choice Hotels' core operating platforms, which the company describes as a round-the-clock digital coach: it responds to staff questions, surfaces insights and holds teams to the brand standards, cutting the time spent hunting for answers. Choice says it expects to expand the agent's ability to help execute routine tasks, which places execution in the future rather than the present. It sits on an enterprise foundation the company built with AWS AgentCore, alongside Salesforce Agentforce.",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://media.choicehotels.com/2026-05-07-Choice-Hotels-International-Unveils-New-Technologies-and-AI-Powered-Solutions-to-Help-Owners-Capture-More-Demand-and-Operational-Excellence",
+          "title": "Choice Hotels International Unveils New Technologies and AI-Powered Solutions to Help Owners Capture More Demand and Operational Excellence",
+          "publisher": "Choice Hotels International",
+          "source_type": "press_release",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.55,
+      "confidence_reason": "The company's own release names the agent and describes its job, and independent trade press confirms in the present tense that Choice offers Charlie to franchisees, which is what settles it as live rather than planned. Beyond that there is nothing: no scale, no adoption figure, no outcome, and the release is a launch announcement covering six products at once.",
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The level is settled by the company's own sentence: Choice expects to expand the agent's ability to help execute routine tasks. An agent that is expected to gain the ability to execute does not have it yet. Today it answers questions and surfaces insights, which is informational, so N2. No lock is documented, and a launch release announcing six products at once is not the place where one would be.",
+        "basis_fr": "Le niveau est tranché par la phrase de l'entreprise elle-même : Choice compte étendre la capacité de l'agent à aider à exécuter des tâches de routine. Un agent dont on espère qu'il gagnera la capacité d'exécuter ne l'a pas encore. Aujourd'hui il répond aux questions et fait remonter des signaux, ce qui est informationnel : N2. Aucun verrou documenté, et un communiqué de lancement annonçant six produits d'un coup n'est pas l'endroit où il s'en trouverait un."
       }
     },
     {
@@ -8864,7 +9283,8 @@
         {
           "metric": "Hours a year the regional government projects each teacher will be freed from routine tasks, a forecast rather than a measurement",
           "value": "about 40",
-          "source_type": "company_official"
+          "source_type": "company_official",
+          "forecast": true
         }
       ],
       "sources": [
@@ -8907,6 +9327,144 @@
       "provenance": "manual",
       "confidence": 0.75,
       "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
+    },
+    {
+      "company": "Con Edison",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Electric & gas utility",
+      "department": "Procurement",
+      "solution_name": "COInsight",
+      "vendor": "Con Edison, in house, on Azure OpenAI",
+      "use_case": "Supply Chain at Con Edison has to know whether a vendor's certificate of insurance actually meets the company's coverage requirements, a check that means reading each certificate and comparing it against internal requirements and risk classifications. COInsight, which the filing calls an agent, scans each certificate, reads the policy and coverage information and compares the result with those requirements, so that Procurement sees where a certificate is missing or non compliant instead of hunting for it. The company states the objective as automating the extraction and review of certificate information so Procurement can identify compliance issues, and files it under business operations with its oversight declared at the company's own Level 1, which it labels user validation.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2010EAA1-0000-C835-B923-DF25317F8D8D%7D",
+          "title": "AI Filing (public redacted version), Case 26-M-0552, including the AI use case inventory and the Generative AI Technology Playbook",
+          "publisher": "Con Edison and Orange and Rockland Utilities (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "achats",
+        "links": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The agent does the reading and the comparing, which is real work and not a suggestion, and then hands a finding to a person: the company declares the oversight at its own first level, user validation, so nothing about a vendor's standing changes until someone acts on the output. That is validated execution and no further. The scope is honestly tiny, and that is the point of a procurement agent that does one conformity check: the certificate test sits squarely on receipt and conformity, with a partial trace on contracting because an insurance certificate is a condition of being contracted with, and the other eight links of the purchasing chain are untouched. No lock is documented. The company requires a registered use case with a named business owner and a named technical owner, and reviews its AI portfolio in three standing bodies, but the filing records no journal of the agent's determinations, no indicator tracked on this perimeter, and no signed mandate stating what the agent may and may not conclude, so all three level three locks stay closed. Note that the company's own Level 1 and Level 3 labels are its internal oversight taxonomy and carry no relation to the N1 to N4 ladder used here.",
+        "basis_fr": "L'agent fait la lecture et la comparaison, ce qui est un vrai travail et non une suggestion, puis remet un constat à un humain : l'entreprise déclare la supervision à son propre premier niveau, la validation par l'utilisateur, de sorte que rien ne change dans la situation d'un fournisseur avant que quelqu'un n'agisse sur la sortie. C'est de l'exécution validée, pas davantage. La portée est honnêtement minuscule, et c'est tout le propos d'un agent achats qui fait un seul contrôle de conformité : le test du certificat se place carrément sur la réception et la conformité, avec une trace partielle sur la contractualisation puisqu'un certificat d'assurance conditionne le fait d'être contractualisé, et les huit autres maillons de la chaîne achats ne sont pas touchés. Aucun verrou documenté. L'entreprise exige un cas d'usage enregistré avec un propriétaire métier nommé et un propriétaire technique nommé, et revoit son portefeuille IA dans trois instances permanentes, mais le dépôt ne consigne ni journal des constats de l'agent, ni indicateur suivi sur ce périmètre, ni mandat signé disant ce que l'agent peut et ne peut pas conclure : les trois verrous du niveau trois restent donc fermés. À noter que les niveaux 1 et 3 cités par l'entreprise relèvent de sa taxonomie interne de supervision et n'ont aucun rapport avec l'escalier N1 à N4 employé ici."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "The source is the company's own filing in New York Public Service Commission case 26-M-0552, where the Commission required the utilities it regulates to inventory their AI systems in operation and state the human oversight on each. That is a stronger footing than an announcement: the company names the system, describes it in its own words and declares its own oversight level, under a regulatory obligation and with counsel's signature. The limits are that the Commission granted a confidential treatment request over part of the filing, so the public version carries nineteen of the twenty five use cases the covering letter says are in operation, and that no figure of effect is published for this one.",
+      "id": "con-edison--coinsight",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
+      "company": "Con Edison",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Electric & gas utility",
+      "department": "Company-wide",
+      "solution_name": "EddyGPT",
+      "vendor": "Con Edison, in house, over Azure AI Foundry and Google Vertex AI",
+      "use_case": "Con Edison built its own enterprise assistant rather than licensing one, and its filing describes EddyGPT (Every Day Discover Your Greatest Potential Together) as available to every Con Edison employee and contractor on the corporate network with no individual licence, on a centrally managed consumption model. One interface fronts several foundation models from OpenAI, Google and Anthropic, reached through Azure AI Foundry and Google Vertex AI, and the user picks the model and adjusts reasoning depth and temperature. The stated work is drafting and refining internal communications, summarising documents, advisories and reports, writing knowledge articles and technical documentation, and development tasks including code generation, debugging and prototyping, with multi file ingestion of PDFs, spreadsheets, code and images. The filing also names two sibling systems the company developed for itself: SPARK, a no code platform on a retrieval augmented architecture where staff build their own cited knowledge assistants, and CELINE, which transcribes and analyses call recordings. The same document records the controls: network restricted access, content filtering, prompt injection protections, and prompts processed transiently rather than stored or used for training.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2010EAA1-0000-C835-B923-DF25317F8D8D%7D",
+          "title": "AI Filing (public redacted version), Case 26-M-0552, including the AI use case inventory and the Generative AI Technology Playbook",
+          "publisher": "Con Edison and Orange and Rockland Utilities (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "observed": 1,
+        "locks": [],
+        "basis_en": "An assistant that proposes and a person who disposes: it drafts, summarises, explains and writes code, and every output is reworked by the employee who asked for it. Nothing in the filing has it act on a system of record, so the ladder holds at assistance. The scope deserves care, because it is tempting to read a deployment open to every employee and contractor as broad reach. Reach across people is not reach across the value chain, which is what this axis measures, and the work described lands mainly on IT and engineering, with thinner traces in management, internal communication and operations. No lock is documented for this use case. The company's enterprise AI policy does require a named business owner and a named technical owner at every governance tier, and three standing bodies review the portfolio, which is further than most entries in this index get. It still falls short of the supervision test, which asks for journaling of what the agent did and tracked indicators on this perimeter, and neither appears. The security controls listed are real but they protect the data, not the agent's behaviour, so they do not open the data lock either, which asks for freshness, completeness and consistency measured on the case's own perimeter.",
+        "basis_fr": "Un assistant qui propose et un humain qui dispose : il rédige, résume, explique et écrit du code, et chaque sortie est reprise par le collaborateur qui l'a demandée. Rien dans le dépôt ne le fait agir sur un système de référence : l'escalier reste donc à l'assistance. La portée mérite de l'attention, car il est tentant de lire un déploiement ouvert à tous les salariés et prestataires comme une portée large. L'étendue sur les personnes n'est pas l'étendue sur la chaîne de valeur, qui est ce que mesure cet axe, et le travail décrit tombe surtout sur l'IT et l'ingénierie, avec des traces plus minces en direction, communication interne et opérations. Aucun verrou n'est documenté pour ce cas. La politique IA d'entreprise exige bien un propriétaire métier nommé et un propriétaire technique nommé à chaque palier de gouvernance, et trois instances revoient le portefeuille, ce qui va plus loin que la plupart des fiches de cet index. Cela reste en deçà du test de supervision, qui demande la journalisation de ce que l'agent a fait et des indicateurs suivis sur ce périmètre : ni l'une ni les autres n'apparaissent. Les contrôles de sécurité listés sont réels mais ils protègent la donnée, pas le comportement de l'agent, et n'ouvrent donc pas davantage le verrou données, qui demande fraîcheur, complétude et cohérence mesurées sur le périmètre du cas."
+      },
+      "confidence": 0.8,
+      "confidence_reason": "The source is Con Edison's own filing in New York Public Service Commission case 26-M-0552, which is a stronger footing than an announcement: the company names the system and describes it in its own words, under a regulatory obligation and with counsel's signature. One reservation is recorded deliberately. This system is described in the enterprise architecture playbook attached to the filing, which sets out the approved generative AI estate, rather than in the inventory of use cases in operation, so the deployment rests on the playbook's own statement that the platform is available to all employees and contractors on the corporate network. No figure of effect is published.",
+      "id": "con-edison--eddygpt",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
+      "company": "Con Edison",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Electric & gas utility",
+      "department": "Engineering",
+      "solution_name": "Meter to Transformer Mapping",
+      "vendor": "C3 AI",
+      "use_case": "Con Edison's records do not reliably say which transformer a given meter hangs off, and the filing puts a number on it: roughly 70,000 to 76,000 meters whose mapping may be wrong, and about 120,000 more whose mapping is uncertain. Until now a mismatch surfaced when an outage exposed it. The deployed system, which the company describes as running on C3 AI's generative and agentic platform, reads smart meter voltage patterns, outage signals and the GIS network model to find probable mismatches without waiting for an outage, then names the most likely transformer, attaches a high, medium or low confidence rating and supplies the supporting evidence for an engineer to review. Con Edison files it under business operations and declares its oversight at the company's own Level 3, which it labels embedded review.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2010EAA1-0000-C835-B923-DF25317F8D8D%7D",
+          "title": "AI Filing (public redacted version), Case 26-M-0552, including the AI use case inventory and the Generative AI Technology Playbook",
+          "publisher": "Con Edison and Orange and Rockland Utilities (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "ops",
+        "links": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "This is the most substantial piece of grid work in the filing and it is still not autonomous. The system detects, diagnoses and recommends: it finds the probable mismatch, names the likely transformer and rates its own confidence, which is further than most of the estate goes. What it does not do is correct the record, and the company is explicit that the evidence is supplied for engineering review, so the asset database changes when an engineer says so. That is validated execution. One warning matters here: the company's own label for this case is Level 3, embedded review, and that is its internal taxonomy, not this index's N3. Reading one as the other would promote an agent on the strength of a coincidence of numbering, which is exactly the move this index exists to refuse. The scope is wide along the diagnostic run of the operations chain, from the meter data through detection, diagnosis, anticipation and the intervention recommendation, with a partial trace on documentation because the supporting evidence travels with the recommendation. It stops dead at planning, execution and quality control. No lock is documented. The confidence rating is a useful habit but it is the agent grading its own output, not freshness, completeness and consistency measured on the perimeter, so the data lock stays closed, and the filing records no signed mandate and no journal or tracked indicator for this case.",
+        "basis_fr": "C'est la pièce de travail réseau la plus substantielle du dépôt, et elle n'est toujours pas autonome. Le système détecte, diagnostique et recommande : il trouve l'écart probable, nomme le transformateur vraisemblable et note sa propre confiance, ce qui va plus loin que la majeure partie du parc. Ce qu'il ne fait pas, c'est corriger l'enregistrement, et l'entreprise dit explicitement que les éléments de preuve sont fournis pour revue par l'ingénierie : la base d'actifs change quand un ingénieur le décide. C'est de l'exécution validée. Un avertissement compte ici : le libellé interne de ce cas est « niveau 3, revue intégrée », et il s'agit de la taxonomie de l'entreprise, pas du N3 de cet index. Lire l'un pour l'autre promouvrait un agent sur la foi d'une coïncidence de numérotation, soit précisément le geste que cet index existe pour refuser. La portée est large sur la partie diagnostique de la chaîne des opérations, depuis la donnée compteur jusqu'à la détection, le diagnostic, l'anticipation et la recommandation d'intervention, avec une trace partielle sur la documentation puisque les éléments de preuve accompagnent la recommandation. Elle s'arrête net à la planification, à l'exécution et au contrôle qualité. Aucun verrou documenté. La note de confiance est une bonne habitude mais c'est l'agent qui note sa propre sortie, non la fraîcheur, la complétude et la cohérence mesurées sur le périmètre : le verrou données reste fermé, et le dépôt ne consigne ni mandat signé ni journal ou indicateur suivi pour ce cas."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "The source is the company's own filing in New York Public Service Commission case 26-M-0552, where the Commission required the utilities it regulates to inventory their AI systems in operation and state the human oversight on each. That is a stronger footing than an announcement: the company names the system, describes it in its own words and declares its own oversight level, under a regulatory obligation and with counsel's signature. The limits are that the Commission granted a confidential treatment request over part of the filing, so the public version carries nineteen of the twenty five use cases the covering letter says are in operation, and that no figure of effect is published for this one.",
+      "id": "con-edison--meter-to-transformer-mapping",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
     },
     {
       "id": "confluent--glean",
@@ -9109,7 +9667,8 @@
         {
           "metric": "Planned scope",
           "value": "≥25 franchisees across ≥25 states/provinces, targeting ~3,000 drive-thrus",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -9284,7 +9843,8 @@
         {
           "metric": "Expected reduction in call handling time",
           "value": "up to 20%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         },
         {
           "metric": "Customer service officers equipped",
@@ -10663,7 +11223,8 @@
         {
           "metric": "Target share of contacts fully automated",
           "value": "75%",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "sources": [
@@ -12672,12 +13233,14 @@
         {
           "metric": "Customer service questions to be automated, as a target",
           "value": "80%",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         },
         {
           "metric": "Onboarding time for a new travel representative, as a target",
           "value": "25% shorter",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "vendor": "Salesforce",
@@ -13109,7 +13672,8 @@
         {
           "metric": "Recruitment strategy and content creation time the company aims to reach, a stated goal rather than a measured result",
           "value": "reduced to minutes",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -13975,12 +14539,14 @@
         {
           "metric": "Instances the chief information officer said the bank would start with, possibly thousands depending on the use cases",
           "value": "hundreds",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         },
         {
           "metric": "Productivity against previous AI tools, as the chief information officer's expectation rather than a measured result",
           "value": "up to three or four times",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-11-27",
@@ -14101,7 +14667,8 @@
         {
           "metric": "Time the five person team is expected to save each year",
           "value": "more than 1,000 hours",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "vendor": "Salesforce",
@@ -14948,6 +15515,72 @@
       "id": "gulf-air--microsoft-foundry"
     },
     {
+      "id": "h-world-group--hua-xiao-ai",
+      "first_seen_date": "2026-12-07",
+      "company": "H World Group",
+      "solution_name": "Hua Xiao AI",
+      "company_country": "China",
+      "region": "East Asia",
+      "sector": "Hospitality & Food",
+      "vendor": "Tencent Cloud (agent development platform); Yunji Technology (delivery robots)",
+      "department": "Guest services",
+      "industry": "Hotel groups",
+      "deployment_stage": "production",
+      "use_case": "A stay assistant built into the Huazhu Club loyalty app and into WeChat, where guests state a request in everyday language: the Wi-Fi code, breakfast, extending a stay, an invoice. It runs on 38 handling workflows covering 152 stay situations, and it is wired into the group's property management system, CRM and ticketing, and into the hotels' equipment, so an item request creates a task and sets the delivery robot moving. Anything that falls outside the 38 workflows is passed to the front desk. H World says it built 95 percent of the systems itself.",
+      "reported_outcomes": [
+        {
+          "metric": "Hotels covered",
+          "value": "more than 10,000 of 13,539 properties as of 30 June",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Tasks carried out",
+          "value": "more than 1.8 million",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Requests handled without human intervention",
+          "value": "more than 70%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Average response time",
+          "value": "under 5 seconds",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.6,
+      "confidence_reason": "The mechanism is described concretely enough to be checked in kind, the rollout timeline is independently reported by the daily Jingji Cankao Bao, and the scale is stated against a known portfolio. But every performance figure is attributed to H World and Tencent Cloud together, which is the operator and its platform vendor, and only one secondary source carries the whole account.",
+      "coda": {
+        "chain": "care",
+        "links": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "observed": 3,
+        "locks": [],
+        "basis_en": "This one acts in the physical world. An item request does not produce an answer, it creates a task and triggers a delivery robot, and more than seven requests in ten are said to complete with no human in the loop. That is execution and commitment, so observed is N3, with the caveat that the figure comes from the operator and its platform vendor jointly. The locks come closer than most and still fall short. The perimeter is genuinely numbered, 38 workflows over 152 stay situations, and the prohibition is testable and enforced: outside those workflows the request goes to the front desk, which is a real escalation path. Against that, no data quality is measured on the agent's perimeter, nobody is named as its owner, there is no journaling or periodic review on the record, and nothing is signed. Counted tasks and response times are operational telemetry, not supervision, so the declared level falls back to N2 and the entry is capped.",
+        "basis_fr": "Celui-ci agit dans le monde physique. Une demande d'objet ne produit pas une réponse : elle crée une tâche et déclenche un robot de livraison, et plus de sept demandes sur dix seraient traitées sans humain dans la boucle. C'est de l'exécution avec engagement, donc N3 observé, sous la réserve que le chiffre vient conjointement de l'exploitant et de son fournisseur de plateforme. Les verrous s'approchent plus que la moyenne et manquent encore. Le périmètre est réellement chiffré, 38 workflows couvrant 152 situations de séjour, et l'interdiction est testable et appliquée : hors de ces workflows, la demande part à la réception, ce qui constitue une vraie voie d'escalade. En face, aucune qualité de données n'est mesurée sur le périmètre de l'agent, personne n'en est nommé propriétaire, ni journalisation ni revue périodique au dossier, et rien n'est signé. Des tâches comptées et des temps de réponse sont de la télémétrie d'exploitation, pas de la supervision : le niveau déclaré retombe à N2 et la fiche est plafonnée."
+      }
+    },
+    {
       "id": "h2e-power--ecostruxure-automation-expert",
       "company": "H2E Power",
       "company_country": "India",
@@ -15352,12 +15985,14 @@
         {
           "metric": "Loan approval time, as anticipated by the lender",
           "value": "30 minutes",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         },
         {
           "metric": "Files expected to go through with no manual check",
           "value": "75%",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "vendor": "Salesforce",
@@ -16161,6 +16796,58 @@
         "locks": [],
         "basis_en": "Computer-vision companion performs visual quality control on chainsaw production plus chatbots for night-shift troubleshooting, with the company expecting to expand from two to forty factories; vendor-only evidence caps observed at 2 and detection/QC at 1.",
         "basis_fr": "Le compagnon de vision realise le controle qualite visuel sur la production de tronconneuses et des chatbots de depannage de nuit, l'entreprise prevoyant de passer de deux a quarante usines; preuve fournisseur uniquement, observed plafonne a 2 et detection/QC a 1."
+      }
+    },
+    {
+      "id": "hyatt-hotels--unnamed-group-request-evaluation-agent",
+      "first_seen_date": "2026-12-07",
+      "company": "Hyatt Hotels",
+      "solution_name": "Unnamed group-request evaluation agent",
+      "solution_named": false,
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Hospitality & Food",
+      "vendor": "",
+      "department": "Group sales",
+      "industry": "Hotel groups",
+      "deployment_stage": "production",
+      "use_case": "One of four agent platforms Hyatt has put into production, built from models by Microsoft, Google, Anthropic and OpenAI. This one evaluates every group request that reaches the hotels, and the chief executive credits it with close to 20 percent productivity gains for the sales teams handling groups. Neither the agent nor the four platforms have been given public names.",
+      "reported_outcomes": [
+        {
+          "metric": "Productivity gain for group sales teams",
+          "value": "nearly 20%",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "The figure is attributed to Mark Hoplamazian, Hyatt's chief executive, speaking about his own company, and the number of production platforms is stated. But the agent has no public name, nothing is said about how it evaluates a request or what it does with the evaluation, and the whole entry rests on three sentences in one trade-press piece.",
+      "coda": {
+        "chain": "vente",
+        "links": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "Evaluating a request is assessment handed to a person, which is why the gain is reported as productivity for the sales teams rather than as requests closed by the agent. The humans still run the group sales cycle; the agent prepares their work. That is N2. No lock is documented, and with no name and no description of the mechanism there is nothing here that could document one.",
+        "basis_fr": "Évaluer une demande, c'est remettre une appréciation à une personne, et c'est bien pourquoi le gain est rapporté en productivité pour les équipes commerciales et non en demandes closes par l'agent. Les humains continuent de mener le cycle de vente groupes ; l'agent prépare leur travail. C'est N2. Aucun verrou documenté, et sans nom ni description du mécanisme, rien ici ne pourrait en documenter un."
       }
     },
     {
@@ -17655,6 +18342,62 @@
       "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
     },
     {
+      "id": "jin-jiang-hotels--jintell",
+      "first_seen_date": "2026-12-07",
+      "company": "Jin Jiang Hotels",
+      "solution_name": "Jintell",
+      "company_country": "China",
+      "region": "East Asia",
+      "sector": "Hospitality & Food",
+      "vendor": "",
+      "department": "Guest services",
+      "industry": "Hotel groups",
+      "deployment_stage": "production",
+      "use_case": "An in-house assistant deployed across the hotels of the group's Chinese subsidiary, more than 3,400 properties, where the daily Economic Observer credits it with independently handling 40 percent of service requests placed by voice. The group separately claims 60 million robot deliveries in 2025 across more than 5,500 properties, and in January it launched an internal AI platform with Feishu, ByteDance's work suite.",
+      "reported_outcomes": [
+        {
+          "metric": "Voice-placed service requests handled independently",
+          "value": "40%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Properties covered",
+          "value": "more than 3,400",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "Named group, named agent, a scale figure and an autonomy figure, all attributed to a national daily rather than to a vendor. What holds this down is how little is described: one sentence, no mechanism, no account of what the agent actually commits when it handles a request, and the whole thing reaches us through a secondary source quoting another newspaper.",
+      "coda": {
+        "chain": "care",
+        "links": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The source says the agent handles 40 percent of voice-placed service requests independently, and stops there. Handling a hotel service request could mean answering it or could mean dispatching someone to fulfil it, and the difference is exactly the difference between N2 and N3. Nothing in the record settles it, so the level stays at validated execution rather than being promoted on an inference. The 60 million robot deliveries belong to the group's fleet, not to this agent, and are not evidence that Jintell commits them. No lock is documented in any form.",
+        "basis_fr": "La source dit que l'agent traite 40 % des demandes de service formulées à la voix de façon autonome, et s'arrête là. Traiter une demande de service hôtelier peut signifier y répondre ou dépêcher quelqu'un pour l'honorer, et c'est précisément la différence entre N2 et N3. Rien au dossier ne tranche : le niveau reste à l'exécution validée plutôt que d'être promu sur une inférence. Les 60 millions de livraisons par robot relèvent de la flotte du groupe, pas de cet agent, et n'établissent pas que Jintell les engage. Aucun verrou n'est documenté sous quelque forme que ce soit."
+      }
+    },
+    {
       "first_seen_date": "2026-11-23",
       "sources": [
         {
@@ -18733,6 +19476,51 @@
       }
     },
     {
+      "id": "lakeland-electric--cayla",
+      "first_seen_date": "2026-12-07",
+      "company": "Lakeland Electric",
+      "solution_name": "CayLa",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "vendor": "Cayenta (with Dial AI)",
+      "department": "Customer service",
+      "industry": "Municipal electric and water utility",
+      "deployment_stage": "announced",
+      "use_case": "A conversational phone agent for the municipal utility's call centre, which fields about 21,000 calls a month for electric and city water customers across more than 210,000 meters, and whose single biggest complaint is waiting. Instead of a press-one phone tree, callers say what they need. In a demonstration for city commissioners CayLa verified an account with a texted authentication code, gave a balance, offered payment-plan options and scheduled a move-in and a move-out in one continuous exchange. At launch it is to be held to routine transactions only, balance inquiries, payment arrangements and service transfers, and to roughly 20 percent of calls, with callers handed to one of the 27 human representatives when they get frustrated, when the matter falls outside that scope, or whenever they ask. The city commission approved a five-year agreement on 2 March 2026 at a first-year cost of 92,500 dollars, and the utility says no posts will be cut.",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://www.lkldnow.com/lakeland-electrics-newest-customer-service-rep-isnt-human/",
+          "title": "Lakeland Electric's Newest Customer Service Rep Isn't Human",
+          "publisher": "LkldNow",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "The evidence is better than most: independent local reporting of a public commission meeting, with the agent named, the vendor named, the accountable manager quoted, the contract price on the record and the intended scope stated out loud. The reason confidence stays at the middle is that the rollout was only expected for the summer of 2026 and no source confirms the agent is actually answering calls, so what is documented is an approved plan and a demonstration, not an operating agent.",
+      "coda": {
+        "chain": "care",
+        "links": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "In the demonstration CayLa set up payment plans and scheduled service transfers, which would be commitment, and the assistant general manager is explicit that this call centre is where business transactions happen. The level is still held at validated execution, because a demonstration staged for commissioners is not an observation of the agent operating, and no source confirms it has taken a live call. The mandate lock is the nearest miss in this index. The perimeter is stated publicly, three transaction types and about a fifth of calls; the prohibitions are testable, out of scope or a frustrated caller goes to a human, and anyone can ask for a person; and a public body approved the thing unanimously on the record. But what the commission signed is a procurement agreement, not a mandate setting out the agent's authority, its reversibility or its review cadence, and no data quality is measured on the perimeter nor any owner named as answerable for the agent itself. Close is not documented.",
+        "basis_fr": "Lors de la démonstration, CayLa a mis en place des échéanciers de paiement et programmé des transferts de service, ce qui relèverait de l'engagement, et le directeur adjoint du service client dit explicitement que ce centre d'appels est le lieu où se font des transactions. Le niveau reste néanmoins tenu à l'exécution validée, parce qu'une démonstration organisée devant des élus n'est pas l'observation d'un agent en fonctionnement, et qu'aucune source ne confirme qu'il a pris un appel réel. Le verrou du mandat est ici l'échec le plus serré de tout l'index. Le périmètre est énoncé publiquement, trois types de transactions et environ un cinquième des appels ; les interdictions sont testables, hors périmètre ou appelant agacé passe à un humain, et chacun peut demander une personne ; et une instance publique a approuvé le dispositif à l'unanimité, au procès-verbal. Mais ce que le conseil municipal a signé est un contrat d'achat, pas un mandat fixant l'autorité de l'agent, sa réversibilité ou sa cadence de revue, et aucune qualité de données n'est mesurée sur le périmètre, ni aucun responsable nommé comme comptable de l'agent lui-même. Être proche n'est pas être documenté."
+      }
+    },
+    {
       "id": "laliga--ai-pods",
       "company": "LALIGA",
       "company_country": "Spain",
@@ -19171,6 +19959,112 @@
       }
     },
     {
+      "company": "Liberty Utilities",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Water and gas utility",
+      "department": "IT & engineering",
+      "solution_name": "Cognizant Autonomous IT Ops Toolkit",
+      "vendor": "Cognizant",
+      "use_case": "The clearest thing in this docket is a sentence a utility wrote about a product with the word autonomous in its name. Liberty Utilities lists the Cognizant Autonomous IT Ops Toolkit in the inventory it filed for both its New York companies, as generative AI assistance for incident, change, problem and knowledge management, and then states what it actually does: current usage is to create and update ServiceNow records and drafts for human use, without executing changes directly on Liberty's target systems. The company classifies the use case as AI assisted, and in the same filings tells the Commission two further things that bear on this entry. It does not currently maintain a finalised, standalone AI specific governance policy or standard, and the use cases it has identified do not independently control utility assets or make final operational decisions, with users free to reject, correct or discontinue any AI generated output.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C528-A459-487778521FA3%7D",
+          "title": "Liberty NYW AI Utilization Response, Case 26-M-0552, with Appendix A, AI Systems and Use Case Inventory",
+          "publisher": "Liberty Utilities (New York Water) Corp. (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C71A-BD0C-AD424B340092%7D",
+          "title": "Liberty SLG AI Utilization Response, Case 26-M-0552, with Appendix A, AI Systems and Use Case Inventory",
+          "publisher": "Liberty Utilities (St. Lawrence Gas) Corp. (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "ops",
+        "links": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "A product sold as autonomous, placed by its operator at validated execution, in writing, to a regulator. The toolkit does real work: it writes and updates the records, which is why documentation is the one link fully instrumented, and it assists on diagnosis, on what to do next and on the knowledge that accumulates afterwards. What it does not do is the thing its name promises. Liberty states that it executes no change on the target systems, so the part of the operations chain where an action lands is empty, and the level stops where the company stops it. This is the shape of agent washing seen from the buyer's side rather than the seller's: the vendor's name claims the top of the ladder, the operator's own description sits two rungs below, and the gap is not hidden in either direction. No lock is documented, and here the absence is not an oversight but a statement: the company says in the same filing that it has no finalised, standalone AI governance policy or standard. There is therefore no measured data perimeter, no signed mandate with numbered bounds, and no named owner with journaling and reviewed indicators for this toolkit. The enterprise controls it does apply, over cybersecurity, data protection, change management and third party risk, are real, but they govern the technology estate rather than this agent's conduct.",
+        "basis_fr": "Un produit vendu comme autonome, placé par son exploitant à l'exécution validée, par écrit, auprès d'un régulateur. L'outil fait un vrai travail : il écrit et met à jour les enregistrements, ce qui explique que la documentation soit le seul maillon pleinement instrumenté, et il assiste sur le diagnostic, sur la suite à donner et sur la connaissance qui s'accumule ensuite. Ce qu'il ne fait pas, c'est ce que son nom promet. Liberty déclare qu'il n'exécute aucun changement sur les systèmes cibles : la partie de la chaîne des opérations où une action atterrit est donc vide, et le niveau s'arrête là où l'entreprise l'arrête. C'est la forme de l'agent washing vue du côté de l'acheteur plutôt que du vendeur : le nom du fournisseur revendique le haut de l'escalier, la description de l'exploitant se tient deux barreaux plus bas, et l'écart n'est dissimulé dans aucun des deux sens. Aucun verrou documenté, et ici l'absence n'est pas un oubli mais une déclaration : l'entreprise dit dans le même dépôt n'avoir aucune politique ni norme de gouvernance IA finalisée et autonome. Il n'y a donc ni périmètre de données mesuré, ni mandat signé à bornes chiffrées, ni propriétaire nommé avec journalisation et indicateurs revus pour cet outil. Les contrôles d'entreprise qu'elle applique bien, en cybersécurité, protection des données, gestion du changement et risque tiers, sont réels, mais ils régissent le parc technologique et non la conduite de cet agent."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "Two separately signed filings, one for the water company and one for the gas company, in New York Public Service Commission case 26-M-0552, where the Commission required each regulated utility to inventory its AI systems and state the human oversight on each. Both name the product and both carry the same declaration, which is stronger than a single source. Two limits are worth recording. The appendix is filed as a scan rather than as text, so it was read by running optical character recognition over the page, and the inventory table's columns interleave when read that way, which is why only the plainly legible sentences are relied on here. And the filings publish no figure of effect for this deployment, nor any count of users or volumes.",
+      "id": "liberty-utilities--cognizant-autonomous-it-ops-toolkit",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
+      "company": "Liberty Utilities",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Water and gas utility",
+      "department": "Customer service",
+      "solution_name": "NICE CXone Copilot for Call Center Agents",
+      "vendor": "NICE",
+      "use_case": "Liberty Utilities inventories this one under customer service and customer experience management for both its New York companies, and classifies it as AI advisory. It gives contact centre agents real time help during a call, analysing the customer interaction and surfacing relevant guidance and knowledge, and it writes the summary of the interaction afterwards so that agents do less manual post call documentation. The filings add the condition that matters: Liberty's own requirements call for agents to review and edit those summaries before they become system of record information, in the scenarios where that applies. Both filings also state that the identified use cases do not independently control utility assets or make final operational decisions, and that users may reject, correct or discontinue an AI generated output.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C528-A459-487778521FA3%7D",
+          "title": "Liberty NYW AI Utilization Response, Case 26-M-0552, with Appendix A, AI Systems and Use Case Inventory",
+          "publisher": "Liberty Utilities (New York Water) Corp. (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF03FE6A1-0000-C71A-BD0C-AD424B340092%7D",
+          "title": "Liberty SLG AI Utilization Response, Case 26-M-0552, with Appendix A, AI Systems and Use Case Inventory",
+          "publisher": "Liberty Utilities (St. Lawrence Gas) Corp. (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "care",
+        "links": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The agent writes something that lands in the record, which is more than guidance, and a person signs it off before it does, which is less than delegation. That is validated execution read from the company's own condition rather than from the product's description: summaries are reviewed and edited by the agent before becoming system of record information. During the call itself the copilot only advises, so the answer link is partial, as are the context it pulls and the technical resolution it helps along. The scope is narrow and sits oddly in one place: the fullest link is post contact follow up, because the documentation of the call is the part the agent actually produces. It never touches the account, never touches a payment, never takes the contact in or hands it on. No lock is documented. Liberty tells the Commission in the same filings that it has no finalised, standalone AI governance policy or standard, so nothing measures this perimeter's data, no signed mandate bounds the copilot, and no named owner with journaling and reviewed indicators is recorded for it. The review requirement is a control on the output, and a real one, but a condition of use is not a documented supervision regime.",
+        "basis_fr": "L'agent écrit quelque chose qui atterrit dans le dossier, ce qui est plus que du conseil, et un humain le valide avant que cela n'arrive, ce qui est moins que de la délégation. C'est de l'exécution validée, lue dans la condition posée par l'entreprise elle-même plutôt que dans la description du produit : les résumés sont revus et corrigés par le conseiller avant de devenir information du système de référence. Pendant l'appel, le copilote ne fait que conseiller : le maillon réponse est donc partiel, comme le contexte qu'il va chercher et la résolution technique qu'il facilite. La portée est étroite et se place curieusement : le maillon le plus plein est le suivi post-contact, parce que la documentation de l'appel est la part que l'agent produit réellement. Il ne touche jamais au compte, jamais à un paiement, ne prend jamais le contact en charge ni ne le transmet. Aucun verrou documenté. Liberty indique à la Commission dans les mêmes dépôts n'avoir aucune politique ni norme de gouvernance IA finalisée et autonome : rien ne mesure les données de ce périmètre, aucun mandat signé ne borne le copilote, et aucun propriétaire nommé avec journalisation et indicateurs revus n'est consigné pour lui. L'exigence de relecture est un contrôle sur la sortie, et un vrai, mais une condition d'usage n'est pas un régime de supervision documenté."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "Two separately signed filings, one for the water company and one for the gas company, in New York Public Service Commission case 26-M-0552, where the Commission required each regulated utility to inventory its AI systems and state the human oversight on each. Both name the product and both carry the same declaration, which is stronger than a single source. Two limits are worth recording. The appendix is filed as a scan rather than as text, so it was read by running optical character recognition over the page, and the inventory table's columns interleave when read that way, which is why only the plainly legible sentences are relied on here. And the filings publish no figure of effect for this deployment, nor any count of users or volumes.",
+      "id": "liberty-utilities--nice-cxone-copilot-for-call-center-agents",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
       "company": "LINE Yahoo",
       "company_country": "Japan",
       "region": "East Asia",
@@ -19281,7 +20175,8 @@
         {
           "metric": "Annual fan inquiries projected to be automated",
           "value": "300,000+",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-31",
@@ -22313,7 +23208,8 @@
         {
           "metric": "Design target for contract review time",
           "value": "halved",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "sources": [
@@ -22844,6 +23740,99 @@
       }
     },
     {
+      "company": "National Grid",
+      "company_country": "United Kingdom",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Electric & gas utility",
+      "department": "Company-wide",
+      "solution_name": "GridGPT",
+      "vendor": "Undisclosed",
+      "use_case": "GridGPT appears in National Grid's filing as an internal AI assistant in operation, used to streamline workflows, improve the employee experience and help staff reach information more efficiently. The company classes it as a large language model and declares its agency level as assisted, a rung it defines in the same document as structured human in the loop: goals are set by a human, and all actions and decisions require human review and approval. The filing covers the group's New York entities, The Brooklyn Union Gas Company, KeySpan Gas East and Niagara Mohawk Power, all trading as National Grid, and the inventory it belongs to is one the company titles an inventory of its in-operation AI system use cases, which rules out the reading of an assistant merely approved for use.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B3054E6A1-0000-CF18-A52D-3CEAF3E2C1EB%7D",
+          "title": "NG AI Use Case Inventory and Governance Framework, Response to the Order Initiating Proceeding, Case 26-M-0552",
+          "publisher": "National Grid (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The level rests on the company's own declaration rather than on an inference of mine, which is the rare luxury this source affords: National Grid places the assistant at assisted agency and spells out what that means, that all actions and decisions require human review and approval. An assistant that retrieves and answers within a workflow is doing the work and handing it over for validation, so validated execution is the right rung, and the company's own wording forbids anything above it. The scope is thin and spread: partial traces on management, operations, people and IT, which is what an internal assistant looks like when it is described by function rather than by headcount. No lock is documented for this case. The governance framework around it is genuinely substantial, with an AI risk taxonomy, a responsible AI policy owned by a named team in the Chief Data Office, internal and external risk assessments and a policy clause requiring that all autonomous AI carry a mechanism letting a human override it in its entirety and at the level of a specific task or decision. None of that is the same as the three things level three asks for on this perimeter: freshness, completeness and consistency measured on this case's data, a signed mandate with numbered bounds for this assistant, and a named owner with journaling and reviewed indicators for it. An override clause is a condition of deployment, not a record of supervision.",
+        "basis_fr": "Le niveau repose sur la déclaration de l'entreprise elle-même et non sur une inférence de ma part, luxe rare que permet cette source : National Grid place l'assistant en « agentivité assistée » et explicite ce que cela veut dire, à savoir que toutes les actions et décisions exigent revue et approbation humaines. Un assistant qui va chercher et répond au sein d'un flux de travail fait le travail et le remet pour validation : l'exécution validée est le bon barreau, et la formulation de l'entreprise interdit tout ce qui est au-dessus. La portée est mince et diffuse : traces partielles sur la direction, les opérations, les ressources humaines et l'IT, ce à quoi ressemble un assistant interne quand on le décrit par fonction plutôt que par nombre d'utilisateurs. Aucun verrou documenté pour ce cas. Le cadre de gouvernance qui l'entoure est pourtant substantiel : taxonomie des risques IA, politique d'IA responsable portée par une équipe nommée au sein du Chief Data Office, évaluations de risque internes et externes, et une clause de politique exigeant que toute IA autonome embarque un mécanisme permettant à un humain de la neutraliser entièrement comme au niveau d'une tâche ou d'une décision précise. Rien de tout cela n'équivaut aux trois choses que le niveau trois réclame sur ce périmètre : fraîcheur, complétude et cohérence mesurées sur les données de ce cas, un mandat signé à bornes chiffrées pour cet assistant, et un propriétaire nommé avec journalisation et indicateurs revus pour lui. Une clause de neutralisation est une condition de déploiement, pas une trace de supervision."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "The source is National Grid's own filing in New York Public Service Commission case 26-M-0552, in a table the company titles an inventory of its in-operation AI system use cases, with an agency level declared for each against a five-level scale the company sets out in the same document. A regulated filer describing its own estate to its regulator is about as good as a company source gets. The limits are that the filing covers the New York gas and electric entities only, so it says nothing about the group's other markets, and that it reports no figure of effect for this use case.",
+      "id": "national-grid--gridgpt",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
+      "company": "National Grid",
+      "company_country": "United Kingdom",
+      "region": "North America",
+      "sector": "Energy & Utilities",
+      "industry": "Electric & gas utility",
+      "department": "Customer service",
+      "solution_name": "Unnamed Microsoft Copilot customer and stakeholder service agents",
+      "solution_named": false,
+      "vendor": "Microsoft",
+      "use_case": "The entry National Grid files for its customer facing agents is worth reading for what it declines to claim. Microsoft Copilot agents, it says, are used to classify inquiries, retrieve authorised case information, draft responses and recommend routing or next steps for customer and stakeholder service. The company gives this family no product name, and declares its agency level as zero, the bottom of the five-rung scale it sets out in the same filing, defined there as human in the lead: the AI only produces outputs when prompted by a human. Four further Copilot agent families in the same inventory carry the same zero agency declaration, covering reporting and compliance support, employee knowledge, field and engineering support, and workflow automation within configured permissions.",
+      "deployment_stage": "production",
+      "reported_outcomes": [],
+      "sources": [
+        {
+          "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B3054E6A1-0000-CF18-A52D-3CEAF3E2C1EB%7D",
+          "title": "NG AI Use Case Inventory and Governance Framework, Response to the Order Initiating Proceeding, Case 26-M-0552",
+          "publisher": "National Grid (filed with the New York State Public Service Commission)",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "coda": {
+        "chain": "care",
+        "links": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "observed": 1,
+        "locks": [],
+        "basis_en": "A customer service agent fleet that the operator itself puts on the bottom rung of its own ladder. National Grid's zero agency means the AI only produces outputs when a human prompts it, so the agents classify, retrieve, draft and recommend, and an adviser decides and acts: the agent proposes, the human does. That is assistance, and it is the company's own reading, not a cap I have imposed. Worth stating plainly, because the opposite claim is everywhere: a utility that has put Copilot agents into the hands of its customer service teams describes them, to its regulator, as producing nothing unless asked. The scope follows: real work on triage and on pulling the authorised case context, partial traces on the answer itself because it is drafted and not sent, on technical resolution and on handing over to a human, and nothing at all on account action, on any financial step, on follow-up or on loyalty. The agents do not touch the customer's account. No lock is documented, and at this level none is required, since the locks govern the step up to delegation. The absence is still worth recording, because the declaration is what holds the level here: nothing in the filing measures this perimeter's data, bounds these agents in a signed mandate or journals what they produced.",
+        "basis_fr": "Une flotte d'agents de service client que l'exploitant lui-même place au barreau le plus bas de sa propre échelle. L'« agentivité zéro » de National Grid signifie que l'IA ne produit de sortie que lorsqu'un humain la sollicite : les agents classent, récupèrent, rédigent et recommandent, et un conseiller décide et agit. L'agent propose, l'humain fait. C'est de l'assistance, et c'est la lecture de l'entreprise, pas un plafond que je lui impose. Cela vaut d'être dit clairement, parce que l'affirmation inverse est partout : un distributeur qui a mis des agents Copilot entre les mains de ses équipes de service client les décrit, auprès de son régulateur, comme ne produisant rien sans qu'on le leur demande. La portée suit : du vrai travail sur la qualification et sur la récupération du dossier autorisé, des traces partielles sur la réponse elle-même puisqu'elle est rédigée et non envoyée, sur la résolution technique et sur le passage à un humain, et rien du tout sur l'action au compte, sur une quelconque étape financière, sur le suivi ou sur la fidélisation. Les agents ne touchent pas au compte du client. Aucun verrou documenté, et à ce niveau aucun n'est exigé puisque les verrous commandent le passage à la délégation. L'absence mérite tout de même d'être consignée, car c'est la déclaration qui tient le niveau ici : rien dans le dépôt ne mesure les données de ce périmètre, ne borne ces agents dans un mandat signé ni ne journalise ce qu'ils ont produit."
+      },
+      "confidence": 0.85,
+      "confidence_reason": "The source is National Grid's own filing in New York Public Service Commission case 26-M-0552, in a table the company titles an inventory of its in-operation AI system use cases, with an agency level declared for each against a five-level scale the company sets out in the same document. A regulated filer describing its own estate to its regulator is about as good as a company source gets. The limits are that the filing covers the New York gas and electric entities only, so it says nothing about the group's other markets, and that it reports no figure of effect for this use case.",
+      "id": "national-grid--unnamed-microsoft-copilot-customer-and-stakeholder-service-agents",
+      "first_seen_date": "2026-12-07",
+      "provenance": "manual"
+    },
+    {
       "id": "natura--busca-inteligente",
       "company": "Natura",
       "company_country": "Brazil",
@@ -22980,15 +23969,15 @@
           "retrieved_date": "2026-08-27"
         },
         {
-          "url": "https://personal.nedbank.co.za/contact/Enbi-chat.html",
-          "title": "Chat to Enbi, your 24/7 digital banking assistant",
+          "url": "https://web.archive.org/web/20260927170117/https://personal.nedbank.co.za/contact/Enbi-chat.html",
+          "title": "Chat to Enbi, your 24/7 digital banking assistant (Internet Archive snapshot)",
           "publisher": "Nedbank",
           "source_type": "company_official",
-          "retrieved_date": "2026-08-27"
+          "retrieved_date": "2026-12-07"
         }
       ],
       "confidence": 0.7,
-      "confidence_reason": "Named assistant, bank and vendor confirmed via official and vendor sources; original launch 2021 but actively evolved with AI through 2025.",
+      "confidence_reason": "Named assistant, bank and vendor confirmed via official and vendor sources; original launch 2021 but actively evolved with AI through 2025. The bank's own page on Enbi has since been taken down and is cited from a 27 September 2026 Internet Archive snapshot, which still carries the description relied on here.",
       "coda": {
         "chain": "care",
         "links": [
@@ -23362,7 +24351,8 @@
         {
           "metric": "Seats being provisioned under a twelve month onboarding plan, with full deployment targeted for October 2026",
           "value": "505,000",
-          "source_type": "company_official"
+          "source_type": "company_official",
+          "forecast": true
         },
         {
           "metric": "Admin time saved per staff/day (trial)",
@@ -23372,7 +24362,8 @@
         {
           "metric": "Users onboarded within first six months (target)",
           "value": "200,000",
-          "source_type": "company_official"
+          "source_type": "company_official",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -24308,6 +25299,57 @@
       "provenance": "manual",
       "confidence": 0.75,
       "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
+    },
+    {
+      "id": "one-new-zealand--network-concierge",
+      "first_seen_date": "2026-12-07",
+      "company": "One New Zealand",
+      "solution_name": "Network Concierge",
+      "company_country": "New Zealand",
+      "region": "Oceania",
+      "sector": "Telecommunications",
+      "vendor": "Amazon Web Services (Amazon Bedrock)",
+      "department": "Mobile networks",
+      "industry": "Mobile network operators",
+      "deployment_stage": "production",
+      "use_case": "When a customer reported a coverage problem, the network and customer service teams had to jump between several tools to work out what had happened. Network Concierge collapses that: a representative enters the customer's details and asks the agent how their local network has been performing, and it gathers performance data, alarms and past incidents from the separate systems into one summary of what is happening and what to do next. The same Bedrock plumbing is used during storms and outages to work out which sites are running low on backup power and which matter most to the network, then advise where the mobile generators should go first. That was used in anger during severe weather in the South Island.",
+      "reported_outcomes": [
+        {
+          "metric": "Time to analyse network-related customer complaints",
+          "value": "down 80%",
+          "source_type": "company_official"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://media.one.nz/networkconcierge",
+          "title": "One NZ improves its customer experience even further",
+          "publisher": "One New Zealand",
+          "source_type": "company_official",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.6,
+      "confidence_reason": "A first-person account from the operator, naming the agent, the platform it runs on and the general manager of mobile networks, with one clean figure and a real storm it was used in. What is missing is anyone independent: there is no third-party measurement of the 80 percent, no baseline, and no statement of how many complaints pass through the agent.",
+      "coda": {
+        "chain": "ops",
+        "links": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "The agent gathers and reads, then hands a human a summary of what is happening and what to do next. In the outage case it goes as far as advising where generators should go first, which is still advice: the engineers decide and the trucks are dispatched by people. That is preparation, so N2, and nothing in the account suggests the agent commits anything. One NZ's published position on responsible AI is that the AI makes the recommendations and a human is always accountable, which is consistent with the level but is a principle rather than a documented lock: no named owner for this agent, no journaling, no reviewed KPI, and no data quality measured on its perimeter.",
+        "basis_fr": "L'agent rassemble et lit, puis remet à un humain un résumé de ce qui se passe et de la suite à donner. Dans le cas des coupures, il va jusqu'à conseiller où envoyer les groupes électrogènes, ce qui reste un conseil : les ingénieurs décident et des humains dépêchent les camions. C'est de la préparation, donc N2, et rien dans le récit ne suggère que l'agent engage quoi que ce soit. La position publiée de One NZ sur l'IA responsable est que l'IA formule les recommandations et qu'un humain reste toujours responsable, ce qui est cohérent avec le niveau mais relève du principe, pas du verrou documenté : aucun propriétaire nommé pour cet agent, pas de journalisation, pas de KPI revu, aucune qualité de données mesurée sur son périmètre."
+      }
     },
     {
       "id": "opentable--agentforce",
@@ -26364,6 +27406,130 @@
       }
     },
     {
+      "id": "qbe--aurora",
+      "first_seen_date": "2026-12-07",
+      "company": "QBE",
+      "solution_name": "Aurora",
+      "company_country": "Australia",
+      "region": "Europe",
+      "sector": "Insurance",
+      "vendor": "Aurora (built with QBE Ventures)",
+      "department": "Marine underwriting",
+      "industry": "Specialty insurance",
+      "deployment_stage": "production",
+      "use_case": "An embedded lead algorithmic underwriting capability, live since March 2026 on QBE's British Marine Yacht Protection and Indemnity product, which takes a broker's unstructured email submission and carries it through validation, underwriting and pricing checks, document generation, binding and certificate issuance in under ten minutes, against several days before. Instant certificates matter in this market because a yacht cannot clear port without one. The system runs inside QBE's own systems, controls and appetite, keeps a full audit trail with structured data capture, feeds real-time portfolio monitoring, and Aurora's model around it supports referral workflows and delegated authority. QBE and Aurora present it as the first time a major carrier has run end-to-end lead algorithmic underwriting on complex specialty risks.",
+      "reported_outcomes": [
+        {
+          "metric": "Quote-to-bind time for a complex risk",
+          "value": "under ten minutes, against several days before",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Document generation time",
+          "value": "from about five hours to seconds",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.reinsurancene.ws/qbe-and-aurora-launch-fully-automated-underwriting-for-complex-marine-risks/",
+          "title": "QBE and Aurora launch fully automated underwriting for complex marine risks",
+          "publisher": "Reinsurance News",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://cirmagazine.com/cir/c2026031903.php",
+          "title": "QBE and Aurora automate complex underwriting with new algorithmic capability",
+          "publisher": "CIR Magazine",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/qbe-aurora-unveil-algorithmic-underwriting-deal-569298.aspx",
+          "title": "QBE, Aurora unveil algorithmic underwriting deal",
+          "publisher": "Insurance Business",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.6,
+      "confidence_reason": "Three trade outlets carry it and they agree on the mechanism and the figures, which is more corroboration than most entries have. Two things hold it here rather than higher. All three accounts derive from the same news release, as one of them says outright, so this is one source wearing three mastheads. And QBE Ventures seeded Aurora in October 2024, which makes the carrier an investor in the supplier whose capability it is attesting.",
+      "coda": {
+        "chain": "vente",
+        "links": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        "observed": 4,
+        "locks": [
+          "mandate",
+          "supervision"
+        ],
+        "basis_en": "This is the first entry in the index observed at N4, and the reason is binding. The chain runs from an unstructured broker email to an issued certificate with no human in it, and binding commits the insurer contractually while the certificate lets a yacht leave port: the agent does not prepare a transaction, it completes one. Two qualifications belong on the record. The pricing is the real-time application of QBE's own underwriting, pricing and tax criteria rather than model judgement, so the autonomy lies in the chaining and in the commitment, not in the risk decision. And the whole account descends from one news release. On the locks, this is the best-documented governance in the index. The mandate holds: a stated perimeter of one product, operation confined to QBE's systems, controls and appetite, referral workflows and delegated authority for what falls outside. Supervision holds too, and by a wider margin than the entries that currently carry it: a full audit trail with structured data capture is full journaling, and real-time portfolio monitoring is a tracked indicator. The data lock is what fails. Automated validation of an inbound submission is not freshness, completeness and consistency measured on the perimeter, and because the three locks are not all present the declared level falls all the way back to N2. An agent that binds insurance on its own is declared at the same level as a chatbot, and that is the gap this index exists to show.",
+        "basis_fr": "C'est la première fiche de l'index observée à N4, et la raison tient en un mot : la liaison. La chaîne va du courriel non structuré d'un courtier au certificat émis sans humain dedans, et lier engage contractuellement l'assureur tandis que le certificat permet au yacht de quitter le port : l'agent ne prépare pas une transaction, il en achève une. Deux réserves doivent figurer au dossier. La tarification est l'application en temps réel des critères de souscription, de tarification et de fiscalité propres à QBE, non un jugement de modèle : l'autonomie réside dans l'enchaînement et dans l'engagement, pas dans la décision de risque. Et tout le récit descend d'un unique communiqué. Sur les verrous, c'est la gouvernance la mieux documentée de l'index. Le mandat tient : un périmètre énoncé d'un seul produit, un fonctionnement circonscrit aux systèmes, contrôles et appétit de QBE, des circuits de renvoi et une autorité déléguée pour ce qui en sort. La supervision tient aussi, et plus largement que pour les fiches qui la portent aujourd'hui : une piste d'audit complète avec capture structurée est une journalisation complète, et le suivi de portefeuille en temps réel est un indicateur suivi. C'est le verrou des données qui manque. La validation automatique d'une soumission entrante n'est pas une fraîcheur, une complétude et une cohérence mesurées sur le périmètre, et comme les trois verrous ne sont pas tous réunis, le niveau déclaré retombe jusqu'à N2. Un agent qui lie seul un contrat d'assurance est déclaré au même niveau qu'un agent conversationnel, et c'est précisément l'écart que cet index existe pour montrer."
+      }
+    },
+    {
+      "id": "qbe--cyber-underwriting-ai-assistant",
+      "first_seen_date": "2026-12-07",
+      "company": "QBE",
+      "solution_name": "Cyber Underwriting AI Assistant",
+      "company_country": "Australia",
+      "region": "North America",
+      "sector": "Insurance",
+      "vendor": "",
+      "department": "Cyber underwriting",
+      "industry": "Commercial insurance",
+      "deployment_stage": "production",
+      "use_case": "A generative AI assistant that performs the first pass on broker submissions, checking them for completeness, judging whether they sit inside QBE's appetite and assessing how effective the proposed risk controls are, so that underwriters open a file that has already been sorted. It launched for North American cyber underwriters in December 2023, reached European cyber underwriters the following April and has since been extended to Asia, and QBE has built a comparable tool for workers' compensation underwriters in Hong Kong and Singapore.",
+      "reported_outcomes": [
+        {
+          "metric": "Submission review time",
+          "value": "down 65%",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.insurancebusinessmag.com/uk/news/breaking-news/qbe-expands-ai-to-boost-underwriting-efficiency-499804.aspx",
+          "title": "QBE expands AI to boost underwriting efficiency",
+          "publisher": "Insurance Business",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.6,
+      "confidence_reason": "Trade coverage with the group executive for technology and operations named and quoted, a single clean figure, and a rollout history specific enough to check: December 2023 in North America, April 2024 in Europe, then Asia. The 65 percent is QBE's own measurement with no baseline published, and one outlet carries the account.",
+      "coda": {
+        "chain": "vente",
+        "links": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "An initial screen: completeness, appetite, the effectiveness of the risk controls. The underwriter still selects the risk, and QBE's own framing is that the point is to let underwriters look at more submissions and improve risk selection, which is a statement about human capacity. The executive quoted adds that the initiatives deliberately include a human element. N2, with no lock documented.",
+        "basis_fr": "Un premier tri : complétude, appétit, efficacité des mesures de maîtrise du risque. Le souscripteur sélectionne toujours le risque, et la formulation de QBE elle-même est que l'objet est de permettre aux souscripteurs d'examiner davantage de soumissions et d'améliorer la sélection, ce qui est un énoncé sur la capacité humaine. Le dirigeant cité ajoute que ces initiatives comportent délibérément une part humaine. N2, aucun verrou documenté."
+      }
+    },
+    {
       "company": "Qiaokou District, Wuhan",
       "company_country": "China",
       "region": "East Asia",
@@ -26925,12 +28091,14 @@
         {
           "metric": "Anticipated prospect outreach/response increase",
           "value": "10%",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         },
         {
           "metric": "Anticipated admin time decrease",
           "value": "10%",
-          "source_type": "vendor_case_study"
+          "source_type": "vendor_case_study",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -27204,7 +28372,8 @@
         {
           "metric": "target user base",
           "value": "500M+ Jio users",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -27476,7 +28645,8 @@
         {
           "metric": "UK customers targeted at rollout",
           "value": "13 million",
-          "source_type": "news_media"
+          "source_type": "news_media",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -31651,11 +32821,11 @@
       "first_seen_date": "2026-08-27",
       "sources": [
         {
-          "url": "https://www.telefonica.com/en/transformation-handbooks/innovation-handbook/aura-telefonicas-artificial-intelligence/",
-          "title": "Aura, Telefónica's Artificial Intelligence",
+          "url": "https://web.archive.org/web/20261009213120/https://www.telefonica.com/en/transformation-handbooks/innovation-handbook/aura-telefonicas-artificial-intelligence/",
+          "title": "Aura, Telefónica's Artificial Intelligence (Internet Archive snapshot)",
           "publisher": "Telefónica",
           "source_type": "company_official",
-          "retrieved_date": "2026-08-27"
+          "retrieved_date": "2026-12-07"
         },
         {
           "url": "https://news.microsoft.com/transform/aura-telefonicas-ai-learns-the-language-of-people-to-transform-customer-engagement/",
@@ -31666,7 +32836,7 @@
         }
       ],
       "confidence": 0.8,
-      "confidence_reason": "Named assistant with company-official interaction figures and multi-country deployment, though it predates 2024 with recent GenAI upgrades.",
+      "confidence_reason": "Named assistant with company-official interaction figures and multi-country deployment, though it predates 2024 with recent GenAI upgrades. Telefónica's own handbook page has since been withdrawn and is cited from a 9 October 2026 Internet Archive snapshot, which still carries the channel count and the interaction figure relied on here.",
       "coda": {
         "chain": "care",
         "links": [
@@ -33135,12 +34305,37 @@
       "department": "Customer operations",
       "solution_name": "Nova",
       "vendor": "",
-      "use_case": "Nova ingests customer orders arriving by email, interprets their context and writes the data into Unilever's SAP backbone, and works the claims process by validating an order to establish whether the customer is at fault. It is one of eight agents rolled out worldwide and is about to go live in North America.",
+      "use_case": "A system of five agents built on Microsoft Foundry that takes the first step of the order-to-cash process. Customer orders arrive as emails, spreadsheets and photographs of paper forms; four of the agents read the message, work out its context and extract the order, and a fifth checks their result before the order is written into Unilever's SAP backbone. Anything missing or unusual goes to a person. Keying one order in by hand used to take 15 to 20 minutes. The agents also work the claims process, validating an order to establish whether the customer is at fault. Unilever serves about 300,000 direct customers, from supermarket chains to local distributors, and designed the system around the formats those customers already use rather than asking them to adopt its own.",
       "deployment_stage": "pilot",
       "reported_outcomes": [
         {
-          "metric": "Agents rolled out worldwide",
-          "value": "eight",
+          "metric": "Time to handle the first step of order-to-cash",
+          "value": "about 90 seconds, against 15 to 20 minutes by hand",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Orders passing through with no manual work, in the pilot markets",
+          "value": "95%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Refund claim settlement",
+          "value": "twice as fast",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "New customer onboarding time",
+          "value": "down 90%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Pilot markets",
+          "value": "eleven",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Agents in the system",
+          "value": "five, four reading and one checking",
           "source_type": "news_media"
         },
         {
@@ -33156,32 +34351,41 @@
           "publisher": "Consumer Goods Technology",
           "source_type": "news_media",
           "retrieved_date": "2026-10-11"
+        },
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/unilever-cuts-order-processing-to-90-seconds-with-ai-agents/",
+          "title": "Unilever Cuts Order Processing to 90 Seconds With AI Agents",
+          "publisher": "PYMNTS",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
         }
       ],
       "coda": {
         "chain": "supply",
         "links": [
           0,
-          0,
+          2,
+          2,
           2,
           1,
-          0,
           0,
           1,
           2,
           1,
           0
         ],
-        "observed": 2,
-        "locks": [],
-        "basis_en": "Nova interprets incoming orders and writes them into SAP, and validates claims to establish fault, which is close to execution, but no source states that an order or a claim decision is committed without a human, and the North American go live is still ahead. Observed N2.",
-        "basis_fr": "Nova interprète les commandes entrantes et les écrit dans SAP, et valide les réclamations pour établir la responsabilité, ce qui approche l'exécution, mais aucune source n'affirme qu'une commande ou une décision de réclamation est engagée sans humain, et la mise en service nord-américaine reste à venir. Observé N2."
+        "observed": 3,
+        "locks": [
+          "mandate"
+        ],
+        "basis_en": "The fifth agent checks the work of the other four and the order is then entered into SAP by the agents themselves, with 95 percent of orders in the pilot markets passing through with no manual work at all. Writing an order into the system of record is a commitment, not a recommendation, so this is execution and commitment: N3. The check that precedes it is a machine check, which is what distinguishes this from validated execution. The mandate lock holds, and on better evidence than most: the perimeter is stated, the first step of order-to-cash in eleven named pilot markets, and the prohibition is testable and enforced, since anything missing or unusual leaves the agents and goes to a person. Supervision fails for want of journaling and a named owner, and no data quality is measured on the perimeter, so the declared level stays at N2 and the entry is capped.",
+        "basis_fr": "Le cinquième agent vérifie le travail des quatre autres, puis la commande est saisie dans SAP par les agents eux-mêmes, 95 % des commandes des marchés pilotes passant sans aucune intervention manuelle. Écrire une commande dans le système de référence est un engagement, pas une recommandation : c'est donc de l'exécution avec engagement, N3. Le contrôle qui précède est un contrôle machine, et c'est ce qui distingue ce cas de l'exécution validée. Le verrou du mandat tient, sur de meilleures preuves que la plupart : le périmètre est énoncé, la première étape de l'ordre au paiement dans onze marchés pilotes nommés, et l'interdiction est testable et appliquée, puisque tout élément manquant ou inhabituel quitte les agents et part vers une personne. La supervision échoue faute de journalisation et de propriétaire nommé, et aucune qualité de données n'est mesurée sur le périmètre : le niveau déclaré reste N2 et la fiche est plafonnée."
       },
       "id": "unilever--nova",
       "first_seen_date": "2026-10-11",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées."
+      "confidence_reason": "Two trade outlets, each quoting a different named Unilever executive by title, and figures specific enough to be falsified: 90 seconds against 15 to 20 minutes, 95 percent straight through, eleven pilot markets. The underlying detail reaches them through a Microsoft case study, which is the vendor's own account, and the deployment is still described as a pilot rather than a completed rollout."
     },
     {
       "id": "unionbank-of-the-philippines--ria-customer-service-assistant-and-wealth-rm-assistant",
@@ -35403,6 +36607,82 @@
       }
     },
     {
+      "id": "wyndham-hotels-resorts--agentforce-franchisee-and-contact-centre-agents",
+      "first_seen_date": "2026-12-07",
+      "company": "Wyndham Hotels & Resorts",
+      "solution_name": "Agentforce franchisee and contact centre agents",
+      "company_country": "United States",
+      "region": "North America",
+      "sector": "Hospitality & Food",
+      "vendor": "Salesforce (Agentforce); PwC (build partner)",
+      "department": "Franchisee support and contact centres",
+      "industry": "Hotel franchising",
+      "deployment_stage": "production",
+      "use_case": "Agents built into Wyndham Community, the owners' portal for a network of around 8,400 franchised hotels. The first project took on brand standards, more than 300 per brand, where each change request used to represent around thirty days of manual work; the teams keep final sign-off. The second took on the contact centre, which receives more than ten million customer calls a year. The chief executive now presents Wyndham as an agent-first group.",
+      "reported_outcomes": [
+        {
+          "metric": "Brand standards review time",
+          "value": "down 94%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Work saved per standards file",
+          "value": "40 to 80 hours",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Inbound calls handled by agents",
+          "value": "28%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Average handling time",
+          "value": "down 30% to 50%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Franchisee requests resolved without human intervention",
+          "value": "20%",
+          "source_type": "news_media"
+        },
+        {
+          "metric": "Franchisee call volume",
+          "value": "down 25%",
+          "source_type": "news_media"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
+          "title": "Hotel AI enters through the back door of chain hotels",
+          "publisher": "Hospitality ON",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-07"
+        }
+      ],
+      "confidence": 0.5,
+      "confidence_reason": "The scale is real and the chief executive and the senior vice president for contact centres are both on the record. But every single figure is attributed to PwC, which built the agents, or to Salesforce, whose platform they run on, and not one of them comes from Wyndham's own reporting. The index treats a builder's numbers about its own build as what they are.",
+      "coda": {
+        "chain": "fonctions",
+        "links": [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "observed": 2,
+        "locks": [],
+        "basis_en": "On the brand standards side the source is explicit that the teams keep final sign-off, which is validated execution and nothing more. On the contact centre side the agents handle a share of inbound calls and resolve a fifth of franchisee requests without a human, but resolving a request in a contact centre is answering it, and answering is not executing. So N2 on both halves. The autonomy such as it is comes to us from the consultancy that built the agents and the vendor whose platform runs them, which is the standing reason this index does not promote a level. No lock is documented.",
+        "basis_fr": "Côté standards de marque, la source est explicite : les équipes gardent la validation finale, ce qui est de l'exécution validée et rien de plus. Côté centre de contact, les agents traitent une part des appels entrants et résolvent un cinquième des demandes de franchisés sans humain, mais résoudre une demande dans un centre de contact, c'est y répondre, et répondre n'est pas exécuter. Donc N2 des deux côtés. L'autonomie, telle qu'elle est, nous parvient du cabinet qui a construit les agents et de l'éditeur dont la plateforme les fait tourner, ce qui est la raison constante pour laquelle cet index ne promeut pas un niveau. Aucun verrou documenté."
+      }
+    },
+    {
       "id": "wyndham-hotels-resorts--canary-ai-voice",
       "company": "Wyndham Hotels & Resorts",
       "company_country": "United States",
@@ -35517,12 +36797,14 @@
         {
           "metric": "Expected staff admin time reduction",
           "value": "50%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         },
         {
           "metric": "Expected CSAT improvement",
           "value": "20%",
-          "source_type": "press_release"
+          "source_type": "press_release",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",

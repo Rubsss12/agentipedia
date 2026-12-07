@@ -16,6 +16,12 @@ export interface Outcome {
   metric: string;
   value: string;
   source_type: SourceType;
+  /**
+   * True when the figure is a target, projection or expectation rather than
+   * something measured after deployment. The figures page counts only
+   * measured outcomes as evidence, so a forecast never inflates that count.
+   */
+  forecast?: boolean;
 }
 
 export interface Source {

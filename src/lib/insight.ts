@@ -36,7 +36,9 @@ export function getAgentWashing() {
       missing: LOCKS.filter((l) => l.forLevel === 3 && !e.coda!.locks.includes(l.key)).map((l) => l.key),
     }))
     .sort((a, b) => a.company.localeCompare(b.company));
-  const observedN3 = entries.filter((e) => e.coda!.observed >= 3).length;
+  // N3 AND ABOVE: the index now holds entries observed at N4, so this set is
+  // not "the N3 agents". Copy that calls them N3 is wrong; say N3 or above.
+  const observedN3Plus = entries.filter((e) => e.coda!.observed >= 3).length;
   const noLocks = washed.filter((w) => w.missing.length === 3).length;
-  return { washed, total: entries.length, observedN3, noLocks };
+  return { washed, total: entries.length, observedN3Plus, noLocks };
 }
