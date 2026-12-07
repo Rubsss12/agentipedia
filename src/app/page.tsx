@@ -98,6 +98,7 @@ export default function Home() {
     n: entries.filter((e) => functionOf(e) === g.key).length,
   }));
   const insight = getAgentWashing();
+  const insightHeadline = CURRENT_INSIGHT.headline();
   const momentum = getMomentum();
   const markers = buildMarkers(entries);
   const unnamedCount = entries.filter((e) => e.solution_named === false).length;
@@ -297,8 +298,8 @@ export default function Home() {
             </p>
             <p className="mt-1.5 text-lg font-extrabold leading-snug md:text-xl">
               <Bi
-                en={`Agent-washing: ${insight.washed.length} agents claim more autonomy than they have`}
-                fr={`Agent-washing : ${insight.washed.length} agents se disent plus autonomes qu'ils ne le sont`}
+                en={insightHeadline.en}
+                fr={insightHeadline.fr}
               />
             </p>
           </div>
@@ -308,6 +309,12 @@ export default function Home() {
               className="rounded-full bg-mauve px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-mauve-deep"
             >
               <Bi en="Read the analysis" fr="Lire l'analyse" />
+            </Link>
+            <Link
+              href="/insights/"
+              className="rounded-full border border-lavender-line px-5 py-2.5 text-sm font-bold text-mauve transition-colors hover:bg-lilac/40"
+            >
+              <Bi en="All insights" fr="Tous les insights" />
             </Link>
             <ShareLinkedIn path={`/insights/${CURRENT_INSIGHT.slug}/`} tone="light" />
           </div>

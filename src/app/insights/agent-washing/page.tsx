@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAgentWashing, CURRENT_INSIGHT } from "@/lib/insight";
+import { getAgentWashing, insightBySlug } from "@/lib/insight";
 import { LOCKS } from "@/lib/coda";
 import { sectorFr } from "@/lib/labels";
 import Bi from "@/components/Bi";
@@ -8,7 +8,10 @@ import JsonLd from "@/components/JsonLd";
 import ShareLinkedIn from "@/components/ShareLinkedIn";
 import { SITE_URL, PUBLISHER, OG_IMAGE } from "@/lib/site";
 
-const PATH = `/insights/${CURRENT_INSIGHT.slug}`;
+// Its own slug, not the current one: this page keeps its canonical URL and
+// its own publication date after a newer insight takes over the home hero.
+const SLUG = "agent-washing";
+const PATH = `/insights/${SLUG}`;
 
 export function generateMetadata(): Metadata {
   const { washed } = getAgentWashing();
@@ -32,7 +35,8 @@ export default function AgentWashingInsight() {
   const { washed, total, observedN3Plus, noLocks } = getAgentWashing();
   const n = washed.length;
   const pctOfN3 = Math.round((100 * n) / Math.max(1, observedN3Plus));
-  const date = new Date(`${CURRENT_INSIGHT.date}T00:00:00Z`);
+  const insight = insightBySlug(SLUG);
+  const date = new Date(`${insight.date}T00:00:00Z`);
   const dateFr = date.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const dateEn = date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
@@ -40,7 +44,7 @@ export default function AgentWashingInsight() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: `Agent-washing: ${n} AI agents claim more autonomy than they have`,
-    datePublished: CURRENT_INSIGHT.date,
+    datePublished: insight.date,
     url: `${SITE_URL}${PATH}`,
     author: PUBLISHER,
     publisher: PUBLISHER,
@@ -51,7 +55,7 @@ export default function AgentWashingInsight() {
     <main className="mx-auto max-w-4xl px-6 pb-16 pt-12">
       <JsonLd data={jsonLd} />
       <p className="kicker text-mauve">
-        <Bi en={`The current insight · published ${dateEn}, figures recomputed with the index`} fr={`L'insight du moment · publié le ${dateFr}, chiffres recalculés avec l'index`} />
+        <Bi en={`Insight · published ${dateEn}, figures recomputed with the index`} fr={`Insight · publié le ${dateFr}, chiffres recalculés avec l'index`} />
       </p>
       <h1 className="mt-3 text-3xl font-black tracking-tight md:text-5xl">
         <Bi

@@ -45,6 +45,9 @@ const AGENTIPEDIA: L[] = [
   { en: "Market momentum", fr: "La dynamique du marché", href: "/#mouvement" },
   { en: "Browse by sector", fr: "Parcourir par secteur", href: "/#sectors" },
   { en: "Agentipedia in figures", fr: "L'Agentipedia en chiffres", href: "/figures/" },
+  // Same reasoning as the directory above: without this, an insight that is no
+  // longer the current one has no inbound link anywhere on the site.
+  { en: "Insights", fr: "Insights", href: "/insights/" },
   { en: "Methodology", fr: "Méthodologie", href: "/methodology/" },
   { en: "FAQ", fr: "FAQ", href: "/faq/" },
 ];

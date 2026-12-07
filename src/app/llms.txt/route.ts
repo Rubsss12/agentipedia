@@ -1,6 +1,7 @@
 import { getFigures } from "@/lib/figures";
 import { getSectors, sectorSlug } from "@/lib/sectors";
 import { getStore } from "@/lib/data";
+import { INSIGHTS } from "@/lib/insight";
 import { SITE_URL } from "@/lib/site";
 
 // /llms.txt is the emerging convention for telling a language model what a site
@@ -47,6 +48,12 @@ ${f.byQuadrant.map((r) => `- Quadrant ${r.labelEn}: ${r.n}`).join("\n")}
 - [Agentipedia in figures](${SITE_URL}/figures/): the distributions above, with sources and licence to cite.
 - [Methodology](${SITE_URL}/methodology/): the two-field rule, the sourcing standard, the confidence policy.
 - [FAQ](${SITE_URL}/faq/): what CODA(TM) measures, what N1 to N4 mean, what scope x/10 means.
+
+## Insights
+
+Findings computed from the index, newest first. Index: ${SITE_URL}/insights/
+
+${INSIGHTS.map((i) => `- [${i.headline().en}](${SITE_URL}/insights/${i.slug}/), published ${i.date}: ${i.standfirst().en}`).join("\n")}
 
 ## Sectors
 
