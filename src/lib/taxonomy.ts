@@ -35,7 +35,9 @@ export const FUNCTIONS: Group[] = [
 
 const FUNCTION_RULES: Rule[] = [
   [/human resources|\bhr\b|talent|recruit|workforce/i, "hr"],
-  [/\bfinance\b|accounting|\btax\b|billing|revenue cycle|treasury|audit|fraud|financial crime|collections|investor relations|payments? operations/i, "finance"],
+  // \bfinanc matches finance, financial and financing: \bfinance\b alone left
+  // a department called "Financial planning" in the catch-all bucket.
+  [/\bfinanc|accounting|\btax\b|billing|revenue cycle|treasury|audit|fraud|financial crime|collections|investor relations|payments? operations/i, "finance"],
   [/company-wide|firmwide|groupwide|enterprise-wide|cross-functional|employee productivity|employee enablement|whole-of-government|cabinet|strategy|enterprise \/|multiple business lines|corporate functions|ai office|ai practice|center of excellence/i, "exec"],
   [/clinical|oncology|decision support|research|r&d|drug/i, "ops"],
   [/customer|client service|\bcare\b|support|contact cent|call cent|switchboard|member|guest|passenger|patient (access|engagement|scheduling)|post-discharge|front desk|roadside|citizen|public services|government (digital )?services|digital government|e-government|advice|adviser|fare payment|help/i, "customer"],
@@ -87,8 +89,15 @@ const INDUSTRY_RULES: Rule[] = [
   [/pharma|biotech|life science|drug/i, "pharma"],
   [/health|hospital|medical|clinic|care provider|payer/i, "health"],
   [/education|university|school|academic|college/i, "education"],
-  [/government|public|ministry|municipal|federal|state|city|judiciary|defen[cs]e|civil|tax authority|customs|statistic|nonprofit|non-profit|charity/i, "public"],
+  // Before the public rule: who owns a utility is not its industry. Without
+  // this, "Municipal electric and water utility" matched "municipal" and was
+  // filed under Government while its sector said Energy & Utilities.
   [/oil|gas|energy|utilit|power|electric|mining|metals|steel/i, "energy"],
+  // "state" and "city" are word-bounded on purpose: as bare substrings they
+  // matched "real e(state)" and "electri(city)", which sent five real-estate
+  // fiches and an electricity utility into the Government filter, past the
+  // rules that name them. Short tokens in this table must carry \b.
+  [/government|\bpublic\b|ministry|municipal|federal|\bstate\b|\bcity\b|judiciary|defen[cs]e|\bcivil\b|tax authority|customs|statistic|nonprofit|non-profit|charity/i, "public"],
   [/automotive|vehicle|car /i, "auto"],
   [/manufactur|industrial|semiconductor|electronics|construction|engineering|chemical|appliance|consumer goods|cpg|packaged/i, "industry"],
   [/media|news|publishing|broadcast|entertainment|music|streaming|gaming|game|sport|league|football|basketball|advertising|marketing/i, "media"],
@@ -152,6 +161,14 @@ export const groupLabel = (list: Group[], key: string, fr: boolean) => {
   return g ? (fr ? g.fr : g.en) : key;
 };
 
-/** A fiche has a quantified result when one of its outcomes carries a number. */
-export const hasQuantifiedResult = (e: { reported_outcomes: { value: string }[] }) =>
-  e.reported_outcomes.some((o) => /\d/.test(o.value));
+/**
+ * A fiche has a quantified result when one of its MEASURED outcomes carries a
+ * number. The forecast test is the point: "we expect 30% savings" is a target,
+ * and 13 fiches whose only figure was one of those were being returned by a
+ * filter labelled "with quantified results". /figures already excluded
+ * forecasts from its own count, so the directory was the one place on the site
+ * where an intention passed for a result.
+ */
+export const hasQuantifiedResult = (e: {
+  reported_outcomes: { value: string; forecast?: boolean }[];
+}) => e.reported_outcomes.some((o) => !o.forecast && /\d/.test(o.value));

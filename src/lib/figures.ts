@@ -4,6 +4,7 @@
 import { getEntries } from "./data";
 import { codaDeclared, codaQuadrant, codaScope, BROAD_SCOPE, CODA, LEVELS, type CodaKey, type CodaLevel } from "./coda";
 import { isVendorSourced } from "./types";
+import { hasQuantifiedResult } from "./taxonomy";
 import type { DeploymentStage } from "./types";
 
 export interface Row {
@@ -96,9 +97,14 @@ export function getFigures() {
   // Only measured outcomes count as evidence. An entry whose every figure is
   // a target or an expectation discloses an intention, not a result, and must
   // not be counted among the deployments that published one.
-  const withOutcomes = entries.filter((e) =>
-    e.reported_outcomes.some((o) => !o.forecast),
-  ).length;
+  //
+  // The test is hasQuantifiedResult, the one the directory's "with quantified
+  // results" filter uses, so the page and the filter can never answer the same
+  // question with two numbers. It is stricter than "has an outcome that is not
+  // a forecast", which counted 371 and included rows that measure nothing:
+  // "capability: faster access to quotes", "positioning: described as world's
+  // first". Those disclose a claim, not a result.
+  const withOutcomes = entries.filter(hasQuantifiedResult).length;
   const vendorOnly = entries.filter((e) => e.sources.length > 0 && isVendorSourced(e)).length;
   const unnamed = entries.filter((e) => e.solution_named === false).length;
   const cappedByLocks = scored.filter((e) => e.coda!.observed > codaDeclared(e.coda!)).length;

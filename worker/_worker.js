@@ -26,6 +26,81 @@ const CHAINS = ["care","commerce","achats","fonctions","pilotage","ops","fraude"
 const LOCKS = ["data","mandate","supervision","compliance"];
 const MARKETING = new Set(["vendor_case_study","press_release"]);
 
+// The rule's first two fields, copied from engine/schema.mjs because a worker
+// cannot import from the build. `npm run validate` fails when the two copies
+// drift. Without them the form could commit "a large retailer" running "a
+// chatbot": the form would report success, and the build would then fail on a
+// commit already pushed to main.
+const GENERIC_COMPANY_PATTERNS = [
+  // "one" only when it opens a generic descriptor ("one major telco"), never
+  // as the first word of a real brand such as One New Zealand or One Medical.
+  /^one\s+(of|such|large|major|leading|big|global|top|unnamed|undisclosed)\b/i,
+  /\b(unnamed|undisclosed|anonymous|confidential|stealth)\b/i,
+  /\b(leading|major|large|big|global|top|fortune\s*\d+)\s+(retailer|bank|insurer|airline|telco|telecom|company|brand|manufacturer|firm|enterprise|player|operator)s?\b/i,
+  /^(retailer|bank|insurer|airline|telco|company|enterprise|client|customer|organization|organisation)s?$/i,
+];
+
+const ARTICLES = new Set(["a", "an", "the", "some", "several", "many"]);
+const GENERIC_NOUNS = new Set([
+  "retailer", "bank", "insurer", "airline", "telco", "telecom", "company",
+  "brand", "manufacturer", "firm", "enterprise", "player", "operator",
+  "client", "customer", "organization", "organisation", "institution",
+  "provider", "business", "startup", "vendor", "chain", "carrier",
+]);
+// Words that can stand between the article and the noun without naming
+// anybody. Anything else there is taken for a brand.
+const VAGUE_QUALIFIERS = new Set([
+  "big", "large", "major", "leading", "global", "top", "multinational",
+  "international", "national", "regional", "european", "american", "asian",
+  "african", "nordic", "latin", "us", "uk", "eu", "unnamed", "undisclosed",
+  "anonymous", "confidential", "well-known", "little-known", "lesser-known",
+  "mid-sized", "medium-sized", "multi-national", "high-profile", "fortune",
+  "500", "100", "known", "certain", "prominent", "household", "french",
+  "german", "british", "japanese", "chinese", "indian", "australian",
+]);
+
+function isAnonymizedByArticle(name) {
+  const words = name.split(" ");
+  if (words.length < 2 || !ARTICLES.has(words[0].toLowerCase())) return false;
+  const rest = words.slice(1);
+  const noun = rest[rest.length - 1].toLowerCase().replace(/s$/, "");
+  if (!GENERIC_NOUNS.has(noun)) return false;
+  return rest.slice(0, -1).every((w) => VAGUE_QUALIFIERS.has(w.toLowerCase()));
+}
+
+const isGenericCompany = (name) => {
+  const n = clean(name).replace(/\s+/g, " ");
+  if (n.length < 2) return true;
+  if (isAnonymizedByArticle(n)) return true;
+  return GENERIC_COMPANY_PATTERNS.some((re) => re.test(n));
+};
+const GENERIC_SOLUTION_NAMES = new Set([
+  "chatbot", "a chatbot", "ai chatbot", "bot", "voicebot", "voice bot",
+  "ai", "an ai", "gen ai", "genai", "generative ai", "artificial intelligence",
+  "llm", "an llm", "large language model", "foundation model",
+  "ai agent", "an ai agent", "ai agents", "agent", "agents", "agentic ai",
+  "autonomous agent", "autonomous agents", "multi-agent system",
+  "ai assistant", "virtual assistant", "digital assistant", "assistant",
+  "conversational ai", "copilot", "a copilot", "ai copilot",
+  "machine learning", "ml model", "custom model", "custom llm",
+  "in-house ai", "in-house tool", "internal tool", "internal ai",
+  "proprietary ai", "proprietary model", "automation", "rpa",
+  "customer service ai", "support bot", "ai platform", "ai solution",
+  "ai system", "ai tool",
+]);
+
+const GENERIC_SOLUTION_PATTERNS = [
+  /^(an?|the|its|their|own|new)\s+(ai|genai|generative|internal|in-house|proprietary|custom|conversational|virtual|autonomous)\b/i,
+  /^(unnamed|undisclosed|unspecified|internal|in-house|homegrown|custom-built)\b/i,
+];
+
+const isGenericSolution = (name) => {
+  const n = clean(name).toLowerCase();
+  if (!n) return false;
+  if (GENERIC_SOLUTION_NAMES.has(n)) return true;
+  return GENERIC_SOLUTION_PATTERNS.some((re) => re.test(n));
+};
+
 // The custom domain sits behind the hubinstitute.com bot challenge, which
 // answers API calls with an HTML interstitial instead of letting them through.
 // The form therefore posts to the pages.dev origin, so /api/ needs CORS.
@@ -69,7 +144,11 @@ function slug(s) {
 function validate(d) {
   const errors = [];
   if (!clean(d.company)) errors.push("L'entreprise est obligatoire.");
+  else if (isGenericCompany(d.company))
+    errors.push(`« ${clean(d.company)} » n'est pas une entreprise nommée. L'index ne prend pas « un grand distributeur ».`);
   if (!clean(d.solution_name)) errors.push("Le nom de l'agent est obligatoire.");
+  else if (isGenericSolution(d.solution_name))
+    errors.push(`« ${clean(d.solution_name)} » décrit une technologie, pas un produit nommé. L'index ne prend pas « un chatbot ».`);
   if (!clean(d.company_country)) errors.push("Le pays est obligatoire.");
   if (!clean(d.use_case)) errors.push("La description de ce que fait l'agent est obligatoire.");
   if (!SECTORS.includes(d.sector)) errors.push("Secteur invalide.");

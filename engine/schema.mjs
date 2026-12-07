@@ -80,7 +80,6 @@ export const VENDOR_CONFIDENCE_CAP = 0.5;
 const GENERIC_COMPANY_PATTERNS = [
   // "one" only when it opens a generic descriptor ("one major telco"), never
   // as the first word of a real brand such as One New Zealand or One Medical.
-  /^(a|an|the|some|several|many)\s/i,
   /^one\s+(of|such|large|major|leading|big|global|top|unnamed|undisclosed)\b/i,
   /\b(unnamed|undisclosed|anonymous|confidential|stealth)\b/i,
   /\b(leading|major|large|big|global|top|fortune\s*\d+)\s+(retailer|bank|insurer|airline|telco|telecom|company|brand|manufacturer|firm|enterprise|player|operator)s?\b/i,
@@ -114,9 +113,46 @@ export function normalizeName(s) {
   return String(s ?? "").trim().replace(/\s+/g, " ");
 }
 
+// The article case, which no regexp states cleanly. "A retailer", "a large
+// retailer" and "a European bank" are anonymizations; "The Home Depot", "The
+// Coca-Cola Company" and "The Walt Disney Company" are organizations. The
+// difference is not the article, it is whether a brand word sits between the
+// article and the noun. The rule used to be a bare /^(a|an|the)\s/, and
+// data/rejections.json records the six real organizations it threw out: The
+// Home Depot, The New York Times, The Guardian, The Adecco Group, The All
+// England Lawn Tennis Club (Wimbledon) and The University of Texas at Austin.
+const ARTICLES = new Set(["a", "an", "the", "some", "several", "many"]);
+const GENERIC_NOUNS = new Set([
+  "retailer", "bank", "insurer", "airline", "telco", "telecom", "company",
+  "brand", "manufacturer", "firm", "enterprise", "player", "operator",
+  "client", "customer", "organization", "organisation", "institution",
+  "provider", "business", "startup", "vendor", "chain", "carrier",
+]);
+// Words that can stand between the article and the noun without naming
+// anybody. Anything else there is taken for a brand.
+const VAGUE_QUALIFIERS = new Set([
+  "big", "large", "major", "leading", "global", "top", "multinational",
+  "international", "national", "regional", "european", "american", "asian",
+  "african", "nordic", "latin", "us", "uk", "eu", "unnamed", "undisclosed",
+  "anonymous", "confidential", "well-known", "little-known", "lesser-known",
+  "mid-sized", "medium-sized", "multi-national", "high-profile", "fortune",
+  "500", "100", "known", "certain", "prominent", "household", "french",
+  "german", "british", "japanese", "chinese", "indian", "australian",
+]);
+
+function isAnonymizedByArticle(name) {
+  const words = name.split(" ");
+  if (words.length < 2 || !ARTICLES.has(words[0].toLowerCase())) return false;
+  const rest = words.slice(1);
+  const noun = rest[rest.length - 1].toLowerCase().replace(/s$/, "");
+  if (!GENERIC_NOUNS.has(noun)) return false;
+  return rest.slice(0, -1).every((w) => VAGUE_QUALIFIERS.has(w.toLowerCase()));
+}
+
 export function isGenericCompany(name) {
   const n = normalizeName(name);
   if (n.length < 2) return true;
+  if (isAnonymizedByArticle(n)) return true;
   return GENERIC_COMPANY_PATTERNS.some((re) => re.test(n));
 }
 
@@ -178,11 +214,17 @@ function isIsoDate(s) {
  *   retrieved by live search during this run. When provided, every cited
  *   source URL must be in this set, a citation the run never saw is treated
  *   as fabricated and rejects the entry.
+ * @param {boolean} [opts.allowNoSources] - lets an entry through with no
+ *   source at all. Only for the one published exception: a case handed to the
+ *   HUB Institute by the company itself, labelled "client source" on the
+ *   fiche so a reader knows there is no public trace. The curation engine
+ *   never sets this: a fiche it discovers with no source is a rejected fiche.
  * @returns {{ok: boolean, errors: string[]}}
  */
 export function validateEntry(e, opts = {}) {
   const errors = [];
   const retrievedUrls = opts.retrievedUrls ?? null;
+  const allowNoSources = opts.allowNoSources === true;
 
   if (!e || typeof e !== "object") return { ok: false, errors: ["not an object"] };
 
@@ -238,7 +280,7 @@ export function validateEntry(e, opts = {}) {
 
   // --- Evidence: no source, no entry ---
   if (!Array.isArray(e.sources) || e.sources.length === 0) {
-    errors.push("no sources, no source, no entry");
+    if (!allowNoSources) errors.push("no sources, no source, no entry");
   } else {
     e.sources.forEach((s, i) => {
       if (!isValidHttpUrl(s?.url)) errors.push(`sources[${i}].url invalid`);

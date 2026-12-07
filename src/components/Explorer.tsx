@@ -261,13 +261,9 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
       );
     else if (sort === "confidence")
       list.sort((a, b) => b.confidence - a.confidence || a.company.localeCompare(b.company));
-    else if (sort === "coda") {
-      // Descendant comme les autres tris : le plus mature d'abord. codaRank
-      // renvoie 9999 pour une fiche non scorée, ce qui la mettrait en tête une
-      // fois l'ordre inversé, d'où le -1 qui la garde en queue.
-      const rank = (c?: ListEntry["coda"]) => (c ? codaRank(c) : -1);
-      list.sort((a, b) => rank(b.coda) - rank(a.coda) || a.company.localeCompare(b.company));
-    }
+    else if (sort === "coda")
+      // Descending like every other sort: the most mature first, unscored last.
+      list.sort((a, b) => codaRank(b.coda) - codaRank(a.coda) || a.company.localeCompare(b.company));
     else list.sort((a, b) => a.company.localeCompare(b.company));
     return list;
   }, [entries, f, sort]);

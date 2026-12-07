@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { BANDS, CODA, CODA_GRID, CODA_ORDER, type CodaKey, type CodaLevel } from "@/lib/coda";
+import { BANDS, BROAD_SCOPE, CODA, CODA_GRID, CODA_ORDER, type CodaKey, type CodaLevel } from "@/lib/coda";
 import { useLang } from "@/lib/lang";
 
 // The collection-level CODA scoring map: every catalogued deployment is a dot
@@ -77,10 +77,17 @@ export default function CodaMatrix({ points }: { points: CodaPoint[] }) {
     const V = Math.sqrt(3) / 2; // row pitch of a hexagonal packing
     const PAD = 6; // breathing room between neighbouring columns
     const MINW = 26; // no column narrower than this, so its number never crowds
+    // The two halves are the quadrant cut, not a layout choice. Columns here
+    // have variable widths, packed to fit their dots, and the white divider is
+    // drawn at PW / 2: each half must therefore hold exactly the scopes that
+    // quadrantOf puts on its side, or a dot would sit in the wrong quadrant.
+    // Read off BROAD_SCOPE so the picture cannot drift from the arithmetic,
+    // which is precisely how /figures came to call 40 broad deployments narrow.
     const HALF = PW / 2;
+    const SCOPES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     const HALVES = [
-      [1, 2, 3, 4, 5],
-      [6, 7, 8, 9, 10],
+      SCOPES.filter((c) => c < BROAD_SCOPE),
+      SCOPES.filter((c) => c >= BROAD_SCOPE),
     ];
     const EPS = 1e-6;
     const count = (level: CodaLevel, scope: number) => groups.get(`${level}-${scope}`)?.length ?? 0;

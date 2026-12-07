@@ -51,7 +51,7 @@ export default function Momentum() {
           proof rows pushed the track past an iPhone screen, scrolling the page sideways. */}
       <div className="mt-6 grid gap-4 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
         <figure className="flex min-w-0 flex-col justify-between rounded-2xl border border-lavender-line bg-paper p-4 md:p-5" data-reveal>
-          <svg viewBox={`0 0 ${W} ${H}`} className="my-auto w-full" role="img" aria-label="Déploiements rendus publics par trimestre">
+          <svg viewBox={`0 0 ${W} ${H}`} className="my-auto w-full" role="img" aria-label="Deployments made public per quarter / Déploiements rendus publics par trimestre">
             {m.quarters.map((q, i) => {
               const h = ((H - T - B) * q.n) / max;
               const x = L + gw * i + (gw - bw) / 2;

@@ -24,16 +24,23 @@ export const SECTOR_FR: Record<string, string> = {
   "Automotive & Mobility": "Automobile & mobilité",
 };
 
+// The ten regions the store actually uses, which is what engine/schema.mjs
+// accepts. This map used to translate "Asia-Pacific", "Middle East & Africa"
+// and "Global", none of which the store contains, and to miss South Asia,
+// East Asia and Southeast Asia, which together carry 127 fiches: those three
+// fell through to their English name on the French figures page and on every
+// fiche in Asia.
 export const REGION_FR: Record<string, string> = {
   "North America": "Amérique du Nord",
-  Europe: "Europe",
-  "Asia-Pacific": "Asie-Pacifique",
   "Latin America": "Amérique latine",
+  Europe: "Europe",
   "Middle East": "Moyen-Orient",
-  "Middle East & Africa": "Moyen-Orient & Afrique",
   Africa: "Afrique",
+  "South Asia": "Asie du Sud",
+  "East Asia": "Asie de l'Est",
+  "Southeast Asia": "Asie du Sud-Est",
   Oceania: "Océanie",
-  Global: "International",
+  Antarctica: "Antarctique",
 };
 
 // Only the countries that actually carry weight in the index are translated;
@@ -90,6 +97,7 @@ export const COUNTRY_FR: Record<string, string> = {
   "Sri Lanka": "Sri Lanka",
   Qatar: "Qatar",
   Kuwait: "Koweït",
+  Iraq: "Irak",
   Luxembourg: "Luxembourg",
   Austria: "Autriche",
   Portugal: "Portugal",

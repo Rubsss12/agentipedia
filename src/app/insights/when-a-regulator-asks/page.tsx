@@ -104,7 +104,7 @@ export default function RegulatorInsight() {
         <p className="mt-4 text-sm text-muted">
           <Bi
             en={<>Case {DOCKET.caseNo}, <a className="underline hover:text-mauve" href={DOCKET.orderUrl} target="_blank" rel="noopener">Order Initiating Proceeding</a> and the <a className="underline hover:text-mauve" href={DOCKET.caseUrl} target="_blank" rel="noopener">full docket</a>, New York State Department of Public Service.</>}
-            fr={<>Affaire {DOCKET.caseNo}, <a className="underline hover:text-mauve" href={DOCKET.orderUrl} target="_blank" rel="noopener">ordonnance d'ouverture</a> et <a className="underline hover:text-mauve" href={DOCKET.caseUrl} target="_blank" rel="noopener">dossier complet</a>, New York State Department of Public Service.</>}
+            fr={<>Affaire {DOCKET.caseNo}, <a className="underline hover:text-mauve" href={DOCKET.orderUrl} target="_blank" rel="noopener">ordonnance d&apos;ouverture</a> et <a className="underline hover:text-mauve" href={DOCKET.caseUrl} target="_blank" rel="noopener">dossier complet</a>, New York State Department of Public Service.</>}
           />
         </p>
       </section>

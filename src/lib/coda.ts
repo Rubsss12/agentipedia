@@ -448,8 +448,14 @@ export function codaQuadrant(a?: CodaScore): CodaKey | undefined {
   return quadrantOf(codaDeclared(a), codaScope(a.links));
 }
 
-/** Sort key for the "maturity" sort: declared level first, then scope; unscored entries sort last. */
+/**
+ * Sort key for the "maturity" sort: declared level first, then scope. The
+ * maturity sort is descending, like every other sort in the index, so an
+ * unscored fiche has to rank BELOW every scored one: it returns -1, not the
+ * 9999 it used to, which put the unscored at the top of the list and forced
+ * the one call site to special-case it.
+ */
 export function codaRank(a?: CodaScore): number {
-  if (!a) return 9999;
+  if (!a) return -1;
   return codaDeclared(a) * 100 + codaScope(a.links);
 }

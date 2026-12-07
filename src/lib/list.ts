@@ -3,7 +3,7 @@
 // The Explorer is a client component: whatever it receives is serialised into
 // the page for every visitor, on top of the HTML they can already read. It
 // renders twenty cards and keeps the rest in memory to filter, sort and
-// search, so it does need all 651 fiches. It does not need all of each fiche.
+// search, so it does need every fiche. It does not need all of each fiche.
 //
 // Passing the store straight through shipped the two CODA basis paragraphs
 // (310 KB), the full source objects with titles, publishers and retrieval
@@ -14,8 +14,9 @@
 //   sources   kept as an array, because the cards count them and the filter
 //             tests their types; only the first keeps its url, which is the
 //             only one shown (as a host name).
-//   outcomes  kept as an array of values, because the "with a figure" filter
-//             looks for a digit in the value.
+//   outcomes  kept as an array of values with the forecast flag, because the
+//             "with a figure" filter looks for a digit in a value that is NOT
+//             a forecast: a target is an intention, not a result.
 //
 // Everything a reader clicks through to (the basis lines, the source list,
 // the full outcomes) lives on the fiche page, which serves it on demand.
@@ -36,7 +37,7 @@ export interface ListEntry {
   industry: string;
   deployment_stage: Entry["deployment_stage"];
   coda?: CodaScore;
-  reported_outcomes: { value: string }[];
+  reported_outcomes: { value: string; forecast?: boolean }[];
   evidence_date?: string;
   sources: { source_type: SourceType; url?: string }[];
   confidence: number;
@@ -58,7 +59,9 @@ export function toListEntry(e: Entry): ListEntry {
     industry: e.industry,
     deployment_stage: e.deployment_stage,
     ...(e.coda ? { coda: { chain: e.coda.chain, links: e.coda.links, observed: e.coda.observed, locks: e.coda.locks } } : {}),
-    reported_outcomes: e.reported_outcomes.map((o) => ({ value: o.value })),
+    reported_outcomes: e.reported_outcomes.map((o) =>
+      o.forecast ? { value: o.value, forecast: true as const } : { value: o.value },
+    ),
     ...(e.evidence_date ? { evidence_date: e.evidence_date } : {}),
     sources: e.sources.map((s, i) =>
       i === 0 ? { source_type: s.source_type, url: s.url } : { source_type: s.source_type },

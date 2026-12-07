@@ -93,7 +93,7 @@ export default function DirectoryPage() {
         </div>
       </section>
 
-      <nav aria-label="Sectors" className="border-b border-lavender-line bg-lilac-soft">
+      <nav aria-label="Sectors / Secteurs" className="border-b border-lavender-line bg-lilac-soft">
         <div className="mx-auto flex max-w-6xl flex-wrap gap-2 px-6 py-4">
           {sectors.map(([sector, list]) => (
             <a

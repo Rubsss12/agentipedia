@@ -209,8 +209,8 @@ export default function FiguresPage() {
           </li>
           <li>
             <Bi
-              en={`Evidence is thin where it matters most: only ${f.withOutcomes} of ${f.total} deployments disclose a measurable outcome, and ${f.vendorOnly} rest on vendor marketing alone.`}
-              fr={`La preuve manque là où elle compte le plus : ${f.withOutcomes} déploiements sur ${f.total} publient un résultat mesurable, et ${f.vendorOnly} ne reposent que sur du marketing éditeur.`}
+              en={`Evidence is thin where it matters most: only ${f.withOutcomes} of ${f.total} deployments publish a measured figure, and ${f.vendorOnly} rest on vendor marketing alone.`}
+              fr={`La preuve manque là où elle compte le plus : ${f.withOutcomes} déploiements sur ${f.total} publient un résultat chiffré et mesuré, et ${f.vendorOnly} ne reposent que sur du marketing éditeur.`}
             />
           </li>
         </ul>

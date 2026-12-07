@@ -23,11 +23,11 @@ export default function Header() {
         <Bi en="Skip to content" fr="Aller au contenu" />
       </a>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-3">
-        <Link href="/" aria-label="Agentipedia by HUB Institute, home" className="min-w-0 shrink">
+        <Link href="/" aria-label="Agentipedia by HUB Institute, home / accueil" className="min-w-0 shrink">
           <Logo on="dark" />
         </Link>
         <div className="flex shrink-0 items-center gap-2.5 sm:gap-5">
-          <nav aria-label="Sections" className="hidden items-center gap-1 lg:flex">
+          <nav aria-label="Sections / Rubriques" className="hidden items-center gap-1 lg:flex">
             <NavLinks variant="inline" />
           </nav>
           <OffersPill />
@@ -35,7 +35,7 @@ export default function Header() {
         </div>
       </div>
       <nav
-        aria-label="Sections"
+        aria-label="Sections / Rubriques"
         className="flex gap-1 overflow-x-auto border-t border-white/10 px-3 py-1.5 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden"
       >
         <NavLinks variant="strip" />
