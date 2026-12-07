@@ -15,6 +15,16 @@ export type DeploymentStage = "pilot" | "production" | "announced" | "unknown";
 export interface Outcome {
   metric: string;
   value: string;
+  /**
+   * The same metric and the same value, in French. Both are free text written
+   * by the curation engine in English, and both are read out on a fiche and
+   * inside the French takeaway line, so the French lives in the store rather
+   * than in a translation table the next engine run would miss.
+   * `value_fr` is absent on a value that carries no word ("42%", "3.7x"):
+   * there is nothing in it to translate.
+   */
+  metric_fr?: string;
+  value_fr?: string;
   source_type: SourceType;
   /**
    * True when the figure is a target, projection or expectation rather than

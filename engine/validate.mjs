@@ -358,6 +358,57 @@ for (const e of store.entries) {
   }
 }
 
+// The reported outcomes are read out twice on a fiche, in the "Reported
+// outcomes" list and in the third takeaway line ("Résultat rapporté : 40 %
+// de moins (Temps de contrôle qualité)"), and both halves were stored in
+// English only. The metric is prose and always has a French form; the value
+// often is not ("42%", "3.7x", "more than 1,000"), so its French is required
+// only when it carries a word. Numbers are the invariant a translation must
+// not touch, in either notation, so they are compared both ways: 0,5 is 0.5
+// and 20 000 is 20,000, but "Apr 17, 2025" stays two numbers.
+const outcomeNums = (s) =>
+  (s.match(/\d+(?:[.,]\d+|[\u00a0 ]\d{3})*/g) || [])
+    .map((n) => n.replace(/[.,\u00a0 ]/g, ""))
+    .sort()
+    .join("|");
+const WORDY = /[A-Za-z]{3,}/;
+for (const e of store.entries) {
+  for (const [i, o] of (e.reported_outcomes || []).entries()) {
+    const pairs = [
+      ["metric", o.metric, o.metric_fr, true],
+      ["value", o.value, o.value_fr, WORDY.test(o.value || "")],
+    ];
+    for (const [field, en, fr, required] of pairs) {
+      if (!(en || "").trim()) continue;
+      if (!(fr || "").trim()) {
+        if (!required) continue;
+        failures++;
+        console.error(
+          `\u2717 ${e.id}: reported_outcomes[${i}].${field} "${en}" has no ${field}_fr, so a French reader is shown English`,
+        );
+        continue;
+      }
+      if (outcomeNums(en) !== outcomeNums(fr)) {
+        failures++;
+        console.error(
+          `\u2717 ${e.id}: reported_outcomes[${i}].${field}_fr does not carry the same numbers as the English\n    EN ${en}\n    FR ${fr}`,
+        );
+      }
+    }
+    // A metric is prose: the same string in both languages means it was left
+    // untranslated, unless the word is one the two languages share, which is
+    // the same list the labels above are checked against. A value may
+    // legitimately repeat ("43 minutes"), so it is not checked here.
+    const metric = (o.metric || "").trim();
+    if (metric && (o.metric_fr || "").trim() === metric && !sameInBoth.has(metric)) {
+      failures++;
+      console.error(
+        `\u2717 ${e.id}: reported_outcomes[${i}].metric_fr repeats the English "${metric}"; add it to SAME_IN_BOTH in src/lib/labels.ts if that really is the French`,
+      );
+    }
+  }
+}
+
 // French prose of a paragraph's length always carries an accent. 292 fiches
 // written in August and November 2026 carried none: "l'infirmiere dispense le
 // soin", "modelisation geologique". No code strips them, so it was a content

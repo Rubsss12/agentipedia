@@ -81,7 +81,7 @@ After searching, reply with ONE fenced \`\`\`json code block containing an array
   "industry": "…",
   "industry_fr": "the same industry, in French",
   "deployment_stage": one of ${JSON.stringify(DEPLOYMENT_STAGES)},
-  "reported_outcomes": [{ "metric": "…", "value": "…", "source_type": one of ${JSON.stringify(SOURCE_TYPES)} }],
+  "reported_outcomes": [{ "metric": "…", "metric_fr": "the same metric, in French", "value": "…", "value_fr": "the same value, in French, with the French notation for numbers (0,5 and 20 000); omit it when the value is only figures", "source_type": one of ${JSON.stringify(SOURCE_TYPES)} }],
   "sources": [{ "url": "…", "title": "…", "publisher": "…", "source_type": one of ${JSON.stringify(SOURCE_TYPES)} }],
   "confidence": 0.0-1.0,
   "confidence_reason": "one sentence: why this confidence, and what the evidence is"
@@ -177,7 +177,9 @@ function shapeCandidate(raw) {
     reported_outcomes: Array.isArray(raw.reported_outcomes)
       ? raw.reported_outcomes.map((o) => ({
           metric: normalizeName(o?.metric),
+          metric_fr: normalizeName(o?.metric_fr ?? ""),
           value: normalizeName(String(o?.value ?? "")),
+          value_fr: normalizeName(String(o?.value_fr ?? "")),
           source_type: o?.source_type,
         }))
       : [],

@@ -126,7 +126,13 @@ if (!fresh.length) {
       lines.push(`${e.company}, ${e.solution_name} (${countryLabel(e.company_country)})${badge}`);
       lines.push(oneSentence(e.use_case));
       const outcome = e.reported_outcomes?.[0];
-      if (outcome) lines.push(`${T.outcome} ${outcome.value} (${outcome.metric}).`);
+      // The store holds both languages for an outcome, so the French digest
+      // quotes the French metric and value rather than the English ones.
+      if (outcome) {
+        const value = EN ? outcome.value : outcome.value_fr || outcome.value;
+        const metric = EN ? outcome.metric : outcome.metric_fr || outcome.metric;
+        lines.push(`${T.outcome} ${value} (${metric}).`);
+      }
       if (e.coda && isCapped(e.coda)) lines.push(`${EN ? "Flagged" : "Signalé"} : ${T.capped}.`);
       lines.push(`${SITE}/entry/${e.id}/`);
       lines.push("");

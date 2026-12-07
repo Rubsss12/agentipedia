@@ -110,22 +110,26 @@ export const sectorFr = (s: string) => SECTOR_FR[s] ?? s;
 export const regionFr = (s: string) => REGION_FR[s] ?? s;
 export const countryFr = (s: string) => COUNTRY_FR[s] ?? s;
 
-// Department and industry are free text, written in English by the curation
-// engine, and both are shown on a fiche. Their French lives in the store
-// (department_fr, industry_fr) rather than in a map here, because the engine
-// invents new values on nearly every run and no table could keep up.
+// Department, industry and the reported outcomes are free text, written in
+// English by the curation engine, and all of them are shown on a fiche.
+// Their French lives in the store (department_fr, industry_fr,
+// reported_outcomes[].metric_fr and value_fr) rather than in a map here,
+// because the engine invents new values on nearly every run and no table
+// could keep up.
 //
-// These are the terms whose French is the English, letter for letter:
-// words French borrowed whole, and the proper name of a business unit.
-// engine/validate.mjs refuses a French label identical to its English one
-// unless it is in this list, which is what stops a value from quietly
-// shipping untranslated.
+// These are the terms whose French is the English, letter for letter: words
+// French borrowed whole, words the two languages share ("adoption"), and the
+// proper name of a business unit. engine/validate.mjs refuses a French label
+// or metric identical to its English one unless it is in this list, which is
+// what stops a value from quietly shipping untranslated.
 export const SAME_IN_BOTH: string[] = [
+  "adoption",
   "Architecture",
   "Aviation",
   "Bancassurance",
   "Coaching",
   "Construction",
+  "consultation",
   "Design",
   "Distribution",
   "E-commerce",

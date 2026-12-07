@@ -248,8 +248,12 @@ export default async function EntryPage({ params }: Props) {
                 className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-lavender-line px-4 py-3"
               >
                 <div>
-                  <p className="text-sm font-bold">{o.metric}</p>
-                  <p className="text-lg font-black text-mauve">{o.value}</p>
+                  <p className="text-sm font-bold">
+                    <Bi en={o.metric} fr={o.metric_fr || o.metric} />
+                  </p>
+                  <p className="text-lg font-black text-mauve">
+                    <Bi en={o.value} fr={o.value_fr || o.value} />
+                  </p>
                 </div>
                 <div className="text-right">
                   <SourceTypeChip type={o.source_type} />

@@ -69,7 +69,9 @@ function shapeCandidate(rawIn) {
     reported_outcomes: Array.isArray(raw.reported_outcomes)
       ? raw.reported_outcomes.map((o) => ({
           metric: normalizeName(o?.metric),
+          metric_fr: normalizeName(o?.metric_fr ?? ""),
           value: normalizeName(String(o?.value ?? "")),
+          value_fr: normalizeName(String(o?.value_fr ?? "")),
           source_type: o?.source_type,
         })).filter((o) => o.metric && o.value)
       : [],

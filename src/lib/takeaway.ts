@@ -77,7 +77,7 @@ export function takeaways(e: Entry): Takeaway[] {
   if (o) {
     out.push({
       en: `Reported outcome: ${o.value} (${o.metric}).`,
-      fr: `Résultat rapporté : ${o.value} (${o.metric}).`,
+      fr: `Résultat rapporté : ${o.value_fr || o.value} (${o.metric_fr || o.metric}).`,
     });
   }
 
