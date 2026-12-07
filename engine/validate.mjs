@@ -7,6 +7,8 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   validateEntry,
+  applyConfidencePolicy,
+  MARKETING_SOURCE_TYPES,
   SECTORS,
   REGIONS,
   DEPLOYMENT_STAGES,
@@ -203,6 +205,57 @@ for (const name of [
 if (fnBody(schemaSrc, "isAnonymizedByArticle") !== fnBody(worker, "isAnonymizedByArticle")) {
   failures++;
   console.error("✗ worker/_worker.js: isAnonymizedByArticle has drifted from engine/schema.mjs");
+}
+
+// The confidence paragraph on a fiche is part curator prose and part
+// sentences written by code, and the generators do not agree on a language:
+// the add-case script and the /admin worker open a hand-added fiche in
+// French, applyConfidencePolicy appends the marketing cap in English. The
+// page used to render the field raw, so 130 fiches showed French to an
+// English reader and 22 switched language mid-paragraph.
+// src/lib/confidence-reason.ts pairs those sentences so each is shown in the
+// reader's language. A generator that gains a sentence the table does not
+// know would silently put it back in front of the wrong reader, so every
+// sentence the generators can write is checked against the table.
+const reasonTable = fs.readFileSync(
+  path.join(ROOT, "src", "lib", "confidence-reason.ts"),
+  "utf8",
+);
+const generated = [];
+for (const [file, from, to] of [
+  ["scripts/add-case.mjs", "e.confidence_reason =", ";"],
+  ["worker/_worker.js", "confidence_reason: unsourced", "provenance:"],
+]) {
+  const src = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const i = src.indexOf(from);
+  if (i < 0) {
+    failures++;
+    console.error(`\u2717 ${file}: cannot find where confidence_reason is written`);
+    continue;
+  }
+  const block = src.slice(i, src.indexOf(to, i + from.length));
+  for (const m of block.matchAll(/"((?:[^"\\]|\\.)*)"/g)) {
+    if (m[1].length > 20) generated.push([file, m[1]]);
+  }
+}
+// The cap sentence is a template around VENDOR_CONFIDENCE_CAP, so it is read
+// off the real function rather than off its source text.
+const probe = applyConfidencePolicy({
+  confidence: 1,
+  confidence_reason: "@@SENTINEL@@",
+  sources: [{ source_type: MARKETING_SOURCE_TYPES[0] }],
+});
+generated.push([
+  "engine/schema.mjs",
+  probe.confidence_reason.replace("@@SENTINEL@@", "").trim(),
+]);
+for (const [file, sentence] of generated) {
+  if (!reasonTable.includes(sentence)) {
+    failures++;
+    console.error(
+      `\u2717 ${file} writes a confidence_reason sentence that src/lib/confidence-reason.ts cannot pair:\n    ${sentence}`,
+    );
+  }
 }
 
 // French prose of a paragraph's length always carries an accent. 292 fiches

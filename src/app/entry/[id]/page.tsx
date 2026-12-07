@@ -16,6 +16,7 @@ import { SITE_URL, PUBLISHER, OG_IMAGE } from "@/lib/site";
 import { takeaways, takeawaySentence } from "@/lib/takeaway";
 import { vendorOf, vendorLabel, VENDOR_NONE } from "@/lib/taxonomy";
 import { sectorFr, regionFr, countryFr } from "@/lib/labels";
+import { confidenceReason } from "@/lib/confidence-reason";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -270,7 +271,12 @@ export default async function EntryPage({ params }: Props) {
         <h2 className="text-xl font-black uppercase tracking-tight">
           <Bi en="Confidence:" fr="Confiance :" /> {confidencePercent(entry.confidence)}
         </h2>
-        <p className="mt-2 text-sm leading-relaxed text-ink-soft">{entry.confidence_reason}</p>
+        {/* Part of this paragraph is written by code, and the generators do
+            not all write in the same language: it is paired back into both
+            rather than shown raw. See lib/confidence-reason. */}
+        <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+          <Bi {...confidenceReason(entry.confidence_reason)} />
+        </p>
         {isVendorSourced(entry) && (
           <p className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-sm font-semibold text-warn">
             <Bi
