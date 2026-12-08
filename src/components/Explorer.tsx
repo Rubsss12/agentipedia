@@ -9,7 +9,7 @@ import { REGIMES, regimeOf, type RegimeKey } from "@/lib/regulation";
 import { CODA, CODA_ORDER, codaQuadrant, codaRank, type CodaKey } from "@/lib/coda";
 import { CodaBadge } from "@/components/badges";
 import Bi from "@/components/Bi";
-import { sectorFr } from "@/lib/labels";
+import { sectorFr, vendorFr } from "@/lib/labels";
 import {
   FUNCTIONS,
   INDUSTRIES,
@@ -512,7 +512,10 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
                     <p className="mt-0.5 text-sm font-bold text-mauve">
                       {e.solution_name}
                       {e.vendor && e.vendor !== e.solution_name && (
-                        <span className="font-semibold text-muted"> · {e.vendor}</span>
+                        <span className="font-semibold text-muted">
+                          {" "}
+                          · <Bi en={e.vendor} fr={vendorFr(e.vendor)} />
+                        </span>
                       )}
                     </p>
                   </div>

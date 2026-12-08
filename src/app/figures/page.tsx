@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getFigures } from "@/lib/figures";
 import { getStore } from "@/lib/data";
 import { sectorSlug } from "@/lib/sectors";
-import { sectorFr, regionFr, countryFr } from "@/lib/labels";
+import { sectorFr, regionFr, countryFr, vendorFr } from "@/lib/labels";
 import { formatTimestamp } from "@/lib/format";
 import Bi from "@/components/Bi";
 import JsonLd from "@/components/JsonLd";
@@ -267,6 +267,7 @@ export default function FiguresPage() {
         captionFr="Éditeur ou plateforme déclarée (top 15)"
         rows={f.byVendor}
         total={f.total}
+        labelFr={vendorFr}
       />
 
       <section className="mt-12 rounded-2xl border border-lavender-line bg-lilac-soft p-6">

@@ -15,6 +15,7 @@ import JsonLd from "@/components/JsonLd";
 import { SITE_URL, PUBLISHER, OG_IMAGE } from "@/lib/site";
 import { takeaways, takeawaySentence } from "@/lib/takeaway";
 import { vendorOf, vendorLabel, VENDOR_NONE } from "@/lib/taxonomy";
+import { vendorFr } from "@/lib/labels";
 import { sectorFr, regionFr, countryFr } from "@/lib/labels";
 import { confidenceReason } from "@/lib/confidence-reason";
 
@@ -151,7 +152,8 @@ export default async function EntryPage({ params }: Props) {
           {entry.vendor && entry.vendor !== entry.solution_name && (
             <span className="text-muted">
               {" "}
-              · <Bi en="Vendor:" fr="Éditeur :" /> {entry.vendor}
+              · <Bi en="Vendor:" fr="Éditeur :" />{" "}
+              <Bi en={entry.vendor} fr={vendorFr(entry.vendor)} />
             </span>
           )}
         </p>
@@ -210,7 +212,10 @@ export default async function EntryPage({ params }: Props) {
         <Fact label={<Bi en="Sector" fr="Secteur" />} value={<Bi en={entry.sector} fr={sectorFr(entry.sector)} />} />
         <Fact label={<Bi en="Industry" fr="Industrie" />} value={entry.industry ? <Bi en={entry.industry} fr={entry.industry_fr || entry.industry} /> : ""} />
         <Fact label={<Bi en="Department" fr="Département" />} value={entry.department ? <Bi en={entry.department} fr={entry.department_fr || entry.department} /> : ""} />
-        <Fact label={<Bi en="Vendor" fr="Éditeur" />} value={entry.vendor} />
+        <Fact
+          label={<Bi en="Vendor" fr="Éditeur" />}
+          value={entry.vendor ? <Bi en={entry.vendor} fr={vendorFr(entry.vendor)} /> : ""}
+        />
         <Fact label={<Bi en="Country" fr="Pays" />} value={entry.company_country ? <Bi en={entry.company_country} fr={countryFr(entry.company_country)} /> : ""} />
         <Fact label={<Bi en="Region" fr="Région" />} value={entry.region ? <Bi en={entry.region} fr={regionFr(entry.region)} /> : ""} />
         <Fact label={<Bi en="First catalogued" fr="Ajouté le" />} value={formatDate(entry.first_seen_date)} />

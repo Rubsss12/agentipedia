@@ -123,6 +123,48 @@ for (const [name, values, field] of [
   }
 }
 
+// The vendor field is the one free-text field that had no French at all, so a
+// French reader read "Éditeur : In-house" on 121 fiches. Its French is a table
+// in labels.ts rather than a store field, because the vocabulary is closed, and
+// a table only stays true if something checks it: this refuses a vendor whose
+// English carries a connector and has no French, and refuses a French for a
+// vendor no fiche uses, so the table can neither lag the store nor outlive it.
+const vendorBlock = labels.slice(labels.indexOf("export const VENDOR_FR"));
+const vendorFrKeys = new Set(
+  [...vendorBlock.slice(0, vendorBlock.indexOf("\n};")).matchAll(/^ {2}"((?:[^"\\]|\\.)*)":/gm)].map((m) =>
+    JSON.parse(`"${m[1]}"`),
+  ),
+);
+const vendorSameFrom = labels.indexOf("export const VENDOR_SAME_IN_BOTH");
+const vendorSame = new Set(
+  [
+    ...labels
+      .slice(vendorSameFrom, labels.indexOf("];", vendorSameFrom))
+      .matchAll(/"((?:[^"\\]|\\.)*)"/g),
+  ].map((m) => JSON.parse(`"${m[1]}"`)),
+);
+if (!vendorFrKeys.size) {
+  failures++;
+  console.error("✗ src/lib/labels.ts: VENDOR_FR could not be read, so the vendor check below is blind");
+}
+// Everything that is not a proper noun: "In-house" and the connectors that
+// join a builder to its platform.
+const VENDOR_PROSE =
+  /in-?house|internal|proprietar|\bown\b|employee-built|sovereign|\b(with|and|built on|built with|models?|hosted|co-developed|sister company|build partner|partners?|developed|served|operated|jointly|open-source|external|onshore|browser pilot)\b/i;
+const vendorsUsed = new Set([...store.entries, ...manual].map((e) => e.vendor).filter(Boolean));
+for (const v of vendorsUsed) {
+  if (VENDOR_PROSE.test(v) && !vendorFrKeys.has(v) && !vendorSame.has(v)) {
+    failures++;
+    console.error(`✗ no French for vendor "${v}": add it to VENDOR_FR in src/lib/labels.ts`);
+  }
+}
+for (const k of vendorFrKeys) {
+  if (!vendorsUsed.has(k)) {
+    failures++;
+    console.error(`✗ VENDOR_FR translates vendor "${k}", which no fiche uses: remove it`);
+  }
+}
+
 // The Cloudflare worker behind the /admin form validates a hand-added case
 // before committing it, and cannot import from here: a worker is a single
 // file served at the edge. It therefore carries a copy of the rule's

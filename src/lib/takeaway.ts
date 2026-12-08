@@ -1,7 +1,7 @@
 import type { Entry } from "./types";
 import { STAGE_LABELS, STAGE_LABELS_FR, isVendorSourced } from "./types";
 import { CODA, LEVELS, codaDeclared, codaQuadrant, codaScope } from "./coda";
-import { sectorFr, countryFr } from "./labels";
+import { sectorFr, countryFr, vendorFr } from "./labels";
 
 /**
  * The "key facts" a machine should be able to lift off a fiche without parsing
@@ -36,8 +36,11 @@ export function takeaways(e: Entry): Takeaway[] {
   const country = e.company_country;
   // "éditée/édité par" would need a gender the data does not carry, so the
   // vendor is stated as a label rather than agreed with the solution name.
-  const vendorEn = e.vendor && e.vendor !== e.solution_name ? ` (vendor: ${e.vendor})` : "";
-  const vendorFr = e.vendor && e.vendor !== e.solution_name ? ` (éditeur : ${e.vendor})` : "";
+  const showVendor = e.vendor && e.vendor !== e.solution_name;
+  const vendorEn = showVendor ? ` (vendor: ${e.vendor})` : "";
+  // The French takeaway pasted the English vendor verbatim, so a French reader
+  // got "(éditeur : In-house)" in the middle of a French sentence.
+  const vendorFrench = showVendor ? ` (éditeur : ${vendorFr(e.vendor)})` : "";
   const named = e.solution_named === false;
 
   // 1. Who runs what, where, at what stage.
@@ -48,7 +51,7 @@ export function takeaways(e: Entry): Takeaway[] {
       `Stage: ${STAGE_LABELS[e.deployment_stage].toLowerCase()}.`,
     fr:
       `${e.company}${country ? ` (${countryFr(country)})` : ""} exploite ${named ? "un agent sans nom public" : e.solution_name}` +
-      `${vendorFr} sur le périmètre ${e.department_fr || e.department || e.industry_fr || e.industry || sectorFr(e.sector)}. ` +
+      `${vendorFrench} sur le périmètre ${e.department_fr || e.department || e.industry_fr || e.industry || sectorFr(e.sector)}. ` +
       `Statut : ${STAGE_LABELS_FR[e.deployment_stage].toLowerCase()}.`,
   });
 
