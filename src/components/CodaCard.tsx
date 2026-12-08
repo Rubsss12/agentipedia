@@ -50,7 +50,11 @@ function ScoreMap({ a, label }: { a: CodaAssessment; label: string }) {
       viewBox={`0 0 ${W} ${H}`}
       role="img"
       aria-label={label}
-      className="h-auto w-full select-none"
+      // 460 units squeezed into a phone's 293 px rendered the scope-band
+      // labels at 6.1 px, measured. A min-width keeps the card at a scale
+      // where the smallest label lands above 9 px and the reader swipes it
+      // sideways instead, which is what CodaMatrix already does.
+      className="h-auto w-full min-w-[27.5rem] select-none"
     >
       {/* quadrant tints: top = high autonomy (N3-N4), right = broad (6+) */}
       <rect x={M.left} y={midY} width={PW / 2} height={PH / 2} fill={CODA.C.fill} />
@@ -211,8 +215,10 @@ export default function CodaCard({ a, name }: { a: CodaAssessment; name: string 
         </div>
 
         {/* ===== the scoring map ===== */}
-        <div>
-          <ScoreMap a={a} label={`CODA score card: ${name}`} />
+        <div className="min-w-0">
+          <div className="overflow-x-auto">
+            <ScoreMap a={a} label={`CODA score card: ${name}`} />
+          </div>
           <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.7rem] font-semibold text-muted">
             <span className="inline-flex items-center gap-1.5">
               <span aria-hidden className="inline-block h-2.5 w-2.5 rounded-full" style={{ background: q.color }} />

@@ -234,7 +234,10 @@ export default function CodaMatrix({ points }: { points: CodaPoint[] }) {
                   <text
                     x={(x1 + x2) / 2}
                     y={M.top + PH + 36}
-                    fontSize="9"
+                    // 9 rendered at 7.6 px on a phone, measured, the only
+                    // label on this map still under 9. Matched to the maillon
+                    // numbers above it, which the pill has room for.
+                    fontSize="10.5"
                     fontWeight="800"
                     letterSpacing=".06em"
                     textAnchor="middle"

@@ -51,7 +51,11 @@ export default function Momentum() {
           proof rows pushed the track past an iPhone screen, scrolling the page sideways. */}
       <div className="mt-6 grid gap-4 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
         <figure className="flex min-w-0 flex-col justify-between rounded-2xl border border-lavender-line bg-paper p-4 md:p-5" data-reveal>
-          <svg viewBox={`0 0 ${W} ${H}`} className="my-auto w-full" role="img" aria-label="Deployments made public per quarter / Déploiements rendus publics par trimestre">
+          {/* 560 units in a phone's 293 px put the quarter labels at 6.3 px,
+              measured. The min-width holds a scale where the smallest of them
+              clears 9 px; on a phone the fifteen quarters scroll sideways. */}
+          <div className="my-auto overflow-x-auto">
+          <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[26.5rem]" role="img" aria-label="Deployments made public per quarter / Déploiements rendus publics par trimestre">
             {m.quarters.map((q, i) => {
               const h = ((H - T - B) * q.n) / max;
               const x = L + gw * i + (gw - bw) / 2;
@@ -89,6 +93,7 @@ export default function Momentum() {
               );
             })}
           </svg>
+          </div>
           <figcaption className="mt-2 text-xs leading-relaxed text-muted">
             <Bi
               en="Deployments in the directory made public per quarter, dated by their first public proof. The current quarter is still open."
