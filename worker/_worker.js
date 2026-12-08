@@ -236,16 +236,111 @@ const gh = (env, path, init = {}) =>
     },
   });
 
+/**
+ * Brute-force brake on the add-case password.
+ *
+ * One shared password is the only thing between the open internet and a
+ * commit to main, and until now a wrong one cost the attacker nothing: the
+ * worker answered 401 and waited for the next guess, with no limit on how
+ * many came. The counter below lives in the edge cache of the colo handling
+ * the request, which is the only durable store this worker has: no KV
+ * namespace, no Durable Object, nothing to provision. It is therefore not a
+ * global count, and it is not meant to be one. A guessing run comes from an
+ * address, an address lands in a colo, and that is what this stops.
+ *
+ * It fails open. If the Cache API is unavailable the form still works: this
+ * is an internal tool for a small team, and locking them out of their own
+ * form to be sure about a rate limit would be the worse trade.
+ */
+const THROTTLE_WINDOW = 900; // seconds a counter survives, refreshed by each miss
+const THROTTLE_MAX = 8; // wrong passwords from one address before it is refused
+const throttleKey = (ip) => new Request(`https://throttle.agentipedia.invalid/add-case/${encodeURIComponent(ip)}`);
+
+async function wrongPasswordCount(ip) {
+  if (!ip) return 0;
+  try {
+    const hit = await caches.default.match(throttleKey(ip));
+    return hit ? Number(await hit.text()) || 0 : 0;
+  } catch {
+    return 0;
+  }
+}
+
+async function noteWrongPassword(ip, count) {
+  if (!ip) return;
+  try {
+    await caches.default.put(
+      throttleKey(ip),
+      new Response(String(count + 1), { headers: { "cache-control": `max-age=${THROTTLE_WINDOW}` } }),
+    );
+  } catch {
+    // Nothing to do: the brake is best-effort by design.
+  }
+}
+
+async function clearWrongPasswords(ip) {
+  if (!ip) return;
+  try {
+    await caches.default.delete(throttleKey(ip));
+  } catch {
+    // As above.
+  }
+}
+
+/**
+ * Compares two strings in time that does not depend on how many characters
+ * match, so a wrong password cannot be refined one letter at a time by
+ * watching how long the answer takes.
+ */
+function sameSecret(a, b) {
+  const x = new TextEncoder().encode(String(a ?? ""));
+  const y = new TextEncoder().encode(String(b ?? ""));
+  let diff = x.length ^ y.length;
+  for (let i = 0; i < Math.max(x.length, y.length); i++) diff |= (x[i] ?? 0) ^ (y[i] ?? 0);
+  return diff === 0;
+}
+
 async function addCase(request, env) {
   if (!env.GITHUB_TOKEN || !env.ADD_CASE_PASSWORD) {
     return json({ ok: false, errors: ["Le formulaire n'est pas encore configuré (variables manquantes côté Cloudflare)."] }, 503, request);
   }
+  const ip = request.headers.get("cf-connecting-ip") || "";
+  const failures = await wrongPasswordCount(ip);
+  if (failures >= THROTTLE_MAX) {
+    return new Response(
+      JSON.stringify({ ok: false, errors: ["Trop de tentatives depuis cette adresse. Réessayez dans un quart d'heure."] }),
+      {
+        status: 429,
+        headers: {
+          "content-type": "application/json; charset=utf-8",
+          "x-content-type-options": "nosniff",
+          "retry-after": String(THROTTLE_WINDOW),
+          ...corsHeaders(request),
+        },
+      },
+    );
+  }
+
   let body;
   try { body = await request.json(); } catch { return json({ ok: false, errors: ["Requête illisible."] }, 400, request); }
 
-  if (clean(body.password) !== env.ADD_CASE_PASSWORD) {
-    return json({ ok: false, errors: ["Mot de passe incorrect."] }, 401, request);
+  if (!sameSecret(clean(body.password), env.ADD_CASE_PASSWORD)) {
+    await noteWrongPassword(ip, failures);
+    const left = THROTTLE_MAX - failures - 1;
+    return json(
+      {
+        ok: false,
+        errors: [
+          left > 0
+            ? `Mot de passe incorrect. ${left} tentative${left > 1 ? "s" : ""} restante${left > 1 ? "s" : ""}.`
+            : "Mot de passe incorrect. Cette adresse est maintenant bloquée un quart d'heure.",
+        ],
+      },
+      401,
+      request,
+    );
   }
+  await clearWrongPasswords(ip);
 
   const errors = validate(body);
   if (errors.length) return json({ ok: false, errors }, 422, request);
