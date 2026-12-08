@@ -3316,7 +3316,7 @@
       "region": "Europe",
       "sector": "Automotive & Mobility",
       "solution_name": "Mobile Work Agent",
-      "vendor": "Cerence AI (on Microsoft Foundry)",
+      "vendor": "Cerence AI and Microsoft, jointly developed with Audi",
       "use_case": "A voice agent in the cabin that extends Microsoft 365 into the car, so a driver can review the day's schedule, join a Teams meeting and triage urgent emails by speaking rather than looking at a screen. It is bound into the customer company's own Microsoft tenancy through Intune, Entra and Purview, which is what makes the vehicle an endpoint the employer's IT department will admit to its network. Audi is the first carmaker to co-develop the agent, announced for six 2026 model year cars: A5, Q5, A6, A6 e-tron, Q7 and Q9.",
       "department": "Connected Vehicle / Product",
       "industry": "Automotive Manufacturing",
@@ -3333,7 +3333,7 @@
         }
       ],
       "confidence": 0.5,
-      "confidence_reason": "Company, agent and vendor are all named, and the trade-press account is detailed about the Microsoft security plumbing. But it rests on a single article built around Cerence's own chief technology officer, with no independent test of the agent, and the shipping language is ambiguous: the six 2026 model year cars \"will have\" it, which reads as announced rather than on the road. Held at announced until a delivery is attested.",
+      "confidence_reason": "Company, agent and vendor are all named, and the trade-press account is detailed about the Microsoft security plumbing. But it rests on a single article built around Cerence's own chief technology officer, with no independent test of the agent, and the shipping language is ambiguous: the six 2026 model year cars \"will have\" it, which reads as announced rather than on the road. Held at announced until a delivery is attested. On the vendor: the article says Audi is the first automaker to jointly develop the agent in collaboration with Cerence AI and Microsoft, and its own standfirst says Audi and Microsoft built it. The entry had Microsoft as mere substrate, named as Microsoft Foundry, a product the article does not mention; all three are now recorded as the source describes them.",
       "coda": {
         "chain": "care",
         "links": [
@@ -3353,7 +3353,7 @@
         "basis_en": "The driver speaks each request and the agent carries it out: joining a meeting or triaging an email is execution, not a proposal, so the level is validated execution. Nothing in the source puts it higher, because the agent never acts between two spoken commands. On the locks, the article claims a great deal and documents none of it in the tested sense: Intune, Entra and Purview are named, and GDPR and the EU AI Act are said to be met, but there is no data quality measured on the agent's own perimeter, no written mandate with numbered bounds signed by a use-case owner, and no named human owner with journaling and tracked KPIs. Enterprise security plumbing is not governance, and the three locks stay open.",
         "basis_fr": "Le conducteur formule chaque demande et l'agent l'exécute : rejoindre une réunion ou trier un courriel relève de l'exécution, pas de la proposition, d'où le niveau d'exécution validée. Rien dans la source ne le place plus haut, car l'agent n'agit jamais entre deux commandes vocales. Sur les verrous, l'article promet beaucoup et ne documente rien au sens du test : Intune, Entra et Purview sont nommés, le RGPD et le règlement européen sur l'IA sont donnés pour respectés, mais aucune qualité de données n'est mesurée sur le périmètre de l'agent, aucun mandat écrit à bornes numérotées n'est signé par un propriétaire de cas d'usage, et aucun responsable humain nommé n'assure journalisation et KPI suivis. La tuyauterie de sécurité d'entreprise n'est pas une gouvernance : les trois verrous restent ouverts."
       },
-      "confidence_reason_fr": "L'entreprise, l'agent et l'éditeur sont tous nommés, et le récit de la presse spécialisée est précis sur la tuyauterie de sécurité Microsoft. Mais il repose sur un seul article construit autour du directeur technique de Cerence, sans test indépendant de l'agent, et la formulation sur la mise en circulation est ambiguë : les six véhicules du millésime 2026 « l'auront », ce qui se lit comme une annonce plutôt que comme une présence sur la route. Maintenu au statut annoncé tant qu'une livraison n'est pas attestée.",
+      "confidence_reason_fr": "L'entreprise, l'agent et l'éditeur sont tous nommés, et le récit de la presse spécialisée est précis sur la tuyauterie de sécurité Microsoft. Mais il repose sur un seul article construit autour du directeur technique de Cerence, sans test indépendant de l'agent, et la formulation sur la mise en circulation est ambiguë : les six véhicules du millésime 2026 « l'auront », ce qui se lit comme une annonce plutôt que comme une présence sur la route. Maintenu au statut annoncé tant qu'une livraison n'est pas attestée. Sur l'éditeur : l'article indique qu'Audi est le premier constructeur à développer conjointement l'agent en collaboration avec Cerence AI et Microsoft, et son chapeau dit qu'Audi et Microsoft l'ont construit. La fiche faisait de Microsoft un simple substrat, nommé Microsoft Foundry, un produit que l'article ne mentionne pas ; les trois sont désormais enregistrés comme la source les décrit.",
       "department_fr": "Véhicule connecté / produit",
       "industry_fr": "Construction automobile",
       "use_case_fr": "Un agent vocal dans l'habitacle qui prolonge Microsoft 365 dans la voiture : le conducteur peut passer en revue son agenda du jour, rejoindre une réunion Teams et trier les e-mails urgents à la voix plutôt qu'en regardant un écran. Il est rattaché au tenant Microsoft de l'entreprise cliente via Intune, Entra et Purview, ce qui fait du véhicule un terminal que la direction informatique de l'employeur acceptera sur son réseau. Audi est le premier constructeur à co-développer l'agent, annoncé pour six modèles de l'année 2026 : A5, Q5, A6, A6 e-tron, Q7 et Q9."
@@ -9771,7 +9771,7 @@
       "region": "Africa",
       "sector": "Financial Services",
       "solution_name": "Zaki",
-      "vendor": "Oracle (Digital Assistant)",
+      "vendor": "",
       "use_case": "Zaki is CIB Egypt's bilingual AI chatbot, in English and colloquial Arabic, that answers customer questions, surfaces product information and locates ATMs and branches, extended to Business Banking.",
       "department": "Retail & Business Banking / Customer Service",
       "industry": "Banking",
@@ -9788,7 +9788,7 @@
         }
       ],
       "confidence": 0.65,
-      "confidence_reason": "Named assistant confirmed by independent press, including the rollout to the bank's Business Banking segment; original deployment 2019 (pre-window) and no outcome metrics disclosed.",
+      "confidence_reason": "The only cited source, Daily News Egypt in April 2022, describes Zaki and its rollout to the bank's Business Banking segment without naming any vendor. This entry recorded Oracle as the vendor; nothing in the source supports that, so no vendor is recorded. The deployment itself is independently reported, the original launch predates the window, and no outcome figure is disclosed.",
       "coda": {
         "chain": "care",
         "links": [
@@ -9808,7 +9808,7 @@
         "basis_en": "Zaki answers customer questions in English and colloquial Arabic, surfaces product information and locates ATMs and branches: answering, with no executed transaction documented. Observed N2.",
         "basis_fr": "Zaki répond aux questions des clients en anglais et en arabe dialectal, présente l'information produit et localise les DAB et agences : de la réponse, sans transaction exécutée documentée. Observé N2."
       },
-      "confidence_reason_fr": "Assistant nommé confirmé par la presse indépendante, y compris son déploiement auprès du segment Business Banking de la banque ; déploiement initial en 2019 (avant la fenêtre) et aucun résultat chiffré divulgué.",
+      "confidence_reason_fr": "La seule source citée, Daily News Egypt en avril 2022, décrit Zaki et son extension au segment Business Banking sans nommer aucun éditeur. Cette fiche enregistrait Oracle ; rien dans la source ne l'étaye, aucun éditeur n'est donc enregistré. Le déploiement lui-même est rapporté par une source indépendante, le lancement d'origine précède la fenêtre d'observation et aucun résultat chiffré n'est publié.",
       "department_fr": "Banque de détail et d'entreprise / service client",
       "industry_fr": "Banque",
       "use_case_fr": "Zaki est l'agent conversationnel IA bilingue de la CIB Égypte, en anglais et en arabe dialectal, qui répond aux questions des clients, présente les informations produits et localise distributeurs et agences, étendu à la banque des entreprises."
@@ -15427,7 +15427,7 @@
       "industry": "Apparel retail",
       "department": "HR",
       "solution_name": "Bridgette",
-      "vendor": "Paradox",
+      "vendor": "Paradox with Workday Recruiting",
       "use_case": "A career guide for candidates across Gap's brands that helps them find and apply for jobs, answers their questions, schedules interviews and sends reminders, running alongside Workday Recruiting. Deployed for holiday hiring to take repetitive coordination off store managers, after a pilot since June in over 100 stores and six distribution centres.",
       "deployment_stage": "production",
       "reported_outcomes": [
@@ -15478,10 +15478,11 @@
       "first_seen_date": "2026-11-09",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Retail Dive, reporting a company press release, says Bridgette is underpinned by Paradox and Workday Recruiting's technology, and that Gap piloted it at over 100 stores and six regional distribution centres since June. The entry credited Paradox alone; Workday Recruiting is named by the same sentence and is now recorded with it. One trade source relaying a release, with no figure for what the tool has achieved.",
       "department_fr": "RH",
       "industry_fr": "Distribution d'habillement",
-      "use_case_fr": "Un guide de carrière pour les candidats de toutes les marques de Gap, qui les aide à trouver des postes et à postuler, répond à leurs questions, planifie les entretiens et envoie les rappels, aux côtés de Workday Recruiting. Déployé pour les embauches de fin d'année afin de retirer aux directeurs de magasin la coordination répétitive, après un pilote mené depuis juin dans plus de 100 magasins et six centres de distribution."
+      "use_case_fr": "Un guide de carrière pour les candidats de toutes les marques de Gap, qui les aide à trouver des postes et à postuler, répond à leurs questions, planifie les entretiens et envoie les rappels, aux côtés de Workday Recruiting. Déployé pour les embauches de fin d'année afin de retirer aux directeurs de magasin la coordination répétitive, après un pilote mené depuis juin dans plus de 100 magasins et six centres de distribution.",
+      "confidence_reason_fr": "Retail Dive, qui relaie un communiqué de l'entreprise, indique que Bridgette repose sur les technologies de Paradox et de Workday Recruiting, et que Gap l'a expérimenté dans plus de 100 magasins et six centres de distribution régionaux depuis juin. La fiche créditait Paradox seul ; Workday Recruiting est nommé par la même phrase et est désormais enregistré avec lui. Une source spécialisée relayant un communiqué, sans chiffre sur ce que l'outil a obtenu."
     },
     {
       "id": "garanti-bbva--garanti-bbva-agentic-commerce-with-mastercard",
@@ -15617,7 +15618,7 @@
       "industry": "Municipal government",
       "department": "Procurement",
       "solution_name": "Joop Inkoop",
-      "vendor": "Microsoft",
+      "vendor": "Gemeente Zwolle (in-house, on Microsoft 365; Wortell as adoption partner)",
       "use_case": "The municipality's first operational AI agent helps staff pick the right CPV procurement code among more than 12,000 categories, then passes the information to a Power App and an RPA that creates the purchase request in the financial systems. A second agent, Mike Rosoft, supports staff in using Microsoft tools. The procurement process is fully audited, with documented prioritisation by the product owner and registered ownership before launch. The council has not yet set the framework for deploying agents, with authorisation for internal processes expected by the end of the year, and use in the social domain and citizen services is still an open question.",
       "deployment_stage": "pilot",
       "reported_outcomes": [
@@ -15670,10 +15671,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Computable describes a municipal team that guides and builds its own AI, robotic process automation and Microsoft 365 work, a proof of concept combining RPA, Microsoft technology and generative AI, and Wortell, a Microsoft partner, playing a key role in generative-AI adoption inside the municipality. The entry recorded Microsoft as the vendor, which credits the platform with the build; it now records the municipality, the platform and the partner the source names. One Dutch trade source, named municipal staff, and ideas for further agents still described as intentions.",
       "department_fr": "Achats",
       "industry_fr": "Administration municipale",
-      "use_case_fr": "Le premier agent IA en service de la municipalité aide les agents à choisir le bon code d'achat CPV parmi plus de 12 000 catégories, puis transmet l'information à une Power App et à un robot logiciel qui crée la demande d'achat dans les systèmes financiers. Un second agent, Mike Rosoft, accompagne le personnel dans l'usage des outils Microsoft. Le processus d'achat est entièrement audité, avec une priorisation documentée par le responsable produit et une propriété enregistrée avant la mise en service. La collectivité n'a pas encore fixé le cadre de déploiement des agents, l'autorisation pour les processus internes étant attendue d'ici la fin de l'année, et l'usage dans le domaine social et les services aux citoyens reste une question ouverte."
+      "use_case_fr": "Le premier agent IA en service de la municipalité aide les agents à choisir le bon code d'achat CPV parmi plus de 12 000 catégories, puis transmet l'information à une Power App et à un robot logiciel qui crée la demande d'achat dans les systèmes financiers. Un second agent, Mike Rosoft, accompagne le personnel dans l'usage des outils Microsoft. Le processus d'achat est entièrement audité, avec une priorisation documentée par le responsable produit et une propriété enregistrée avant la mise en service. La collectivité n'a pas encore fixé le cadre de déploiement des agents, l'autorisation pour les processus internes étant attendue d'ici la fin de l'année, et l'usage dans le domaine social et les services aux citoyens reste une question ouverte.",
+      "confidence_reason_fr": "Computable décrit une équipe municipale qui accompagne et développe elle-même ses usages d'IA, son automatisation robotisée des processus et son Microsoft 365, une preuve de concept associant RPA, technologie Microsoft et IA générative, et Wortell, partenaire Microsoft, jouant un rôle clé dans l'adoption de l'IA générative au sein de la commune. La fiche enregistrait Microsoft comme éditeur, ce qui crédite la plateforme de la construction ; elle enregistre désormais la commune, la plateforme et le partenaire que la source nomme. Une source spécialisée néerlandaise, des agents municipaux nommés, et des idées d'agents supplémentaires encore présentées comme des intentions."
     },
     {
       "id": "general-mills--project-elf-built-on-palantir-aip",
@@ -15817,7 +15819,7 @@
       "region": "North America",
       "sector": "Public Sector & Education",
       "solution_name": "Pounce",
-      "vendor": "Mainstay",
+      "vendor": "",
       "use_case": "An AI text-messaging agent that texts reminders to new students about critical steps such as completing financial aid, which is all the source attributes to it.",
       "department": "Student success / advising",
       "industry": "Higher education",
@@ -15834,7 +15836,7 @@
         }
       ],
       "confidence": 0.5,
-      "confidence_reason": "A well-known named deployment, but the retrieved evidence is a single industry blog that mentions it in one sentence and names neither its vendor nor any usage figure.",
+      "confidence_reason": "The retrieved evidence is a single industry blog that mentions Pounce in one sentence and names neither a vendor nor any usage figure. This entry recorded Mainstay as the vendor; the cited source does not say it, so no vendor is recorded. The deployment is well known, which is not the same as being sourced here.",
       "coda": {
         "chain": "public",
         "links": [
@@ -15854,7 +15856,7 @@
         "basis_en": "The source gives Pounce one sentence: it texts reminders to new students about critical steps such as completing financial aid. It informs and notifies rather than deciding, so autonomy is N2.",
         "basis_fr": "La source consacre une phrase à Pounce : il envoie aux nouveaux étudiants des rappels sur les étapes critiques, comme la finalisation de l'aide financière. Il informe et notifie sans décider, autonomie N2."
       },
-      "confidence_reason_fr": "Un déploiement nommé et bien connu, mais la preuve trouvée est un unique blog sectoriel qui le mentionne en une phrase et ne nomme ni son éditeur ni le moindre chiffre d'usage.",
+      "confidence_reason_fr": "La preuve recueillie est un unique blog sectoriel qui mentionne Pounce en une phrase et ne nomme ni éditeur ni chiffre d'usage. Cette fiche enregistrait Mainstay ; la source citée ne le dit pas, aucun éditeur n'est donc enregistré. Le déploiement est notoire, ce qui n'est pas la même chose qu'être sourcé ici.",
       "department_fr": "Réussite étudiante / accompagnement",
       "industry_fr": "Enseignement supérieur",
       "use_case_fr": "Un agent IA de messagerie texte qui envoie aux nouveaux étudiants des rappels sur les étapes critiques, comme finaliser leur demande d'aide financière, ce qui est tout ce que la source lui attribue."
@@ -18121,7 +18123,7 @@
       "industry": "Chocolate retail",
       "department": "Marketing & sales",
       "solution_name": "AI Gift Assistant",
-      "vendor": "Salesforce",
+      "vendor": "Astound Digital with Salesforce (Agentforce, Commerce Cloud) and Cimulate",
       "use_case": "A conversational gifting agent on hotelchocolat.com. The shopper describes what they need in free text, the agent asks a follow up question and narrows the selection as details are added, such as a budget, then lets them open the product page, choose the pack size and gifting options and add it to the basket in the same flow. Astound Digital built it, with Salesforce Agentforce and Cimulate semantic search reading the request against product data in Commerce Cloud.",
       "deployment_stage": "production",
       "reported_outcomes": [],
@@ -18157,10 +18159,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "The cited trade article is explicit about who built what: Hotel Chocolat worked with Astound Digital and Salesforce, Agentforce and Cimulate's semantic search interpret the request, and Salesforce Commerce Cloud holds the product data. The entry credited Salesforce alone; the integrator and the search vendor the source names are now recorded with it. Both the retailer and Astound's managing director are quoted, the build is dated at eleven weeks, and no outcome figure is given.",
       "department_fr": "Marketing et ventes",
       "industry_fr": "Distribution de chocolat",
-      "use_case_fr": "Un agent de cadeau conversationnel sur hotelchocolat.com. L'acheteur décrit son besoin en texte libre, l'agent pose une question complémentaire et resserre la sélection à mesure que les détails arrivent, un budget par exemple, puis lui permet d'ouvrir la page produit, de choisir la taille du coffret et les options cadeau et de l'ajouter au panier dans le même parcours. Astound Digital l'a construit, avec Salesforce Agentforce et la recherche sémantique Cimulate qui confrontent la demande aux données produits de Commerce Cloud."
+      "use_case_fr": "Un agent de cadeau conversationnel sur hotelchocolat.com. L'acheteur décrit son besoin en texte libre, l'agent pose une question complémentaire et resserre la sélection à mesure que les détails arrivent, un budget par exemple, puis lui permet d'ouvrir la page produit, de choisir la taille du coffret et les options cadeau et de l'ajouter au panier dans le même parcours. Astound Digital l'a construit, avec Salesforce Agentforce et la recherche sémantique Cimulate qui confrontent la demande aux données produits de Commerce Cloud.",
+      "confidence_reason_fr": "L'article spécialisé cité est explicite sur qui a construit quoi : Hotel Chocolat a travaillé avec Astound Digital et Salesforce, Agentforce et la recherche sémantique de Cimulate interprètent la demande, et Salesforce Commerce Cloud détient les données produit. La fiche créditait Salesforce seul ; l'intégrateur et l'éditeur de recherche que la source nomme sont désormais enregistrés avec lui. Le distributeur et la directrice générale d'Astound sont cités, la construction est datée de onze semaines, et aucun résultat chiffré n'est donné."
     },
     {
       "id": "hsbc--gemini-enterprise",
@@ -19733,7 +19736,7 @@
       "industry": "Commercial insurance (VIG group)",
       "department": "Operations",
       "solution_name": "IRyd",
-      "vendor": "Beesafe",
+      "vendor": "Beesafe (sister company in the VIG group)",
       "use_case": "A tool that reads the documents brokers and agents send in, whatever their format or structure, pulls the information out and feeds it into InterRisk's internal systems so that the data needed to prepare a commercial insurance quote is assembled. It also supports analysis of broker clauses. The insurer states that the decision on cover terms always stays with the InterRisk specialist and that the tool only prepares the information.",
       "deployment_stage": "production",
       "reported_outcomes": [],
@@ -19771,10 +19774,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Cashless.pl reports that InterRisk is deploying IRyd in cooperation with Beesafe, a technology company in the same Vienna Insurance Group to which InterRisk belongs, so this is a build inside the group rather than a third-party vendor, which is what the entry now records. Two things hold the confidence here: the article carries a notice that the project was prepared in cooperation with Beesafe, which makes it partner content rather than independent reporting, and it gives no figure for what the tool has done.",
       "department_fr": "Opérations",
       "industry_fr": "Assurance entreprises (groupe VIG)",
-      "use_case_fr": "Un outil qui lit les documents transmis par les courtiers et les agents, quels que soient leur format et leur structure, en extrait l'information et l'injecte dans les systèmes internes d'InterRisk afin de rassembler les données nécessaires à la préparation d'un devis d'assurance d'entreprise. Il appuie aussi l'analyse des clauses de courtage. L'assureur précise que la décision sur les conditions de garantie reste toujours au spécialiste d'InterRisk et que l'outil ne fait que préparer l'information."
+      "use_case_fr": "Un outil qui lit les documents transmis par les courtiers et les agents, quels que soient leur format et leur structure, en extrait l'information et l'injecte dans les systèmes internes d'InterRisk afin de rassembler les données nécessaires à la préparation d'un devis d'assurance d'entreprise. Il appuie aussi l'analyse des clauses de courtage. L'assureur précise que la décision sur les conditions de garantie reste toujours au spécialiste d'InterRisk et que l'outil ne fait que préparer l'information.",
+      "confidence_reason_fr": "Cashless.pl rapporte qu'InterRisk déploie IRyd en coopération avec Beesafe, société technologique du même groupe Vienna Insurance auquel appartient InterRisk : il s'agit donc d'une construction interne au groupe et non d'un éditeur tiers, ce que la fiche enregistre désormais. Deux choses retiennent la confiance ici : l'article porte la mention que le projet a été préparé en coopération avec Beesafe, ce qui en fait un contenu de partenaire plutôt qu'un reportage indépendant, et il ne donne aucun chiffre sur ce que l'outil a fait."
     },
     {
       "id": "intuit--writer",
@@ -21435,7 +21439,7 @@
       "company_country": "United States",
       "region": "North America",
       "sector": "Energy & Utilities",
-      "vendor": "Cayenta (with Dial AI)",
+      "vendor": "Cayenta",
       "department": "Customer service",
       "industry": "Municipal electric and water utility",
       "deployment_stage": "announced",
@@ -21451,7 +21455,7 @@
         }
       ],
       "confidence": 0.5,
-      "confidence_reason": "The evidence is better than most: independent local reporting of a public commission meeting, with the agent named, the vendor named, the accountable manager quoted, the contract price on the record and the intended scope stated out loud. The reason confidence stays at the middle is that the rollout was only expected for the summer of 2026 and no source confirms the agent is actually answering calls, so what is documented is an approved plan and a demonstration, not an operating agent.",
+      "confidence_reason": "The evidence is better than most: independent local reporting of a public commission meeting, with the agent named, the vendor named, the accountable manager quoted, the contract price on the record and the intended scope stated out loud. The reason confidence stays at the middle is that the rollout was only expected for the summer of 2026 and no source confirms the agent is actually answering calls, so what is documented is an approved plan and a demonstration, not an operating agent. The vendor field also named Dial AI; the cited article never mentions it, and records only the five-year agreement with Cayenta as the company providing the AI platform, so Cayenta alone is recorded.",
       "coda": {
         "chain": "care",
         "links": [
@@ -21471,7 +21475,7 @@
         "basis_en": "In the demonstration CayLa set up payment plans and scheduled service transfers, which would be commitment, and the assistant general manager is explicit that this call centre is where business transactions happen. The level is still held at validated execution, because a demonstration staged for commissioners is not an observation of the agent operating, and no source confirms it has taken a live call. The mandate lock is the nearest miss in this index. The perimeter is stated publicly, three transaction types and about a fifth of calls; the prohibitions are testable, out of scope or a frustrated caller goes to a human, and anyone can ask for a person; and a public body approved the thing unanimously on the record. But what the commission signed is a procurement agreement, not a mandate setting out the agent's authority, its reversibility or its review cadence, and no data quality is measured on the perimeter nor any owner named as answerable for the agent itself. Close is not documented.",
         "basis_fr": "Lors de la démonstration, CayLa a mis en place des échéanciers de paiement et programmé des transferts de service, ce qui relèverait de l'engagement, et le directeur adjoint du service client dit explicitement que ce centre d'appels est le lieu où se font des transactions. Le niveau reste néanmoins tenu à l'exécution validée, parce qu'une démonstration organisée devant des élus n'est pas l'observation d'un agent en fonctionnement, et qu'aucune source ne confirme qu'il a pris un appel réel. Le verrou du mandat est ici l'échec le plus serré de tout l'index. Le périmètre est énoncé publiquement, trois types de transactions et environ un cinquième des appels ; les interdictions sont testables, hors périmètre ou appelant agacé passe à un humain, et chacun peut demander une personne ; et une instance publique a approuvé le dispositif à l'unanimité, au procès-verbal. Mais ce que le conseil municipal a signé est un contrat d'achat, pas un mandat fixant l'autorité de l'agent, sa réversibilité ou sa cadence de revue, et aucune qualité de données n'est mesurée sur le périmètre, ni aucun responsable nommé comme comptable de l'agent lui-même. Être proche n'est pas être documenté."
       },
-      "confidence_reason_fr": "La preuve est meilleure que la plupart : un reportage local indépendant d'une réunion publique de commission, avec l'agent nommé, l'éditeur nommé, le responsable cité, le prix du contrat rendu public et le périmètre visé énoncé à voix haute. La raison pour laquelle la confiance reste au milieu, c'est que le déploiement n'était attendu que pour l'été 2026 et qu'aucune source ne confirme que l'agent répond effectivement aux appels, de sorte que ce qui est documenté est un plan approuvé et une démonstration, non un agent en fonctionnement.",
+      "confidence_reason_fr": "La preuve est meilleure que la plupart : un reportage local indépendant d'une réunion publique de commission, avec l'agent nommé, l'éditeur nommé, le responsable cité, le prix du contrat rendu public et le périmètre visé énoncé à voix haute. La raison pour laquelle la confiance reste au milieu, c'est que le déploiement n'était attendu que pour l'été 2026 et qu'aucune source ne confirme que l'agent répond effectivement aux appels, de sorte que ce qui est documenté est un plan approuvé et une démonstration, non un agent en fonctionnement. Le champ éditeur nommait aussi Dial AI ; l'article cité ne le mentionne jamais et n'enregistre que l'accord de cinq ans avec Cayenta comme fournisseur de la plateforme d'IA : Cayenta seul est donc enregistré.",
       "department_fr": "Service client",
       "industry_fr": "Régie municipale d'électricité et d'eau",
       "use_case_fr": "Un agent téléphonique conversationnel pour le centre d'appels du service public municipal, qui traite environ 21 000 appels par mois pour les abonnés à l'électricité et à l'eau de la ville, répartis sur plus de 210 000 compteurs, et dont la première source de plainte est l'attente. Au lieu d'un serveur vocal à touches, l'appelant dit ce dont il a besoin. Lors d'une démonstration devant les élus municipaux, CayLa a vérifié un compte avec un code d'authentification envoyé par SMS, donné un solde, proposé des options d'échelonnement et programmé une entrée et une sortie de logement dans un même échange continu. Au lancement, il doit être limité aux seules opérations courantes, consultation de solde, arrangements de paiement et transferts de service, et à environ 20 pour cent des appels, l'appelant étant passé à l'un des 27 conseillers humains lorsqu'il s'agace, lorsque le sujet sort de ce périmètre ou dès qu'il le demande. Le conseil municipal a approuvé un contrat de cinq ans le 2 mars 2026 pour un coût de 92 500 dollars la première année, et le service public affirme qu'aucun poste ne sera supprimé."
@@ -24030,7 +24034,7 @@
       "department": "Operations & production",
       "solution_name": "Unnamed cattle diagnosis agent",
       "solution_named": false,
-      "vendor": "Tencent",
+      "vendor": "In-house (built by an employee on Tencent WorkBuddy)",
       "use_case": "On Mengniu's dairy farms, a front line operator describes a cow's symptoms to the agent, which returns a precise treatment plan after two exchanges. It was built on Tencent's WorkBuddy by Wang Guoyin, an employee of the milk supply division with no programming training, who fed it reference works and years of field experience after seeing how long remote farms waited for help when a herd fell ill.",
       "deployment_stage": "production",
       "reported_outcomes": [
@@ -24074,10 +24078,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Xinhua names the builder: Wang Guoyin, an employee of Mengniu's milk-source division, who fed authoritative veterinary works and years of field experience to Tencent's office agent WorkBuddy and had never learnt to program. The entry records that rather than Tencent as the vendor, because what Tencent supplied is the agent-building platform. The single figure, diagnosis turnaround on one farm falling from a day and a half to two hours, comes from the same state-agency account and is not independently confirmed.",
       "department_fr": "Opérations et production",
       "industry_fr": "Production laitière",
-      "use_case_fr": "Dans les fermes laitières de Mengniu, un opérateur de terrain décrit à l'agent les symptômes d'une vache, et l'agent renvoie un plan de traitement précis après deux échanges. Il a été bâti sur WorkBuddy de Tencent par Wang Guoyin, un salarié de la division de l'approvisionnement en lait sans formation en programmation, qui l'a nourri d'ouvrages de référence et d'années d'expérience de terrain après avoir vu combien de temps les fermes isolées attendaient de l'aide quand un troupeau tombait malade."
+      "use_case_fr": "Dans les fermes laitières de Mengniu, un opérateur de terrain décrit à l'agent les symptômes d'une vache, et l'agent renvoie un plan de traitement précis après deux échanges. Il a été bâti sur WorkBuddy de Tencent par Wang Guoyin, un salarié de la division de l'approvisionnement en lait sans formation en programmation, qui l'a nourri d'ouvrages de référence et d'années d'expérience de terrain après avoir vu combien de temps les fermes isolées attendaient de l'aide quand un troupeau tombait malade.",
+      "confidence_reason_fr": "Xinhua nomme le constructeur : Wang Guoyin, salarié de la division approvisionnement en lait de Mengniu, qui a nourri l'agent bureautique WorkBuddy de Tencent d'ouvrages vétérinaires de référence et de ses années de terrain, sans avoir jamais appris à programmer. La fiche enregistre cela plutôt que Tencent comme éditeur, car ce que Tencent fournit est la plateforme de construction d'agents. Le seul chiffre, un délai de diagnostic ramené d'un jour et demi à deux heures sur une ferme, vient de ce même récit d'agence d'État et n'est pas confirmé indépendamment."
     },
     {
       "id": "mercado-libre--asistente-personal-mercado-pago-personal-assistant",
@@ -25156,7 +25161,7 @@
       "industry": "Wealth management",
       "department": "Marketing & sales",
       "solution_name": "AI @ Morgan Stanley agents",
-      "vendor": "OpenAI",
+      "vendor": "",
       "use_case": "Advisors now put roughly half of their questions to an agent that answers financial planning queries which used to go to the internal call centre, and routes what it cannot answer to the right service desk. An opt in morning briefing arrives with suggested tasks and prepared meeting dossiers, another agent projects likely income from a savings balance, and advisors build their own agents in plain language.",
       "deployment_stage": "production",
       "reported_outcomes": [
@@ -25209,10 +25214,11 @@
       "first_seen_date": "2026-11-09",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "American Banker serves this article as a summary: headline, author, a key-insight line and a pulled quote, with the body withheld. What is served describes advisors building their own agents and attributes the 50,000 attempts, and it names no vendor. This entry recorded OpenAI; it could not be verified against the cited page, so no vendor is recorded rather than one taken on trust.",
       "department_fr": "Marketing et ventes",
       "industry_fr": "Gestion de patrimoine",
-      "use_case_fr": "Les conseillers adressent désormais environ la moitié de leurs questions à un agent qui répond aux demandes de planification financière qui allaient auparavant au centre d'appels interne, et qui oriente ce qu'il ne sait pas traiter vers le bon service. Un point matinal, sur abonnement volontaire, arrive avec des tâches suggérées et des dossiers de rendez-vous préparés ; un autre agent projette le revenu probable à partir d'un solde d'épargne, et les conseillers construisent leurs propres agents en langage courant."
+      "use_case_fr": "Les conseillers adressent désormais environ la moitié de leurs questions à un agent qui répond aux demandes de planification financière qui allaient auparavant au centre d'appels interne, et qui oriente ce qu'il ne sait pas traiter vers le bon service. Un point matinal, sur abonnement volontaire, arrive avec des tâches suggérées et des dossiers de rendez-vous préparés ; un autre agent projette le revenu probable à partir d'un solde d'épargne, et les conseillers construisent leurs propres agents en langage courant.",
+      "confidence_reason_fr": "American Banker ne diffuse de cet article qu'un résumé : titre, auteur, une ligne d'enseignement clé et une citation détachée, le corps du texte étant retenu. Ce qui est diffusé décrit des conseillers qui construisent leurs propres agents et attribue les 50 000 tentatives, et ne nomme aucun éditeur. Cette fiche enregistrait OpenAI ; faute d'avoir pu le vérifier sur la page citée, aucun éditeur n'est enregistré plutôt qu'un éditeur pris sur parole."
     },
     {
       "id": "morrison-foerster--legora",
@@ -32971,7 +32977,7 @@
       "department": "Support functions",
       "solution_name": "Unnamed employee-built AI agents",
       "solution_named": false,
-      "vendor": "Microsoft",
+      "vendor": "In-house (employee-built, on Microsoft Copilot)",
       "use_case": "Bank staff have themselves built 3,100 low level AI agents, as the source calls them for business and operational tasks, described through examples rather than individually: gathering information, reconciling figures, preparing reports, reviewing documents. The chief digital and technology officer states that AI can recommend, analyse and assist but that accountability cannot be delegated to an algorithm, and that the bank always keeps a human in the loop. A governance framework more than four years old covers data assessment, explainability, mandatory human review points and post deployment monitoring, with human judgement held as indispensable on credit, fraud, risk, compliance and complaints.",
       "deployment_stage": "production",
       "reported_outcomes": [
@@ -33030,10 +33036,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "The Philippine Star interviewed the bank's chief digital and technology officer, who gives the figures directly: more than 3,000 employees trained, 3,100 agents developed by staff, 98 percent daily engagement among 1,210 Copilot Premium licence holders. The agents are built by the bank's own employees, which is what the entry now records: the article names Copilot Premium and never writes Microsoft, so Microsoft is the platform underneath and not the vendor of these agents. Single source, named executive, no independent confirmation.",
       "department_fr": "Fonctions support",
       "industry_fr": "Banque commerciale",
-      "use_case_fr": "Les salariés de la banque ont eux-mêmes construit 3 100 agents IA de bas niveau, selon le terme de la source, pour des tâches métier et opérationnelles, décrites par des exemples plutôt qu'une à une : rassembler de l'information, rapprocher des chiffres, préparer des rapports, relire des documents. Le directeur du numérique et de la technologie affirme que l'IA peut recommander, analyser et assister mais que la responsabilité ne peut pas être déléguée à un algorithme, et que la banque garde toujours un humain dans la boucle. Un cadre de gouvernance vieux de plus de quatre ans couvre l'évaluation des données, l'explicabilité, des points de relecture humaine obligatoires et la surveillance après déploiement, le jugement humain étant tenu pour indispensable sur le crédit, la fraude, le risque, la conformité et les réclamations."
+      "use_case_fr": "Les salariés de la banque ont eux-mêmes construit 3 100 agents IA de bas niveau, selon le terme de la source, pour des tâches métier et opérationnelles, décrites par des exemples plutôt qu'une à une : rassembler de l'information, rapprocher des chiffres, préparer des rapports, relire des documents. Le directeur du numérique et de la technologie affirme que l'IA peut recommander, analyser et assister mais que la responsabilité ne peut pas être déléguée à un algorithme, et que la banque garde toujours un humain dans la boucle. Un cadre de gouvernance vieux de plus de quatre ans couvre l'évaluation des données, l'explicabilité, des points de relecture humaine obligatoires et la surveillance après déploiement, le jugement humain étant tenu pour indispensable sur le crédit, la fraude, le risque, la conformité et les réclamations.",
+      "confidence_reason_fr": "The Philippine Star a interrogé le directeur digital et technologique de la banque, qui donne les chiffres directement : plus de 3 000 salariés formés, 3 100 agents développés par le personnel, 98 % d'engagement quotidien parmi les 1 210 détenteurs d'une licence Copilot Premium. Les agents sont construits par les salariés de la banque, ce que la fiche enregistre désormais : l'article nomme Copilot Premium et n'écrit jamais Microsoft, qui est donc la plateforme sous-jacente et non l'éditeur de ces agents. Source unique, dirigeant nommé, aucune confirmation indépendante."
     },
     {
       "id": "sephora--sephora-ai-beauty-chat",
@@ -38061,7 +38068,7 @@
       "industry": "Higher education",
       "department": "Student experience",
       "solution_name": "Welcome Helper",
-      "vendor": "Microsoft",
+      "vendor": "University of Leicester (in-house, on Microsoft 365 Copilot)",
       "use_case": "A conversational agent, live since 21 September 2026, that answers new students' questions about joining the university, arrival tasks and Welcome events. It is deliberately grounded on the university's own Welcome website alone, which holds the new starter checklists, arrival guidance and event details.",
       "deployment_stage": "production",
       "reported_outcomes": [],
@@ -38099,10 +38106,11 @@
       "first_seen_date": "2026-10-11",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "The cited article says Welcome Helper is the first AI agent released by Leicester, built on Microsoft 365 Copilot after the university joined Microsoft's Frontier University programme and gave Copilot access to all students and staff. The university built it, so the entry records the university with the platform named rather than Microsoft as the vendor. One trade source, the registrar quoted, and no figure for use or effect.",
       "department_fr": "Expérience étudiante",
       "industry_fr": "Enseignement supérieur",
-      "use_case_fr": "Un agent conversationnel, en service depuis le 21 septembre 2026, qui répond aux questions des nouveaux étudiants sur leur entrée à l'université, les démarches d'arrivée et les événements d'accueil. Il est délibérément adossé au seul site d'accueil de l'université, qui porte les listes à faire du nouvel arrivant, les consignes d'arrivée et le détail des événements."
+      "use_case_fr": "Un agent conversationnel, en service depuis le 21 septembre 2026, qui répond aux questions des nouveaux étudiants sur leur entrée à l'université, les démarches d'arrivée et les événements d'accueil. Il est délibérément adossé au seul site d'accueil de l'université, qui porte les listes à faire du nouvel arrivant, les consignes d'arrivée et le détail des événements.",
+      "confidence_reason_fr": "L'article cité indique que Welcome Helper est le premier agent IA publié par Leicester, construit sur Microsoft 365 Copilot après l'entrée de l'université dans le programme Frontier University de Microsoft et l'ouverture de Copilot à l'ensemble des étudiants et du personnel. C'est l'université qui l'a construit : la fiche enregistre donc l'université en nommant la plateforme, et non Microsoft comme éditeur. Une source spécialisée, le registrar cité, et aucun chiffre d'usage ou d'effet."
     },
     {
       "id": "university-of-michigan--u-m-maizey-u-m-gpt",
