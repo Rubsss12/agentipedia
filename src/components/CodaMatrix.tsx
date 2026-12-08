@@ -279,6 +279,18 @@ export default function CodaMatrix({ points }: { points: CodaPoint[] }) {
                   fill="transparent"
                   className="cursor-pointer"
                   onClick={() => pick(key)}
+                  // These four rects were announced to a screen reader as
+                  // buttons and could only be used with a mouse: no tab stop,
+                  // no key handler. Filtering the index by quadrant is the one
+                  // thing this map is for, so it is now reachable by keyboard.
+                  // The focus ring is the browser's own, deliberately not
+                  // suppressed: an SVG rect takes no Tailwind ring utility.
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key !== "Enter" && e.key !== " ") return;
+                    e.preventDefault();
+                    pick(key);
+                  }}
                   role="button"
                   aria-label={`${fr ? q.fr : q.en}: ${counts[key]}`}
                 />

@@ -270,7 +270,24 @@ export default function Globe({ markers }: { markers: GlobeMarker[] }) {
 
   return (
     <div ref={wrapRef} className="relative mx-auto w-full max-w-[560px] select-none">
-      <canvas ref={canvasRef} className="block w-full" style={{ touchAction: "none", cursor: "grab" }} />
+      {/* The globe is drawn on a canvas, so a screen reader sees nothing and a
+          keyboard cannot reach a marker. The label says what it shows and
+          where the same filtering lives in markup: the index's Country select
+          offers every country the globe plots. Both languages are in the one
+          attribute, the way the chart labels on this page already do it,
+          because an aria-label cannot carry two spans. */}
+      <canvas
+        ref={canvasRef}
+        role="img"
+        aria-label={
+          `Interactive globe: ${markers.length} places with a documented AI agent deployment. ` +
+          "The same places are listed in the Country filter of the directory below. / " +
+          `Globe interactif : ${markers.length} lieux où un déploiement d'agent IA est documenté. ` +
+          "Les mêmes lieux sont listés dans le filtre Pays de l'annuaire ci-dessous."
+        }
+        className="block w-full"
+        style={{ touchAction: "none", cursor: "grab" }}
+      />
       <div
         ref={tipRef}
         className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold text-white opacity-0 transition-opacity"
