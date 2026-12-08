@@ -18,6 +18,7 @@ import {
   groupLabel,
   hasQuantifiedResult,
   industryOf,
+  presentGroups,
   vendorGroups,
   vendorLabel,
   vendorOf,
@@ -268,6 +269,13 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
     return list;
   }, [entries, f, sort]);
 
+  // Only the groups the catalogue actually fills. Both taxonomies classify all
+  // 676 fiches today, so "Other industries" and "Other functions" would be
+  // options that return nothing; they come back by themselves the day the
+  // engine writes a department or an industry no rule recognises.
+  const fnGroups = useMemo(() => presentGroups(FUNCTIONS, entries, functionOf), [entries]);
+  const industryGroups = useMemo(() => presentGroups(INDUSTRIES, entries, industryOf), [entries]);
+
   const active = JSON.stringify(f) !== JSON.stringify(EMPTY);
   const opt = (vals: string[]) => vals.map((v) => ({ value: v, label: v }));
 
@@ -320,7 +328,7 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
             label={t.fn}
             value={f.fn}
             onChange={(v) => set({ fn: v })}
-            options={FUNCTIONS.map((g) => ({ value: g.key, label: fr ? g.fr : g.en }))}
+            options={fnGroups.map((g) => ({ value: g.key, label: fr ? g.fr : g.en }))}
             anyLabel={t.allFns}
           />
           <Select
@@ -382,7 +390,7 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
               label={t.industry}
               value={f.industry}
               onChange={(v) => set({ industry: v })}
-              options={INDUSTRIES.map((g) => ({ value: g.key, label: fr ? g.fr : g.en }))}
+              options={industryGroups.map((g) => ({ value: g.key, label: fr ? g.fr : g.en }))}
               anyLabel={t.allIndustries}
             />
             <Select

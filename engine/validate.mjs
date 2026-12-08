@@ -456,6 +456,58 @@ for (const e of store.entries) {
   }
 }
 
+// The Industry and Function filters do not read the stored strings: 384
+// industries and 354 departments for 676 fiches are too many to put in a
+// select, so src/lib/taxonomy.ts folds them into about twenty groups with a
+// table of substring rules. A table like that is a guess, and the engine
+// invents a new value on nearly every run, so the guess is measured here:
+// every value that no rule recognises is named, and the build fails once the
+// catch-all group holds more than a twentieth of the index, which is the
+// point at which "Other industries" stops being an edge case and the filter
+// stops describing the catalogue. The rules are read out of the TypeScript
+// because a worker-free Node script cannot import it.
+const taxonomySrc = fs.readFileSync(path.join(ROOT, "src", "lib", "taxonomy.ts"), "utf8");
+const ruleTable = (name) => {
+  const body = taxonomySrc.match(new RegExp(`const ${name}: Rule\\[\\] = \\[([\\s\\S]*?)\\n\\];`));
+  if (!body) return null;
+  const rules = [];
+  for (const line of body[1].split("\n")) {
+    const m = line.match(/^\s*\[\/(.*)\/([a-z]*), "(\w+)"\],?\s*$/);
+    if (m) rules.push([new RegExp(m[1], m[2]), m[3]]);
+  }
+  return rules.length ? rules : null;
+};
+const TAXONOMIES = [
+  ["industry", "INDUSTRY_RULES", (e) => e.industry],
+  ["department", "FUNCTION_RULES", (e) => e.department],
+];
+for (const [field, table, read] of TAXONOMIES) {
+  const rules = ruleTable(table);
+  if (!rules) {
+    failures++;
+    console.error(`\u2717 src/lib/taxonomy.ts: ${table} could not be read, so the ${field} filter is unchecked`);
+    continue;
+  }
+  const unclassified = new Map();
+  let classified = 0;
+  for (const e of [...store.entries, ...manual]) {
+    const v = (read(e) || "").trim();
+    if (!v) continue;
+    classified++;
+    if (!rules.some(([re]) => re.test(v))) unclassified.set(v, (unclassified.get(v) ?? 0) + 1);
+  }
+  const n = [...unclassified.values()].reduce((a, b) => a + b, 0);
+  if (!n) continue;
+  const shown = [...unclassified.keys()].sort().slice(0, 20).map((v) => `"${v}"`).join(", ");
+  const line = `${n} of ${classified} ${field} values match no rule in ${table}: ${shown}${unclassified.size > 20 ? ", …" : ""}`;
+  if (n > classified / 20) {
+    failures++;
+    console.error(`\u2717 ${line} — add rules in src/lib/taxonomy.ts`);
+  } else {
+    console.warn(`! ${line}`);
+  }
+}
+
 const n = store.entries.length + manual.length;
 if (failures) {
   console.error(`validate: ${failures} problem(s) in ${n} entries`);

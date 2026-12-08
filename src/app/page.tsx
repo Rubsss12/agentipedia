@@ -15,7 +15,7 @@ import Globe from "@/components/Globe";
 import { buildMarkers } from "@/lib/geo";
 import CodaMatrix, { type CodaPoint } from "@/components/CodaMatrix";
 import { codaDeclared, codaQuadrant, codaScope, type CodaKey } from "@/lib/coda";
-import { FUNCTIONS, functionOf } from "@/lib/taxonomy";
+import { FUNCTIONS, functionOf, presentGroups } from "@/lib/taxonomy";
 import { getAgentWashing, CURRENT_INSIGHT } from "@/lib/insight";
 import { HeroSearch, FunctionEntries } from "@/components/HomeShortcuts";
 import AlertSignup from "@/components/AlertSignup";
@@ -93,10 +93,12 @@ export default function Home() {
   const latestDate = latest ? new Date(`${latest}T00:00:00Z`) : null;
   const fmtDay = (loc: string) =>
     latestDate?.toLocaleDateString(loc, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) ?? "";
-  const fnCounts = FUNCTIONS.filter((g) => g.key !== "other").map((g) => ({
-    ...g,
-    n: entries.filter((e) => functionOf(e) === g.key).length,
-  }));
+  // Entry points by function, each with its count. "Other functions" is left
+  // out by name and anything the catalogue does not fill is left out by
+  // presentGroups, so a card never offers the reader a page of nothing.
+  const fnCounts = presentGroups(FUNCTIONS, entries, functionOf)
+    .filter((g) => g.key !== "other")
+    .map((g) => ({ ...g, n: entries.filter((e) => functionOf(e) === g.key).length }));
   const insight = getAgentWashing();
   const insightHeadline = CURRENT_INSIGHT.headline();
   const momentum = getMomentum();
