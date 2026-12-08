@@ -256,20 +256,30 @@ export default function CodaCard({ a, name }: { a: CodaAssessment; name: string 
           <Bi en={a.basis_en} fr={a.basis_fr} />
         </p>
 
-        {/* the four locks */}
+        {/* The four locks. Each badge carries the lock's test as a tooltip, and
+            that tooltip was testFr on every fiche: an English reader hovering
+            "Reliable data" was answered in French. A title attribute cannot
+            hold two spans, so the badge itself is emitted once per language
+            and the CSS that hides .lang-en or .lang-fr hides the whole badge.
+            Worth the duplicated markup here because these four sentences are
+            a fixed table, not per-fiche data. */}
         <div className="mt-3 flex flex-wrap gap-1.5">
           {LOCKS.map((l) => {
             const ok = a.locks.includes(l.key);
+            const cls = `inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.65rem] font-bold ${
+              ok ? "bg-ok-bg text-ok" : "bg-ink/5 text-muted"
+            }`;
+            const mark = <span aria-hidden>{ok ? "✓" : "○"}</span>;
             return (
-              <span
-                key={l.key}
-                title={l.testFr}
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.65rem] font-bold ${
-                  ok ? "bg-ok-bg text-ok" : "bg-ink/5 text-muted"
-                }`}
-              >
-                <span aria-hidden>{ok ? "✓" : "○"}</span>
-                <Bi en={l.en} fr={l.fr} />
+              <span key={l.key} className="contents">
+                <span className={`lang-en ${cls}`} title={l.testEn}>
+                  {mark}
+                  {l.en}
+                </span>
+                <span className={`lang-fr ${cls}`} title={l.testFr}>
+                  {mark}
+                  {l.fr}
+                </span>
               </span>
             );
           })}

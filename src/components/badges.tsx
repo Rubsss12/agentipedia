@@ -8,6 +8,7 @@ import {
   STAGE_LABELS_FR,
 } from "@/lib/types";
 import { confidencePercent } from "@/lib/format";
+import { confidenceReason } from "@/lib/confidence-reason";
 import Bi from "@/components/Bi";
 
 // Confidence semantics: >= 0.7 solid evidence, 0.5-0.7 reported but thinner,
@@ -16,20 +17,36 @@ import Bi from "@/components/Bi";
 export function ConfidenceBadge({
   entry,
 }: {
-  // Only the three fields the badge reads, so a trimmed list record fits too.
-  entry: Pick<Entry, "confidence" | "confidence_reason"> & { sources: { source_type: SourceType }[] };
+  // Only the fields the badge reads, so a trimmed list record fits too.
+  // confidence_reason_fr is optional for that reason: the Explorer's client
+  // payload does not carry it, and its absence is handled below.
+  entry: Pick<Entry, "confidence" | "confidence_reason"> & {
+    confidence_reason_fr?: string;
+    sources: { source_type: SourceType }[];
+  };
 }) {
+  // The tooltip was the stored confidence_reason in both language modes, so a
+  // French reader was answered in English, and on the 130 fiches whose reason
+  // is written by code in French an English reader was answered in French.
+  // confidenceReason swaps those generated sentences either way; the badge is
+  // then emitted once per language, because a title attribute cannot hold two
+  // spans. Where no confidence_reason_fr reaches this component the French
+  // side falls back to the English text, which is what the fiche itself does.
+  const reason = confidenceReason(entry.confidence_reason, entry.confidence_reason_fr);
   // A case the team entered with no public source is labelled for what it is,
   // the client told us, rather than borrowing the confidence scale, which
   // measures public evidence.
   if (entry.sources.length === 0) {
+    const cls = "inline-flex items-center gap-1 rounded-full bg-lilac px-2.5 py-1 text-[0.7rem] font-bold text-mauve-deep";
     return (
-      <span
-        className="inline-flex items-center gap-1 rounded-full bg-lilac px-2.5 py-1 text-[0.7rem] font-bold text-mauve-deep"
-        title={entry.confidence_reason}
-      >
-        <Bi en="Client-sourced" fr="Source client" />
-      </span>
+      <>
+        <span className={`lang-en ${cls}`} title={reason.en}>
+          Client-sourced
+        </span>
+        <span className={`lang-fr ${cls}`} title={reason.fr}>
+          Source client
+        </span>
+      </>
     );
   }
   const vendor = isVendorSourced(entry);
@@ -39,21 +56,24 @@ export function ConfidenceBadge({
     : c >= 0.7
       ? "bg-ok-bg text-ok"
       : "bg-lilac text-mauve-deep";
-  const label = vendor ? (
-    <Bi en="Vendor-sourced" fr="Source éditeur" />
-  ) : c >= 0.7 ? (
-    <Bi en="Confirmed" fr="Confirmé" />
-  ) : (
-    <Bi en="Reported" fr="Rapporté" />
-  );
+  const label = vendor
+    ? { en: "Vendor-sourced", fr: "Source éditeur" }
+    : c >= 0.7
+      ? { en: "Confirmed", fr: "Confirmé" }
+      : { en: "Reported", fr: "Rapporté" };
+  const cls = `inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[0.7rem] font-bold ${tone}`;
+  const pct = <span>· {confidencePercent(c)}</span>;
   return (
-    <span
-      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[0.7rem] font-bold ${tone}`}
-      title={entry.confidence_reason}
-    >
-      {label}
-      <span>· {confidencePercent(c)}</span>
-    </span>
+    <>
+      <span className={`lang-en ${cls}`} title={reason.en}>
+        {label.en}
+        {pct}
+      </span>
+      <span className={`lang-fr ${cls}`} title={reason.fr}>
+        {label.fr}
+        {pct}
+      </span>
+    </>
   );
 }
 
@@ -97,24 +117,33 @@ export function CodaBadge({ coda }: { coda: CodaScore }) {
   const q = CODA[key];
   const declared = codaDeclared(coda);
   const capped = coda.observed > declared;
-  return (
+  // Emitted once per language, like the two badges above, so the tooltip is
+  // not half in the language the reader did not choose. q.deep, not q.color:
+  // white on the lighter shade falls to 2.5:1.
+  const cls = "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-bold text-white";
+  const scope = codaScope(coda.links);
+  const side = (lang: "en" | "fr") => (
     <span
-      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-bold text-white"
-      // q.deep, not q.color: white on the lighter shade falls to 2.5:1.
+      className={`lang-${lang} ${cls}`}
       style={{ background: q.deep }}
-      title={`${q.taglineEn} / ${q.taglineFr} · ${codaScope(coda.links)}/10`}
+      title={`${lang === "fr" ? q.taglineFr : q.taglineEn} · ${scope}/10`}
     >
       <span className="font-black tabular-nums">N{declared}</span>
-      <span className="lang-en">{q.en}</span>
-      <span className="lang-fr">{q.fr}</span>
+      {lang === "fr" ? q.fr : q.en}
       {capped && (
         <span
           aria-hidden
-          title="observed > declared / observé > déclaré"
+          title={lang === "fr" ? "observé > déclaré" : "observed > declared"}
           className="inline-block h-2 w-2 rounded-full border-2 border-[#ffd9a8] bg-transparent"
         />
       )}
     </span>
+  );
+  return (
+    <>
+      {side("en")}
+      {side("fr")}
+    </>
   );
 }
 
