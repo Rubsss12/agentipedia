@@ -7217,7 +7217,7 @@
       "region": "North America",
       "sector": "Hospitality & Food",
       "solution_name": "Patty",
-      "vendor": "OpenAI",
+      "vendor": "OpenAI with Burger King's in-house architecture",
       "use_case": "Voice AI running in staff headsets that coaches crew members on guest-friendliness phrases in real time, answers operational questions, and surfaces maintenance and low-stock alerts that update kiosk and drive-thru menu boards.",
       "department": "Store operations",
       "industry": "Quick-service restaurants",
@@ -7255,7 +7255,7 @@
         }
       ],
       "confidence": 0.75,
-      "confidence_reason": "Named chain and named assistant (Patty) reported consistently across multiple independent trade and consumer outlets, not a vendor case study.",
+      "confidence_reason": "Named chain and named assistant (Patty) reported consistently across multiple independent trade and consumer outlets, not a vendor case study. On the vendor, Nation's Restaurant News is precise where the entry was not: Patty is powered by an OpenAI base alongside the brand's own proprietary in-house architecture, and both are now recorded.",
       "coda": {
         "chain": "ops",
         "links": [
@@ -7275,7 +7275,7 @@
         "basis_en": "Patty captures headset audio to detect friendliness keywords and answer crew questions, and surfaces maintenance/low-stock alerts that prompt menu-board updates; it coaches and informs, staff still act, so observed N2.",
         "basis_fr": "Patty capte l'audio du casque pour détecter les mots-clés de convivialité et répondre aux questions du personnel, et signale les alertes de maintenance/stock qui déclenchent des mises à jour des écrans de menu ; il conseille et informe, le personnel agit toujours, donc observé N2."
       },
-      "confidence_reason_fr": "Enseigne nommée et assistant nommé (Patty), rapportés de façon cohérente par plusieurs médias spécialisés et grand public indépendants, et non par une étude de cas éditeur.",
+      "confidence_reason_fr": "Enseigne nommée et assistant nommé (Patty), rapportés de façon cohérente par plusieurs médias spécialisés et grand public indépendants, et non par une étude de cas éditeur. Sur l'éditeur, Nation's Restaurant News est précis là où la fiche ne l'était pas : Patty repose sur une base OpenAI aux côtés de l'architecture propriétaire interne de la marque, et les deux sont désormais enregistrés.",
       "department_fr": "Opérations en magasin",
       "industry_fr": "Restauration rapide",
       "use_case_fr": "Une IA vocale dans les oreillettes du personnel qui souffle en temps réel aux équipiers les formules d'accueil, répond aux questions d'exploitation et fait remonter les alertes de maintenance et de rupture de stock qui mettent à jour les écrans de menu des bornes et du service au volant."
@@ -8020,7 +8020,7 @@
       "industry": "Credit, insurance and property intermediation",
       "department": "Support functions",
       "solution_name": "Vera",
-      "vendor": "Laika Ventures",
+      "vendor": "Casa Financeira's own platform, developed with Laika Ventures",
       "use_case": "Specialists across the franchise network question Vera in everyday Portuguese about stalled credit files, the day's tasks or new contacts. She answers within the data each user is entitled to see, opens the relevant screen in the application, explains internal procedures and prepares notes, tasks and draft replies to clients. No draft reaches a client without the specialist reviewing it, every query is logged, and each franchisee is walled off to their own data. The credit rules she applies, effort rate, rate rise simulation, loan to value, APR ceiling, are written by people from Banco de Portugal norms, and the lending decision stays with the financial institution.",
       "deployment_stage": "production",
       "reported_outcomes": [],
@@ -8067,10 +8067,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Two Portuguese business outlets report the launch, and the first is specific about the build: Vera works inside the company's own platform, developed with Laika Ventures, which is what the entry records rather than Laika alone. The article's interest is the governance, human supervision, a log of every access and documented limits, which it presents as practices the AI Act will only require in 2027. Both accounts rest on the company's own presentation, and neither gives a figure for what Vera has done.",
       "department_fr": "Fonctions support",
       "industry_fr": "Intermédiation en crédit, assurance et immobilier",
-      "use_case_fr": "Dans tout le réseau de franchises, les spécialistes interrogent Vera en portugais courant sur les dossiers de crédit bloqués, les tâches du jour ou les nouveaux contacts. Elle répond dans les limites des données que chaque utilisateur a le droit de voir, ouvre l'écran correspondant dans l'application, explique les procédures internes et prépare notes, tâches et projets de réponse aux clients. Aucun projet ne part vers un client sans que le spécialiste l'ait revu, chaque requête est journalisée, et chaque franchisé est cloisonné à ses propres données. Les règles de crédit qu'elle applique, taux d'effort, simulation de hausse de taux, ratio prêt/valeur, plafond de TAEG, sont écrites par des humains à partir des normes de la Banco de Portugal, et la décision de prêt reste à l'établissement financier."
+      "use_case_fr": "Dans tout le réseau de franchises, les spécialistes interrogent Vera en portugais courant sur les dossiers de crédit bloqués, les tâches du jour ou les nouveaux contacts. Elle répond dans les limites des données que chaque utilisateur a le droit de voir, ouvre l'écran correspondant dans l'application, explique les procédures internes et prépare notes, tâches et projets de réponse aux clients. Aucun projet ne part vers un client sans que le spécialiste l'ait revu, chaque requête est journalisée, et chaque franchisé est cloisonné à ses propres données. Les règles de crédit qu'elle applique, taux d'effort, simulation de hausse de taux, ratio prêt/valeur, plafond de TAEG, sont écrites par des humains à partir des normes de la Banco de Portugal, et la décision de prêt reste à l'établissement financier.",
+      "confidence_reason_fr": "Deux médias économiques portugais rapportent le lancement, et le premier est précis sur la construction : Vera fonctionne dans la plateforme propre de l'entreprise, développée avec Laika Ventures, ce que la fiche enregistre plutôt que Laika seule. L'intérêt de l'article porte sur la gouvernance, supervision humaine, registre de chaque accès et limites documentées, qu'il présente comme des pratiques que le règlement européen sur l'IA n'exigera qu'en 2027. Les deux récits reposent sur la présentation faite par l'entreprise, et aucun ne donne de chiffre sur ce que Vera a accompli."
     },
     {
       "company": "Casper",
@@ -8671,7 +8672,7 @@
       "region": "East Asia",
       "sector": "Telecommunications",
       "solution_name": "C&H Converged Agent / Tone household AI agent",
-      "vendor": "Huawei (partner)",
+      "vendor": "",
       "use_case": "A converged agent paired with Tone, a smart home robot offering AI features for entertainment, education and fitness, which integrates multiple applications and reads user intent to act as a digital twin of the user. The network quality and latency figures in the source belong to the operator's network engineering, not to the agent.",
       "department": "Consumer / home services",
       "industry": "Telecom",
@@ -8695,7 +8696,7 @@
         }
       ],
       "confidence": 0.65,
-      "confidence_reason": "Named carrier and named agents (C&H, Tone) across two trade sources.",
+      "confidence_reason": "Named carrier and named agents, C&H and Tone, across two trade sources. The entry credited Huawei as the partner, and neither source ties Huawei to these agents: TelecomTV mentions it only as co-host of the MWC 25 summit where China Unicom's general manager spoke, and Mobile World Live only as a partner on cloud AI smartphone design for Thailand, Zambia and Nigeria. No vendor is recorded rather than one carried over from a sentence about something else.",
       "coda": {
         "chain": "ops",
         "links": [
@@ -8715,7 +8716,7 @@
         "basis_en": "Tone is described as a smart home robot offering AI features for entertainment, education and fitness, integrating applications and reading user intent: product marketing with no act it commits. Observed N2.",
         "basis_fr": "Tone est présenté comme un robot domestique offrant des fonctions IA de divertissement, d'éducation et de forme, qui intègre des applications et lit l'intention de l'utilisateur : du marketing produit, sans acte engagé. Observé N2."
       },
-      "confidence_reason_fr": "Opérateur nommé et agents nommés (C&H, Tone) dans deux sources spécialisées.",
+      "confidence_reason_fr": "Opérateur nommé et agents nommés, C&H et Tone, sur deux sources spécialisées. La fiche créditait Huawei comme partenaire, et aucune des deux sources ne rattache Huawei à ces agents : TelecomTV ne le mentionne que comme coorganisateur du sommet du MWC 25 où s'est exprimé le directeur général de China Unicom, et Mobile World Live que comme partenaire sur la conception de smartphones cloud IA pour la Thaïlande, la Zambie et le Nigeria. Aucun éditeur n'est enregistré plutôt qu'un éditeur repris d'une phrase qui parle d'autre chose.",
       "department_fr": "Grand public / services à domicile",
       "industry_fr": "Télécoms",
       "use_case_fr": "Un agent convergé associé à Tone, un robot domestique proposant des fonctions IA de divertissement, d'éducation et de forme, qui intègre plusieurs applications et lit l'intention de l'utilisateur pour agir comme son jumeau numérique. Les chiffres de qualité de réseau et de latence cités dans la source relèvent de l'ingénierie réseau de l'opérateur, pas de l'agent."
@@ -21912,7 +21913,7 @@
       "region": "East Asia",
       "sector": "Automotive & Mobility",
       "solution_name": "Li Xiang Tong Xue (MindGPT-powered agent)",
-      "vendor": "DeepSeek (R1/V3 integrated)",
+      "vendor": "Li Auto (in-house, MindGPT; DeepSeek R1 and V3 integrated)",
       "use_case": "The Li Xiang Tong Xue app, which the accessible source credits with natural language understanding, networked search, multimodal interaction and image generation, with DeepSeek R1 and V3 integrated.",
       "department": "Smart cockpit / software",
       "industry": "Electric vehicles",
@@ -21936,7 +21937,7 @@
         }
       ],
       "confidence": 0.5,
-      "confidence_reason": "A named automaker and a named assistant, but only one of the two sources could be read, and it describes an app with conversational and generative capabilities rather than an in-vehicle agent; the other source is behind an anti-bot check.",
+      "confidence_reason": "Both sources read, and both describe the same 19 February 2025 announcement: Li Auto's Li Xiang Tong Xue app has integrated DeepSeek's full version, R1 and V3, and lets the user switch seamlessly between it and Li Auto's own self-developed MindGPT. The assistant is Li Auto's, which the entry now records rather than crediting DeepSeek as the vendor of it. Two things hold the entry here: what is described is an app with conversational and generative capabilities rather than an in-vehicle agent, and no source gives a figure for anything it has done.",
       "coda": {
         "chain": "commerce",
         "links": [
@@ -21956,7 +21957,7 @@
         "basis_en": "The accessible source documents understanding, search, multimodal interaction and image generation in an app, and none of the vehicle controls, third-party ordering or parking payments carried in earlier versions of this entry. Nothing attests an act it commits, so observed N2.",
         "basis_fr": "La source accessible documente de la compréhension, de la recherche, de l'interaction multimodale et de la génération d'images dans une application, et aucune des commandes véhicule, commandes tierces ou paiements de stationnement portés par les versions antérieures de cette fiche. Rien n'atteste un acte engagé : observé N2."
       },
-      "confidence_reason_fr": "Un constructeur nommé et un assistant nommé, mais une seule des deux sources a pu être lue, et elle décrit une application aux capacités conversationnelles et génératives plutôt qu'un agent embarqué ; l'autre source est derrière un contrôle anti-robot.",
+      "confidence_reason_fr": "Les deux sources ont été lues, et toutes deux décrivent la même annonce du 19 février 2025 : l'application Li Xiang Tong Xue de Li Auto a intégré la version complète de DeepSeek, R1 et V3, et permet à l'utilisateur de basculer sans rupture entre celle-ci et MindGPT, le modèle développé par Li Auto. L'assistant est celui de Li Auto, ce que la fiche enregistre désormais plutôt que de créditer DeepSeek d'en être l'éditeur. Deux choses retiennent la fiche ici : ce qui est décrit est une application aux capacités conversationnelles et génératives plutôt qu'un agent embarqué, et aucune source ne donne de chiffre sur ce qu'elle a accompli.",
       "department_fr": "Cockpit intelligent / logiciel",
       "industry_fr": "Véhicules électriques",
       "use_case_fr": "L'application Li Xiang Tong Xue, à laquelle la source consultable attribue la compréhension du langage naturel, la recherche en ligne, l'interaction multimodale et la génération d'images, avec DeepSeek R1 et V3 intégrés."
@@ -32436,7 +32437,7 @@
       "industry": "Ophthalmic pharmaceuticals",
       "department": "HR & talent",
       "solution_name": "Field Coach",
-      "vendor": "Microsoft",
+      "vendor": "Santen Pharmaceutical (in-house, on Microsoft Copilot)",
       "use_case": "A role play agent for medical representatives preparing a doctor visit: the rep speaks, the agent plays the doctor and answers in text on an iPad. It is grounded only on internal training material, product information, MHLW package inserts and the JPMA promotion code, with no personal data on doctors. Santen built it on Microsoft 365 Copilot, which it rolled out to all employees worldwide in October 2025.",
       "deployment_stage": "production",
       "reported_outcomes": [
@@ -32506,10 +32507,11 @@
       "first_seen_date": "2026-11-23",
       "provenance": "manual",
       "confidence": 0.75,
-      "confidence_reason": "Fiche ajoutée à la main par l'équipe HUB Institute, sur la base des sources citées.",
+      "confidence_reason": "Two Japanese trade outlets cover the same Microsoft Japan press briefing of 13 November, at which two named Santen staff presented the company's generative-AI strategy and Field Coach itself. They describe a no-code environment and an internal promotion structure through which Santen has produced more than 4,000 agents of its own since rolling Microsoft Copilot out to every employee worldwide in October 2025. Field Coach is one of those, built by Santen, which is what the entry records: Copilot is the platform underneath and not the vendor. What holds the confidence here is that no figure on this fiche belongs to Field Coach; all three describe the company-wide Copilot programme, and the account comes from a briefing the platform vendor convened.",
       "department_fr": "RH et talents",
       "industry_fr": "Produits pharmaceutiques ophtalmiques",
-      "use_case_fr": "Un agent de jeu de rôle pour les visiteurs médicaux qui préparent une visite chez un médecin : le visiteur parle, l'agent joue le médecin et répond par écrit sur un iPad. Il est adossé uniquement aux supports de formation internes, à l'information produit, aux notices du MHLW et au code de promotion de la JPMA, sans aucune donnée personnelle sur les médecins. Santen l'a bâti sur Microsoft 365 Copilot, qu'il a déployé auprès de tous ses salariés dans le monde en octobre 2025."
+      "use_case_fr": "Un agent de jeu de rôle pour les visiteurs médicaux qui préparent une visite chez un médecin : le visiteur parle, l'agent joue le médecin et répond par écrit sur un iPad. Il est adossé uniquement aux supports de formation internes, à l'information produit, aux notices du MHLW et au code de promotion de la JPMA, sans aucune donnée personnelle sur les médecins. Santen l'a bâti sur Microsoft 365 Copilot, qu'il a déployé auprès de tous ses salariés dans le monde en octobre 2025.",
+      "confidence_reason_fr": "Deux médias spécialisés japonais couvrent la même conférence de presse de Microsoft Japon du 13 novembre, où deux collaborateurs nommés de Santen ont présenté la stratégie d'IA générative de l'entreprise et Field Coach lui-même. Ils décrivent un environnement sans code et une structure interne de promotion grâce auxquels Santen a produit plus de 4 000 agents qui lui sont propres depuis le déploiement de Microsoft Copilot auprès de tous ses salariés dans le monde en octobre 2025. Field Coach est l'un d'eux, construit par Santen, ce que la fiche enregistre : Copilot est la plateforme sous-jacente et non l'éditeur. Ce qui retient la confiance ici, c'est qu'aucun chiffre de cette fiche n'appartient à Field Coach ; les trois décrivent le programme Copilot de toute l'entreprise, et le récit vient d'une conférence convoquée par l'éditeur de la plateforme."
     },
     {
       "id": "saudi-arabia-ministry-of-economy-and-planning--insaights",
@@ -38214,7 +38216,7 @@
         }
       ],
       "confidence": 0.55,
-      "confidence_reason": "Named insurer and named assistant (Eva) are documented, but Eva originated pre-genAI and the containment metric comes from a third-party blog.",
+      "confidence_reason": "Named insurer and named assistant (Eva) are documented, but Eva originated pre-genAI and the containment metric comes from a third-party blog. The vendor chain is thinner than it looks: Nuance as the 2013 builder, and the IBM watsonx and Google Gemini expansion, come only from that same third-party blog, which is an AI company's own marketing publication. The MIT Sloan Management Review article names none of the three, and does not name Eva.",
       "coda": {
         "chain": "care",
         "links": [
@@ -38234,7 +38236,7 @@
         "basis_en": "Member-facing virtual assistant contains ~78% of inbound insurance and banking questions without human escalation; it answers and informs rather than executing, so it stays at N2.",
         "basis_fr": "Assistant virtuel pour membres qui contient environ 78% des questions assurance et banque sans escalade humaine; il répond et informe sans exécuter, donc N2."
       },
-      "confidence_reason_fr": "Assureur nommé et assistant nommé (Eva) sont documentés, mais Eva est antérieure à l'IA générative et le chiffre de traitement sans escalade vient d'un blog tiers.",
+      "confidence_reason_fr": "Assureur nommé et assistant nommé (Eva) sont documentés, mais Eva est antérieure à l'IA générative et le chiffre de traitement sans escalade vient d'un blog tiers. La chaîne des éditeurs est plus mince qu'elle n'y paraît : Nuance comme constructeur en 2013, et l'extension à IBM watsonx et Google Gemini, ne viennent que de ce même blog tiers, qui est la publication marketing d'une entreprise d'IA. L'article de la MIT Sloan Management Review ne nomme aucun des trois, et ne nomme pas Eva.",
       "department_fr": "Service client",
       "industry_fr": "Assurance et banque",
       "use_case_fr": "Un assistant virtuel tourné vers les sociétaires, qui répond sans remontée humaine à une large part des questions entrantes d'assurance et de banque, la banque indiquant que ses travaux d'IA générative sont d'abord allés aux outils internes des salariés."
