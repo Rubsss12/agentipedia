@@ -60,8 +60,6 @@ const EMPTY: Filters = {
 // The filters shown by default; the others fold behind "More filters".
 const PRIMARY: (keyof Filters)[] = ["sector", "fn", "coda", "withResult"];
 
-const MARKETING = new Set(["vendor_case_study", "press_release"]);
-
 // The index paginates client-side: only the first FIRST cards ship in the static
 // HTML, so the directory opens on a readable handful rather than a wall, and the
 // rest reveal in batches of PAGE on demand.
