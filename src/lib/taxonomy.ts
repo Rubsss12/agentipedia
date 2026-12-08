@@ -108,6 +108,11 @@ const INDUSTRY_RULES: Rule[] = [
   // mobile or broadband; "mobility" does not contain "mobile".
   [/telecom|mobile|broadband/i, "telecom"],
   [/airline|aviation|airport/i, "air"],
+  // Above the food rule rather than moving the education rule up there: a
+  // rural training service is a school, whatever it teaches about, and `agri`
+  // below would claim it. The education rule itself has to stay under the
+  // health rule, or six academic hospitals become schools.
+  [/rural training|vocational training/i, "education"],
   // Before transport: "Food delivery" is a restaurant platform, and the
   // transport rule's `delivery` token had filed three of them as logistics.
   [/restaurant|food|beverage|dairy|grocery|agri|coffee/i, "food"],
@@ -132,7 +137,7 @@ const INDUSTRY_RULES: Rule[] = [
   [/automotive|vehicle|\bcar\b|car /i, "auto"],
   // Before the industry rule: a consultancy that does engineering is a
   // professional-services firm, and `engineering` below had made it a factory.
-  [/consult|legal|\blaw\b|accounting|audit|professional services|it services|outsourcing|staffing|real estate|property|architecture|market research|security services|business services|home services|motor club/i, "services"],
+  [/consult|legal|\blaw\b|accounting|audit|professional services|it services|engineering services|outsourcing|staffing|real estate|property|architecture|market research|security services|business services|home services|motor club/i, "services"],
   [/manufactur|industrial|semiconductor|electronics|equipment|rolling stock|wearable|construction|engineering|chemical|appliance|consumer goods|cpg|packaged|steel|metals/i, "industry"],
   [/media|news|publishing|broadcast|entertainment|music|streaming|gaming|game|sport|league|football|basketball|racing|live events|advertising|marketing/i, "media"],
   [/technology|tech|internet|platform|artificial intelligence|\bai\b|cloud|cyber|smart home|sales intelligence|online services/i, "tech"],
