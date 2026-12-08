@@ -1,6 +1,5 @@
-import type { DeploymentStage, Entry, SourceType } from "@/lib/types";
+import type { DeploymentStage, SourceType } from "@/lib/types";
 import {
-  isVendorSourced,
   isMarketingType,
   SOURCE_TYPE_LABELS,
   SOURCE_TYPE_LABELS_FR,
@@ -15,15 +14,22 @@ import Bi from "@/components/Bi";
 // <= 0.5 usually vendor-marketing-capped. Vendor-only entries always show the
 // caution treatment no matter the number.
 export function ConfidenceBadge({
-  entry,
+  confidence,
+  reason: rawReason,
+  reasonFr,
+  sourceCount,
+  marketingOnly,
 }: {
-  // Only the fields the badge reads, so a trimmed list record fits too.
-  // confidence_reason_fr is optional for that reason: the Explorer's client
-  // payload does not carry it, and its absence is handled below.
-  entry: Pick<Entry, "confidence" | "confidence_reason"> & {
-    confidence_reason_fr?: string;
-    sources: { source_type: SourceType }[];
-  };
+  confidence: number;
+  reason: string;
+  /** Absent on an Explorer card: the client payload does not carry the French
+   *  paragraph, and the fallback below is what happens then. */
+  reasonFr?: string;
+  sourceCount: number;
+  /** Every source is vendor marketing. The caller answers this, because the
+   *  fiche has the sources and the Explorer has the build's answer to the
+   *  same question, and neither should hand the other an array to re-reduce. */
+  marketingOnly: boolean;
 }) {
   // The tooltip was the stored confidence_reason in both language modes, so a
   // French reader was answered in English, and on the 130 fiches whose reason
@@ -32,11 +38,11 @@ export function ConfidenceBadge({
   // then emitted once per language, because a title attribute cannot hold two
   // spans. Where no confidence_reason_fr reaches this component the French
   // side falls back to the English text, which is what the fiche itself does.
-  const reason = confidenceReason(entry.confidence_reason, entry.confidence_reason_fr);
+  const reason = confidenceReason(rawReason, reasonFr);
   // A case the team entered with no public source is labelled for what it is,
   // the client told us, rather than borrowing the confidence scale, which
   // measures public evidence.
-  if (entry.sources.length === 0) {
+  if (sourceCount === 0) {
     const cls = "inline-flex items-center gap-1 rounded-full bg-lilac px-2.5 py-1 text-[0.7rem] font-bold text-mauve-deep";
     return (
       <>
@@ -49,8 +55,10 @@ export function ConfidenceBadge({
       </>
     );
   }
-  const vendor = isVendorSourced(entry);
-  const c = entry.confidence;
+  // Past the branch above there is at least one source, so "every source is
+  // marketing" and "vendor-sourced" are the same statement.
+  const vendor = marketingOnly;
+  const c = confidence;
   const tone = vendor
     ? "bg-warn-bg text-warn"
     : c >= 0.7

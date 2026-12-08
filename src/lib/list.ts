@@ -8,20 +8,36 @@
 // Passing the store straight through shipped the two CODA basis paragraphs
 // (310 KB), the full source objects with titles, publishers and retrieval
 // dates (271 KB) and every outcome label (73 KB) into a page that displays
-// none of them. The projection below keeps the fields the component actually
-// reads, in the shape it reads them, so no call site has to change:
+// none of them. The projection below keeps only what the component reads.
 //
-//   sources   kept as an array, because the cards count them and the filter
-//             tests their types; only the first keeps its url, which is the
-//             only one shown (as a host name).
-//   outcomes  kept as an array of values with the forecast flag, because the
-//             "with a figure" filter looks for a digit in a value that is NOT
-//             a forecast: a target is an intention, not a result.
+// A second pass measured what was left, field by field, by serialising the
+// projection with and without each one. Four fields were still shipping raw
+// text so the browser could reduce it on arrival, which is work the build can
+// do once, so now it does:
+//
+//   sources   was an array of types plus the first url, 30 KB gzipped. The
+//             cards show a count and the host of the first source, and the
+//             filters ask one question: is every source vendor marketing? So
+//             the count, that host and that answer ship, and nothing else.
+//             marketing_only keeps the empty-array reading of `every`, which
+//             is what excludes a client-sourced fiche from "independently
+//             sourced".
+//   outcomes  was every outcome value with its forecast flag, 8 KB gzipped,
+//             to answer "does a measured outcome carry a digit?". The answer
+//             ships instead. A target is an intention, not a result, so a
+//             forecast still does not count.
+//   department was the free-text string, 5 KB gzipped, read only to compute
+//             one of eight function keys. The key ships.
+//   industry   keeps its string, because the search box matches it.
 //
 // Everything a reader clicks through to (the basis lines, the source list,
-// the full outcomes) lives on the fiche page, which serves it on demand.
-import type { Entry, SourceType } from "./types";
+// the full outcomes, the department as written) lives on the fiche page,
+// which serves it on demand.
+import type { Entry } from "./types";
+import { isMarketingType } from "./types";
 import type { CodaScore } from "./coda";
+import { functionOf, hasQuantifiedResult } from "./taxonomy";
+import { hostOf } from "./format";
 
 export interface ListEntry {
   id: string;
@@ -34,13 +50,19 @@ export interface ListEntry {
   vendor: string;
   use_case: string;
   use_case_fr?: string;
-  department: string;
+  /** The function group, from the department: one of the eight in FUNCTIONS. */
+  fn: string;
   industry: string;
   deployment_stage: Entry["deployment_stage"];
   coda?: CodaScore;
-  reported_outcomes: { value: string; forecast?: boolean }[];
+  /** A measured outcome carries a number. Absent means no, or forecast only. */
+  figure?: true;
   evidence_date?: string;
-  sources: { source_type: SourceType; url?: string }[];
+  source_count: number;
+  /** Host of the first source, which is the only part of it a card shows. */
+  source_host?: string;
+  /** Every source is vendor marketing. True of a fiche with no source at all. */
+  marketing_only?: true;
   confidence: number;
   confidence_reason: string;
 }
@@ -57,17 +79,15 @@ export function toListEntry(e: Entry): ListEntry {
     vendor: e.vendor,
     use_case: e.use_case,
     ...(e.use_case_fr ? { use_case_fr: e.use_case_fr } : {}),
-    department: e.department,
+    fn: functionOf(e),
     industry: e.industry,
     deployment_stage: e.deployment_stage,
     ...(e.coda ? { coda: { chain: e.coda.chain, links: e.coda.links, observed: e.coda.observed, locks: e.coda.locks } } : {}),
-    reported_outcomes: e.reported_outcomes.map((o) =>
-      o.forecast ? { value: o.value, forecast: true as const } : { value: o.value },
-    ),
+    ...(hasQuantifiedResult(e) ? { figure: true as const } : {}),
     ...(e.evidence_date ? { evidence_date: e.evidence_date } : {}),
-    sources: e.sources.map((s, i) =>
-      i === 0 ? { source_type: s.source_type, url: s.url } : { source_type: s.source_type },
-    ),
+    source_count: e.sources.length,
+    ...(e.sources[0]?.url ? { source_host: hostOf(e.sources[0].url) } : {}),
+    ...(e.sources.every((s) => isMarketingType(s.source_type)) ? { marketing_only: true as const } : {}),
     confidence: e.confidence,
     confidence_reason: e.confidence_reason,
   };

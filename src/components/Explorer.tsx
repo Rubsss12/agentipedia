@@ -4,7 +4,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { ListEntry } from "@/lib/list";
 import { ConfidenceBadge, StageBadge, UnnamedBadge } from "@/components/badges";
-import { hostOf } from "@/lib/format";
 import { useLang, type Lang } from "@/lib/lang";
 import { REGIMES, regimeOf, type RegimeKey } from "@/lib/regulation";
 import { CODA, CODA_ORDER, codaQuadrant, codaRank, type CodaKey } from "@/lib/coda";
@@ -14,9 +13,7 @@ import { sectorFr } from "@/lib/labels";
 import {
   FUNCTIONS,
   INDUSTRIES,
-  functionOf,
   groupLabel,
-  hasQuantifiedResult,
   industryOf,
   presentGroups,
   vendorGroups,
@@ -127,14 +124,16 @@ function matches(e: ListEntry, f: Filters): boolean {
   if (f.region && e.region !== f.region) return false;
   if (f.country && e.company_country !== f.country) return false;
   if (f.industry && industryOf(e) !== f.industry) return false;
-  if (f.fn && functionOf(e) !== f.fn) return false;
+  if (f.fn && e.fn !== f.fn) return false;
   if (f.vendor && vendorOf(e) !== f.vendor) return false;
-  if (f.withResult && !hasQuantifiedResult(e)) return false;
+  if (f.withResult && !e.figure) return false;
   if (f.stage && e.deployment_stage !== f.stage) return false;
   if (f.confidence === "high" && e.confidence < 0.7) return false;
   if (f.confidence === "medium" && e.confidence < 0.5) return false;
-  if (f.confidence === "independent" && e.sources.every((s) => MARKETING.has(s.source_type)))
-    return false;
+  // marketing_only is the build's answer to sources.every(isMarketingType),
+  // empty array included, so a fiche with no public source is still left out
+  // of "independently sourced" exactly as it was.
+  if (f.confidence === "independent" && e.marketing_only) return false;
   if (f.q) {
     const hay = [e.company, e.solution_name, e.vendor, e.use_case, e.use_case_fr, e.company_country, e.industry, e.sector, sectorFr(e.sector)]
       .join(" ")
@@ -273,7 +272,7 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
   // 676 fiches today, so "Other industries" and "Other functions" would be
   // options that return nothing; they come back by themselves the day the
   // engine writes a department or an industry no rule recognises.
-  const fnGroups = useMemo(() => presentGroups(FUNCTIONS, entries, functionOf), [entries]);
+  const fnGroups = useMemo(() => presentGroups(FUNCTIONS, entries, (e) => e.fn), [entries]);
   const industryGroups = useMemo(() => presentGroups(INDUSTRIES, entries, industryOf), [entries]);
 
   const active = JSON.stringify(f) !== JSON.stringify(EMPTY);
@@ -530,7 +529,12 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
                   {e.coda && <CodaBadge coda={e.coda} />}
                   {e.solution_named === false && <UnnamedBadge />}
                   <StageBadge stage={e.deployment_stage} />
-                  <ConfidenceBadge entry={e} />
+                  <ConfidenceBadge
+                    confidence={e.confidence}
+                    reason={e.confidence_reason}
+                    sourceCount={e.source_count}
+                    marketingOnly={!!e.marketing_only}
+                  />
                   <span className="ml-auto text-right text-xs text-muted">
                     {e.evidence_date && (
                       <span className="block font-bold text-ink-soft">
@@ -542,8 +546,8 @@ export default function Explorer({ entries }: { entries: ListEntry[] }) {
                         })}
                       </span>
                     )}
-                    {e.sources.length} source{e.sources.length > 1 ? "s" : ""}
-                    {e.sources[0] ? ` · ${hostOf(e.sources[0].url ?? "")}` : ""}
+                    {e.source_count} source{e.source_count > 1 ? "s" : ""}
+                    {e.source_host ? ` · ${e.source_host}` : ""}
                   </span>
                 </div>
               </Link>

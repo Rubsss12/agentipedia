@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getEntries, getEntry, isVendorSourced } from "@/lib/data";
-import { SOURCE_TYPE_LABELS, SOURCE_TYPE_LABELS_FR } from "@/lib/types";
+import { SOURCE_TYPE_LABELS, SOURCE_TYPE_LABELS_FR, isMarketingType } from "@/lib/types";
 import { ConfidenceBadge, StageBadge, SourceTypeChip, UnnamedBadge, ManualBadge } from "@/components/badges";
 import { sectorSlug } from "@/lib/sectors";
 import { confidencePercent, formatDate, hostOf, metaDescription } from "@/lib/format";
@@ -160,7 +160,13 @@ export default async function EntryPage({ params }: Props) {
           {entry.solution_named === false && <UnnamedBadge />}
           {entry.provenance === "manual" && entry.sources.length > 0 && <ManualBadge />}
           <StageBadge stage={entry.deployment_stage} />
-          <ConfidenceBadge entry={entry} />
+          <ConfidenceBadge
+            confidence={entry.confidence}
+            reason={entry.confidence_reason}
+            reasonFr={entry.confidence_reason_fr}
+            sourceCount={entry.sources.length}
+            marketingOnly={entry.sources.every((s) => isMarketingType(s.source_type))}
+          />
         </div>
         {entry.solution_named === false && (
           <p className="mt-3 max-w-2xl rounded-lg bg-coral-bg px-3 py-2 text-sm font-semibold text-coral-deep">
