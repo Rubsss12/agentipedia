@@ -222,7 +222,14 @@ export const groupLabel = (list: Group[], key: string, fr: boolean) => {
  * filter labelled "with quantified results". /figures already excluded
  * forecasts from its own count, so the directory was the one place on the site
  * where an intention passed for a result.
+ *
+ * off_deployment is the second exclusion, and it answers a different question:
+ * the figure is measured, correctly reported and about something other than
+ * what the fiche describes. Six fiches counted here on nothing but figures
+ * whose own label said so, Astellas on two numbers measured with another model
+ * and Santen on three belonging to a company-wide Copilot programme. A fiche
+ * has published a result of its own, or it has not.
  */
 export const hasQuantifiedResult = (e: {
-  reported_outcomes: { value: string; forecast?: boolean }[];
-}) => e.reported_outcomes.some((o) => !o.forecast && /\d/.test(o.value));
+  reported_outcomes: { value: string; forecast?: boolean; off_deployment?: boolean }[];
+}) => e.reported_outcomes.some((o) => !o.forecast && !o.off_deployment && /\d/.test(o.value));

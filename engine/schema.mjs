@@ -308,6 +308,17 @@ export function validateEntry(e, opts = {}) {
       if (o?.forecast !== undefined && typeof o.forecast !== "boolean") {
         errors.push(`reported_outcomes[${i}].forecast must be a boolean when present`);
       }
+      // Same reasoning for the second exclusion: a figure measured on another
+      // model, an earlier proof of concept or a wider programme counts as this
+      // deployment's result unless something says otherwise.
+      if (o?.off_deployment !== undefined && typeof o.off_deployment !== "boolean") {
+        errors.push(`reported_outcomes[${i}].off_deployment must be a boolean when present`);
+      }
+      // A figure cannot be both an intention about the future and a
+      // measurement that belongs to something else.
+      if (o?.forecast === true && o?.off_deployment === true) {
+        errors.push(`reported_outcomes[${i}] cannot be both forecast and off_deployment`);
+      }
     });
   }
 

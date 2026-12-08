@@ -139,7 +139,8 @@
           "value": "2 to 3 hours",
           "source_type": "news_media",
           "metric_fr": "Temps économisé par semaine, rapporté pour l'ensemble de la base d'utilisateurs de Harvey plutôt que pour ce déploiement",
-          "value_fr": "2 à 3 heures"
+          "value_fr": "2 à 3 heures",
+          "off_deployment": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -3026,13 +3027,15 @@
           "metric": "Hit identification timeline reduction on one membrane protein target discovery project, measured with Boltz-2 rather than with this solution",
           "value": "70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Réduction du délai d'identification de touches sur un projet de découverte de cible protéique membranaire, mesurée avec Boltz-2 plutôt qu'avec cette solution"
+          "metric_fr": "Réduction du délai d'identification de touches sur un projet de découverte de cible protéique membranaire, mesurée avec Boltz-2 plutôt qu'avec cette solution",
+          "off_deployment": true
         },
         {
           "metric": "Assays avoided on that same single project, measured with Boltz-2 rather than with this solution",
           "value": "90%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Essais évités sur ce même projet, mesurés avec Boltz-2 plutôt qu'avec cette solution"
+          "metric_fr": "Essais évités sur ce même projet, mesurés avec Boltz-2 plutôt qu'avec cette solution",
+          "off_deployment": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -24402,7 +24405,8 @@
           "metric": "Picking and packing success rate, measured in the earlier proof of concept and not in the field trial",
           "value": "96%",
           "source_type": "news_media",
-          "metric_fr": "Taux de réussite de la préparation et de l'emballage, mesuré lors de la preuve de concept antérieure et non lors de l'essai sur le terrain"
+          "metric_fr": "Taux de réussite de la préparation et de l'emballage, mesuré lors de la preuve de concept antérieure et non lors de l'essai sur le terrain",
+          "off_deployment": true
         }
       ],
       "sources": [
@@ -31058,7 +31062,8 @@
           "metric": "Reduction in manual effort the company estimates, not a measured result",
           "value": "80%",
           "source_type": "press_release",
-          "metric_fr": "Réduction du travail manuel estimée par l'entreprise, non un résultat mesuré"
+          "metric_fr": "Réduction du travail manuel estimée par l'entreprise, non un résultat mesuré",
+          "off_deployment": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -32434,20 +32439,23 @@
           "value": "more than 4,000",
           "source_type": "news_media",
           "metric_fr": "Agents IA créés en interne dans toute l'entreprise, tous usages",
-          "value_fr": "plus de 4 000"
+          "value_fr": "plus de 4 000",
+          "off_deployment": true
         },
         {
           "metric": "Time freed per person per day, Copilot programme as a whole",
           "value": "61 minutes",
           "source_type": "news_media",
           "metric_fr": "Temps libéré par personne et par jour, programme Copilot dans son ensemble",
-          "value_fr": "61 minutes"
+          "value_fr": "61 minutes",
+          "off_deployment": true
         },
         {
           "metric": "Weekly active users, Copilot programme as a whole",
           "value": "85%",
           "source_type": "news_media",
-          "metric_fr": "Utilisateurs actifs hebdomadaires, programme Copilot dans son ensemble"
+          "metric_fr": "Utilisateurs actifs hebdomadaires, programme Copilot dans son ensemble",
+          "off_deployment": true
         }
       ],
       "sources": [
@@ -35770,7 +35778,8 @@
           "value": "nearly 90%",
           "source_type": "news_media",
           "metric_fr": "Amélioration de la qualité en cinq semaines telle que la rapporte le prestataire, la source relevant qu'aucune référence, aucun échantillon ni aucune donnée de résolution en production n'est publié et que la qualité n'est pas définie",
-          "value_fr": "près de 90 %"
+          "value_fr": "près de 90 %",
+          "off_deployment": true
         }
       ],
       "first_seen_date": "2026-08-27",

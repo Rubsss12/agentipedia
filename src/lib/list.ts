@@ -25,7 +25,8 @@
 //   outcomes  was every outcome value with its forecast flag, 8 KB gzipped,
 //             to answer "does a measured outcome carry a digit?". The answer
 //             ships instead. A target is an intention, not a result, so a
-//             forecast still does not count.
+//             forecast still does not count; nor does a figure measured on
+//             something other than this deployment (off_deployment).
 //   department was the free-text string, 5 KB gzipped, read only to compute
 //             one of eight function keys. The key ships.
 //   industry   keeps its string, because the search box matches it.

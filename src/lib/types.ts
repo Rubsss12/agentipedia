@@ -32,6 +32,25 @@ export interface Outcome {
    * measured outcomes as evidence, so a forecast never inflates that count.
    */
   forecast?: boolean;
+  /**
+   * True when the figure is not a measured result of *this* deployment: it was
+   * measured on something else (another model, an earlier proof of concept, a
+   * wider programme, the vendor's user base at large), or it is an estimate
+   * rather than a measurement.
+   *
+   * Different from `forecast`, which is an intention about the future. This is
+   * a number that already exists and is correctly reported, but that belongs
+   * to something other than what the entry describes. Astellas is the clearest
+   * case: the entry is astABpLM and both its figures were measured with
+   * Boltz-2, a different model on the same framework.
+   *
+   * The metric label says so in both languages, and it stays on the fiche: a
+   * reader who sees the sentence is better served than a reader who sees
+   * nothing. What the flag changes is the counting. "With a quantified result"
+   * has to mean this deployment published one, or the count measures the state
+   * of the evidence about some other thing.
+   */
+  off_deployment?: boolean;
 }
 
 export interface Source {

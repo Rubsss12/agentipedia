@@ -264,8 +264,16 @@ export default async function EntryPage({ params }: Props) {
                 </div>
                 <div className="text-right">
                   <SourceTypeChip type={o.source_type} />
+                  {/* The metric label already says what the figure measured;
+                      this is the same statement where the reader is looking at
+                      the number, and it is the note the count acts on. */}
                   <p className="mt-1 text-[0.7rem] text-muted">
-                    {o.source_type === "vendor_case_study" || o.source_type === "press_release" ? (
+                    {o.off_deployment ? (
+                      <Bi
+                        en="measured on something other than this deployment"
+                        fr="mesuré sur autre chose que ce déploiement"
+                      />
+                    ) : o.source_type === "vendor_case_study" || o.source_type === "press_release" ? (
                       <Bi en="claimed, not independently confirmed" fr="déclaré, non confirmé indépendamment" />
                     ) : (
                       <Bi en="as reported by this source type" fr="tel que rapporté par ce type de source" />

@@ -1262,7 +1262,8 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       var claimed = MKT[o.source_type];
       return '<div class="o"><div><div class="metric">'+bi(esc(o.metric),esc(o.metric_fr||o.metric))+'</div><div class="value">'+bi(esc(o.value),esc(o.value_fr||o.value))+'</div></div>'+
         '<div style="text-align:right">'+stype(o.source_type)+'<div class="note">'+
-        (claimed?bi("claimed, not independently confirmed","déclaré, non confirmé indépendamment")
+        (o.off_deployment?bi("measured on something other than this deployment","mesuré sur autre chose que ce déploiement")
+          :claimed?bi("claimed, not independently confirmed","déclaré, non confirmé indépendamment")
           :bi("as reported by this source type","tel que rapporté par ce type de source"))+"</div></div></div>";
     }).join("") : '<p style="color:var(--text-muted);font-size:.9rem;margin:8px 0 0">'+
       bi("No measurable outcomes were reported in the sources. Fields stay empty rather than guessed.",
@@ -1324,7 +1325,13 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     c.fillStyle="#2c313b";c.font="400 40px "+F;_wrap(c,e.use_case_fr||e.use_case,x,y+8,MW,54,4);
     c.strokeStyle="#e4e7ee";c.lineWidth=2;c.beginPath();c.moveTo(x,H-190);c.lineTo(W-PAD,H-190);c.stroke();
     var by=H-118;
-    if(e.reported_outcomes&&e.reported_outcomes.length){var o=e.reported_outcomes[0];
+    /* The slide prints one value at 52 px and its label at 28 px, wrapped to
+       two lines: a figure measured on something else loses the caveat that
+       says so to the truncation, and the slide then credits this deployment
+       with a number that is not its own. So the slide takes the first outcome
+       that IS this deployment's, and says nothing rather than the wrong thing. */
+    var own=(e.reported_outcomes||[]).filter(function(o){return !o.forecast&&!o.off_deployment;});
+    if(own.length){var o=own[0];
       c.fillStyle="#6b2bd9";c.font="800 52px "+F;c.fillText(String(o.value_fr||o.value),x,by);
       c.fillStyle="#6b7280";c.font="500 28px "+F;_wrap(c,o.metric_fr||o.metric,x,by+40,MW*0.6,34,2);}
     else{c.fillStyle="#9aa3b2";c.font="italic 30px "+F;c.fillText("Aucun résultat chiffré rapporté.",x,by);}
