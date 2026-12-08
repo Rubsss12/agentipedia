@@ -327,25 +327,30 @@ export default function MethodologyPage() {
             <Bi
               en={
                 <>
-                  <strong className="text-ink">The vendor is who built it.</strong>{" "}The vendor
-                  field names the builder first and the platform after it, because those are two
-                  different facts and only the first answers &ldquo;whose agent is this?&rdquo;. A
-                  company that built its own reads &ldquo;In-house&rdquo;, with the platform in
-                  brackets when a source names one. A platform alone means the platform built the
-                  thing. That a case study is published by a cloud provider is evidence about the
-                  technology, never about whose engineers wrote the agent.
+                  <strong className="text-ink">Builder first, then platform.</strong>{" "}The
+                  vendor field names whom the sources name, the builder before the platform,
+                  because those are two different facts and only the first answers &ldquo;whose
+                  agent is this?&rdquo;. A company a source says built its own reads
+                  &ldquo;In-house&rdquo;, with the platform in brackets. A platform on its own
+                  means the sources name a platform and no builder &mdash; it is not a claim that
+                  the platform built the agent, because &ldquo;built on&rdquo; does not say who
+                  built it. That a case study is published by a cloud provider is evidence about
+                  the technology, never about whose engineers wrote the agent.
                 </>
               }
               fr={
                 <>
-                  <strong className="text-ink">L&apos;éditeur, c&apos;est qui l&apos;a
-                  construit.</strong>{" "}Le champ éditeur nomme d&apos;abord le constructeur, puis
-                  la plateforme, parce que ce sont deux faits distincts et que seul le premier
-                  répond à «&nbsp;de qui est cet agent&nbsp;?&nbsp;». Une entreprise qui a construit
-                  le sien se lit «&nbsp;Interne&nbsp;», la plateforme entre parenthèses quand une
-                  source la nomme. Une plateforme seule signifie que la plateforme a construit la
-                  chose. Qu&apos;une étude de cas soit publiée par un fournisseur de cloud
-                  renseigne sur la technologie, jamais sur qui a écrit l&apos;agent.
+                  <strong className="text-ink">Le constructeur d&apos;abord, la plateforme
+                  ensuite.</strong>{" "}Le champ éditeur nomme ce que nomment les sources, le
+                  constructeur avant la plateforme, parce que ce sont deux faits distincts et que
+                  seul le premier répond à «&nbsp;de qui est cet agent&nbsp;?&nbsp;». Une entreprise
+                  dont une source dit qu&apos;elle a construit le sien se lit
+                  «&nbsp;Interne&nbsp;», la plateforme entre parenthèses. Une plateforme seule
+                  signifie que les sources nomment une plateforme et aucun constructeur&nbsp;: ce
+                  n&apos;est pas une affirmation que la plateforme a construit l&apos;agent, car
+                  «&nbsp;bâti sur&nbsp;» ne dit pas qui l&apos;a bâti. Qu&apos;une étude de cas
+                  soit publiée par un fournisseur de cloud renseigne sur la technologie, jamais sur
+                  qui a écrit l&apos;agent.
                 </>
               }
             />

@@ -80,15 +80,19 @@ export interface Entry {
    * Leicester (in-house, on Microsoft 365 Copilot)". Both cannot be right
    * about the same thing, and the second is the one the corpus practises.
    *
-   * So: the builder first, the platform after it. "In-house" when the company
-   * built it itself, with the platform in parentheses when a source names one.
-   * A third party that built it is named as the builder, the platform behind
-   * it in parentheses. "Google Cloud" alone means Google built the thing.
+   * So: whom the sources name, builder first. "In-house" when a source says
+   * the company built it itself, with the platform in parentheses when one is
+   * named. A third party that built it is named as the builder, the platform
+   * behind it in parentheses.
    *
-   * Empty when no source says — the methodology's rule, and the convention of
-   * the 104 fiches that already use it. Never inferred from the fact that a
-   * deployment runs on a platform: that a case study is published by Microsoft
-   * is evidence about the technology, not about whose engineers wrote it.
+   * A platform alone — "Google Cloud" on an agent the customer named — means
+   * the sources name a platform and no builder. It is not a claim that Google
+   * built the thing, because "built on Vertex AI" does not say who built it,
+   * and inventing a builder from a platform is the error this comment exists
+   * to prevent. 97 fiches are in that position and are correct as they stand.
+   *
+   * Empty when no source names either — the methodology's rule, and the
+   * convention of the 100 fiches that already use it.
    */
   vendor: string;
   use_case: string;
