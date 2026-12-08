@@ -1,4 +1,9 @@
 <meta charset="utf-8">
+<!-- claude.ai wraps this fragment in a document that already declares the
+     viewport; declared here too, identically, so the standalone
+     artifact/Agentipedia.html file does not lay out at 980 px when it is
+     opened straight from disk on a phone. -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
   :root {
     /* brand hexes, sampled from the HUBFORUM Paris "Lead the Next" site
@@ -204,6 +209,9 @@
   .b-coda .obsring { display:inline-block; width:8px; height:8px; border-radius:50%; border:2px solid #ffd9a8; }
   .codamap { margin-top:24px; border:1px solid var(--border); border-radius:16px; overflow:hidden; background:var(--card); }
   .codamap svg { display:block; width:100%; height:auto; }
+  /* The map's labels are sized in viewBox units: letting it shrink below its
+     own width shrinks them with it, so a narrow screen scrolls instead. */
+  .mapscroll { overflow-x:auto; }
   .codamap .legendrow { display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; padding:10px 16px; border-top:1px solid var(--border); font-size:.72rem; font-weight:600; color:var(--text-muted); }
   .codamap .legendrow .amber { color:#b45309; display:inline-flex; align-items:center; gap:6px; }
   .codamap .legendrow .ring { display:inline-block; width:10px; height:10px; border-radius:50%; border:2px solid #b45309; }
@@ -683,7 +691,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="m-company">
   <div class="modal" id="modal">
     <button class="close" id="close" aria-label="Close / Fermer">✕</button>
-    <button id="export-slide" title="Exporter cette fiche en slide PNG 16:9">⤓ Slide</button>
+    <button id="export-slide">⤓ Slide</button>
     <div id="modal-body"></div>
   </div>
 </div>
@@ -852,9 +860,14 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     return {en:en.trim(),fr:fr.trim()}; }
   function confBadge(e){ var v=vendorSourced(e), c=e.confidence;
     var cls=v?"b-vendor":(c>=0.7?"b-confirmed":"b-reported");
-    var lab=v?bi("Vendor-sourced","Source éditeur"):(c>=0.7?bi("Confirmed","Confirmé"):bi("Reported","Rapporté"));
+    var lab=v?{en:"Vendor-sourced",fr:"Source éditeur"}:(c>=0.7?{en:"Confirmed",fr:"Confirmé"}:{en:"Reported",fr:"Rapporté"});
     var cr=confReason(e);
-    return '<span class="badge '+cls+'" title="'+esc(lang==="fr"?cr.fr:cr.en)+'">'+lab+"<span>· "+pct(c)+"</span></span>"; }
+    /* Emitted once per language, like codaBadge above, so the reason is not
+       answered in the language the reader did not choose. */
+    function side(lg){
+      return '<span class="lang-'+lg+' badge '+cls+'" title="'+esc(lg==="fr"?cr.fr:cr.en)+'">'+
+        esc(lg==="fr"?lab.fr:lab.en)+"<span>· "+pct(c)+"</span></span>"; }
+    return side("en")+side("fr"); }
   function unnamedBadge(e){ return e.solution_named===false
     ? '<span class="badge b-unnamed">'+bi("Unnamed agent","Agent sans nom")+"</span>" : ""; }
   function stageBadge(s){ return '<span class="badge '+(STAGECLS[s]||"b-unknown")+'">'+bi(esc(STAGE_EN[s]||s),esc(STAGE_FR[s]||s))+"</span>"; }
@@ -870,8 +883,15 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       '<circle cx="'+cx+'" cy="'+cy+'" r="3.4" fill="'+q.color+'" stroke="#fff" stroke-width="1.2"/></svg>';
   }
   function codaBadge(e){ var a=e.coda; if(!a) return ""; var k=codaQuad(a), q=CODA[k];
-    var d=codaDeclared(a), capped=a.observed>d;
-    return '<span class="badge b-coda" style="background:'+q.color+'" title="'+esc(q.tagEn+" / "+q.tagFr)+'"><b>N'+d+"</b> "+bi(esc(q.en),esc(q.fr))+" · "+codaScope(a.links)+"/10"+(capped?' <span class="obsring" title="observed N'+a.observed+'"></span>':"")+"</span>"; }
+    var d=codaDeclared(a), capped=a.observed>d, sc=codaScope(a.links);
+    /* A title attribute cannot hold two spans, so the badge itself is emitted
+       once per language and the CSS hides one; the cards are never re-rendered
+       on a language switch, so a lang-conditional title would go stale. */
+    function side(lg){
+      return '<span class="lang-'+lg+' badge b-coda" style="background:'+q.color+'" title="'+esc((lg==="fr"?q.tagFr:q.tagEn))+'"><b>N'+d+"</b> "+
+        esc(lg==="fr"?q.fr:q.en)+" · "+sc+"/10"+
+        (capped?' <span class="obsring" title="'+esc((lg==="fr"?"observé N":"observed N")+a.observed)+'"></span>':"")+"</span>"; }
+    return side("en")+side("fr"); }
   function stype(ty){ return '<span class="stype'+(MKT[ty]?" mkt":"")+'">'+bi(esc(STYPE_EN[ty]||ty),esc(STYPE_FR[ty]||ty))+"</span>"; }
 
   /* ---- stats ---- */
@@ -939,6 +959,10 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     bFr.classList.toggle("on",lang==="fr"); bFr.setAttribute("aria-pressed",String(lang==="fr"));
     bEn.classList.toggle("on",lang==="en"); bEn.setAttribute("aria-pressed",String(lang==="en"));
     els.q.placeholder=t("placeholder");
+    /* Static titles are attributes, so they cannot carry both languages: they
+       are rewritten here instead, each time the reader switches. */
+    var xs=document.getElementById("export-slide");
+    if(xs) xs.title=lang==="fr"?"Exporter cette fiche en slide PNG 16:9":"Export this entry as a 16:9 PNG slide";
     fillAll();
     renderCodaHome();
   }
@@ -1060,7 +1084,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     function mx(m){ return ML+((m-0.5)/10)*PW; }
     function ny(n){ return MT+PH-((n-0.5)/4)*PH; }
     var fs=opts.small?10.5:13, h="";
-    h+='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="CODA scoring map" style="display:block;width:100%;height:auto">';
+    h+='<div class="mapscroll"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="CODA scoring map" style="display:block;width:100%;min-width:'+W+'px;height:auto">';
     h+='<rect x="'+ML+'" y="'+midY+'" width="'+(PW/2)+'" height="'+(PH/2)+'" fill="'+CODA.C.fill+'"/>';
     h+='<rect x="'+midX+'" y="'+midY+'" width="'+(PW/2)+'" height="'+(PH/2)+'" fill="'+CODA.O.fill+'"/>';
     h+='<rect x="'+ML+'" y="'+MT+'" width="'+(PW/2)+'" height="'+(PH/2)+'" fill="'+CODA.D.fill+'"/>';
@@ -1073,12 +1097,12 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     h+=lab("D",ML+10,MT+20,"start")+lab("A",ML+PW-10,MT+20,"end")+lab("C",ML+10,midY+20,"start")+lab("O",ML+PW-10,midY+20,"end");
     var n,m;
     for(n=1;n<=4;n++) h+='<text x="'+(ML-9)+'" y="'+(ny(n)+4)+'" font-size="11" font-weight="800" text-anchor="end" fill="#6b6f80">N'+n+"</text>";
-    for(m=1;m<=10;m++) h+='<text x="'+mx(m)+'" y="'+(MT+PH+15)+'" font-size="10" font-weight="700" text-anchor="middle" fill="#6b6f80">'+m+"</text>";
+    for(m=1;m<=10;m++) h+='<text x="'+mx(m)+'" y="'+(MT+PH+15)+'" font-size="10.5" font-weight="700" text-anchor="middle" fill="#6b6f80">'+m+"</text>";
     BANDS.forEach(function(b){
       var x1=ML+((b.from-1)/10)*PW+2, x2=ML+(b.to/10)*PW-2;
       h+='<rect x="'+x1+'" y="'+(MT+PH+22)+'" width="'+(x2-x1)+'" height="15" rx="7.5" fill="#e3e0f0"/>';
-      var bl=lang==="fr"?b.fr:b.en; if(opts.small) bl=bl.replace("PÉRIMÈTRE ","").replace(" SCOPE","");
-      h+='<text x="'+((x1+x2)/2)+'" y="'+(MT+PH+33)+'" font-size="'+(opts.small?"8":"8.6")+'" font-weight="800" letter-spacing=".05em" text-anchor="middle" fill="#55507a">'+esc(bl)+"</text>";
+      var bl=(lang==="fr"?b.fr:b.en).replace("PÉRIMÈTRE ","").replace(" SCOPE","");
+      h+='<text x="'+((x1+x2)/2)+'" y="'+(MT+PH+33.5)+'" font-size="10.5" font-weight="800" letter-spacing=".04em" text-anchor="middle" fill="#55507a">'+esc(bl)+"</text>";
     });
     if(opts.click){ ["D","A","C","O"].forEach(function(k){ var q=CODA[k];
       var x=(k==="C"||k==="D")?ML:midX, y=(k==="D"||k==="A")?MT:midY;
@@ -1086,11 +1110,11 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     dots.forEach(function(d){
       if(d.link){ h+='<line x1="'+mx(d.scope)+'" y1="'+ny(d.observed)+'" x2="'+mx(d.scope)+'" y2="'+(ny(d.declared)-7)+'" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3 3"/>'
         +'<circle cx="'+mx(d.scope)+'" cy="'+ny(d.observed)+'" r="6.5" fill="none" stroke="#b45309" stroke-width="2.4"/>'
-        +'<text x="'+(mx(d.scope)+11)+'" y="'+(ny(d.observed)+3.5)+'" font-size="9" font-weight="800" fill="#b45309">'+(lang==="fr"?"observé N":"observed N")+d.observed+"</text>"; }
+        +'<text x="'+(mx(d.scope)+11)+'" y="'+(ny(d.observed)+3.5)+'" font-size="10" font-weight="800" fill="#b45309">'+(lang==="fr"?"observé N":"observed N")+d.observed+"</text>"; }
       h+='<circle cx="'+(mx(d.scope)+(d.dx||0))+'" cy="'+(ny(d.declared)+(d.dy||0))+'" r="'+(d.r||4.4)+'" fill="'+CODA[d.q].color+'" stroke="'+(d.capped&&!d.link?"#b45309":"#ffffff")+'" stroke-width="'+(d.capped&&!d.link?2:1.6)+'"'+
         (d.id?' data-id="'+esc(d.id)+'" class="mdot" style="cursor:pointer"><title>'+esc(d.name+" · N"+d.declared+" · "+d.scope+"/10")+"</title></circle>":"/>");
     });
-    return h+"</svg>";
+    return h+"</svg></div>";
   }
   var CODA_STATS=(function(){
     var q={C:0,O:0,D:0,A:0}, n={1:0,2:0,3:0,4:0}, amber=0;
