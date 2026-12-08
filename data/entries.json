@@ -615,9 +615,16 @@
       "department": "Hotel operations",
       "industry": "Hotel groups",
       "deployment_stage": "announced",
-      "use_case": "An AI assistant for hotel teams rather than for guests, meant to answer technical, commercial and loyalty questions, help with onboarding, automate workflows and personalise guest welcomes, giving step-by-step guides so teams lean less on technical support. Accor's chief commercial, digital and tech officer frames the target: she puts the share of hotel team tasks invisible to the guest at 40 to 50 percent, and that is the share the group means to automate.",
+      "use_case": "An AI assistant for hotel teams rather than for guests, which Accor announces as giving them instant access to the information, guidance, advice and recommendations they need to navigate everyday situations, and connecting them with the right human expert when one is needed. The group's own AI page sets the scope: technical, commercial and loyalty questions, onboarding, workflow automation, personalised guest welcomes, and step-by-step guides so teams lean less on technical support. Accor's chief commercial, digital and tech officer frames the target: she puts the share of hotel team tasks invisible to the guest at 40 to 50 percent, and that is the share the group means to automate. The hand-off that would turn a guest request from ALL Concierge into a structured task inside The Butler is described in October as something the two systems will do once they integrate.",
       "reported_outcomes": [],
       "sources": [
+        {
+          "url": "https://press.accor.com/?p=70494",
+          "title": "Accor reaches a new milestone with ALL Concierge, hospitality’s first end-to-end conversational travel companion deployed at scale",
+          "publisher": "Accor",
+          "source_type": "press_release",
+          "retrieved_date": "2026-12-08"
+        },
         {
           "url": "https://hospitality-on.com/en/hospitality/hotel-ai-enters-through-back-door-chain-hotels",
           "title": "Hotel AI enters through the back door of chain hotels",
@@ -631,33 +638,40 @@
           "publisher": "Accor",
           "source_type": "company_official",
           "retrieved_date": "2026-12-07"
+        },
+        {
+          "url": "https://hospitalitytech.com/what-accor-learned-its-1m-conversation-ai-pilot",
+          "title": "What Accor Learned from Its 1M-Conversation AI Pilot",
+          "publisher": "Hospitality Technology",
+          "source_type": "news_media",
+          "retrieved_date": "2026-12-08"
         }
       ],
-      "confidence": 0.45,
-      "confidence_reason": "The two sources disagree about whether this exists yet. Trade press reports that Accor launched The Butler on 24 September 2026; Accor's own AI page says the group is creating an AI Butler, in the present progressive. A company describing its own agent as still being built is the more conservative of the two claims and the harder one to dismiss, so the entry is held at announced and the contradiction is recorded rather than resolved.",
+      "confidence": 0.6,
+      "confidence_reason": "Accor announces it under its own heading in the 24 September release, so the assistant is named and described by the company building it, and two trade outlets cover it independently. The contradiction an earlier reading of this entry recorded was a chronology: the group's AI page saying it is creating an AI Butler is dated 10 June, three and a half months before the launch. What holds the entry here is that nothing is measured. No source gives a hotel count, a country, a pilot or a rollout date, none gives a single figure for what the assistant has done, and the hand-off from ALL Concierge is still described in the future tense in October. One outlet reports that it was built with Oracle; Accor names no vendor for it, and Oracle is the named vendor of a different Accor assistant described on the same page, so this entry records none.",
       "coda": {
         "chain": "fonctions",
         "links": [
           0,
           0,
+          1,
+          1,
+          1,
           0,
           1,
           1,
-          0,
-          1,
-          0,
           0,
           0
         ],
         "observed": 2,
         "locks": [],
-        "basis_en": "What is described is a guide: it answers operational questions and walks teams through steps, which is informational, so N2 at most. The automated workflows and personalised welcomes are stated as intentions for the assistant, not as things it has been seen to do, and the group's own page has it still under construction. Nothing would justify a higher level, and no lock is documented.",
-        "basis_fr": "Ce qui est décrit est un guide : il répond aux questions opérationnelles et déroule les étapes pour les équipes, ce qui est informationnel, donc N2 au plus. Les workflows automatisés et les accueils personnalisés sont énoncés comme des intentions prêtées à l'assistant, pas comme des faits observés, et la page du groupe le donne encore en construction. Rien ne justifierait un niveau supérieur, et aucun verrou n'est documenté."
+        "basis_en": "What is described is a guide: it answers operational questions, walks teams through steps and routes them to a human expert, which is informational, so N2 at most. The five maillons marked are the five Accor itself names, technical, commercial and loyalty questions, onboarding and everyday operations, and every one is partial rather than full, because answering about a function is not carrying its work. The perimeter is therefore Accor's declared scope and not an observed one: the automated workflows and personalised welcomes are stated as intentions for the assistant, not as things it has been seen to do, and the hand-off from ALL Concierge is still in the future tense a month after launch. Nothing would justify a higher level, and no lock is documented.",
+        "basis_fr": "Ce qui est décrit est un guide : il répond aux questions opérationnelles, déroule les étapes pour les équipes et les oriente vers le bon expert humain, ce qui est informationnel, donc N2 au plus. Les cinq maillons marqués sont les cinq qu'Accor nomme elle-même, questions techniques, commerciales et de fidélité, intégration et opérations du quotidien, et tous sont partiels et non pleins, parce que répondre à propos d'une fonction n'est pas en porter le travail. Le périmètre est donc celui qu'Accor déclare et non un périmètre observé : les flux de travail automatisés et les accueils personnalisés sont énoncés comme des intentions prêtées à l'assistant, pas comme des faits observés, et le relais depuis ALL Concierge est encore au futur un mois après le lancement. Rien ne justifierait un niveau supérieur, et aucun verrou n'est documenté."
       },
-      "confidence_reason_fr": "Les deux sources ne s'accordent pas sur l'existence actuelle du dispositif. La presse spécialisée rapporte qu'Accor a lancé The Butler le 24 septembre 2026 ; la page IA d'Accor dit que le groupe est en train de créer un AI Butler, au présent progressif. Une entreprise qui décrit son propre agent comme encore en construction tient la plus prudente des deux affirmations et la plus difficile à écarter, la fiche est donc maintenue au stade annoncé et la contradiction est consignée plutôt que tranchée.",
+      "confidence_reason_fr": "Accor l'annonce sous son propre intertitre dans le communiqué du 24 septembre : l'assistant est donc nommé et décrit par l'entreprise qui le construit, et deux médias spécialisés le couvrent par ailleurs. La contradiction qu'une lecture antérieure de cette fiche avait consignée était une chronologie : la page IA du groupe qui dit être en train de créer un AI Butler est datée du 10 juin, trois mois et demi avant le lancement. Ce qui maintient la fiche ici, c'est qu'aucun chiffre n'est mesuré. Aucune source ne donne un nombre d'hôtels, un pays, un pilote ni une date de déploiement, aucune ne donne le moindre résultat, et le relais depuis ALL Concierge est encore décrit au futur en octobre. Un média rapporte qu'il a été développé avec Oracle ; Accor ne lui attribue aucun éditeur, et Oracle est l'éditeur nommé d'un autre assistant d'Accor décrit sur la même page : cette fiche n'en enregistre donc aucun.",
       "department_fr": "Opérations hôtelières",
       "industry_fr": "Groupes hôteliers",
-      "use_case_fr": "Un assistant destiné aux équipes hôtelières et non aux clients, censé répondre aux questions techniques, commerciales et de fidélité, aider à l'intégration, automatiser des flux de travail et personnaliser l'accueil des clients, en donnant des guides pas à pas pour que les équipes s'appuient moins sur le support technique. La directrice commerciale, digitale et technologique d'Accor fixe la cible : elle évalue de 40 à 50 pour cent la part des tâches des équipes hôtelières invisibles pour le client, et c'est cette part que le groupe entend automatiser."
+      "use_case_fr": "Un assistant destiné aux équipes hôtelières et non aux clients, qu'Accor annonce comme leur donnant un accès immédiat aux informations, conseils et recommandations dont elles ont besoin pour traiter les situations du quotidien, et comme les mettant en relation avec le bon expert humain lorsqu'une intervention l'exige. La page IA du groupe en fixe le périmètre : questions techniques, commerciales et de fidélité, intégration des nouveaux arrivants, automatisation de flux de travail, accueils personnalisés et guides pas à pas pour que les équipes s'appuient moins sur le support technique. La directrice commerciale, digitale et technologique d'Accor fixe la cible : elle évalue de 40 à 50 pour cent la part des tâches des équipes hôtelières invisibles pour le client, et c'est cette part que le groupe entend automatiser. Le relais qui transformerait une demande client reçue par ALL Concierge en tâche structurée dans The Butler est décrit en octobre comme ce que les deux systèmes feront une fois intégrés."
     },
     {
       "id": "accor--unnamed-oracle-opera-cloud-pms-assistant",
