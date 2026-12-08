@@ -327,6 +327,33 @@ export default function MethodologyPage() {
             <Bi
               en={
                 <>
+                  <strong className="text-ink">The vendor is who built it.</strong>{" "}The vendor
+                  field names the builder first and the platform after it, because those are two
+                  different facts and only the first answers &ldquo;whose agent is this?&rdquo;. A
+                  company that built its own reads &ldquo;In-house&rdquo;, with the platform in
+                  brackets when a source names one. A platform alone means the platform built the
+                  thing. That a case study is published by a cloud provider is evidence about the
+                  technology, never about whose engineers wrote the agent.
+                </>
+              }
+              fr={
+                <>
+                  <strong className="text-ink">L&apos;éditeur, c&apos;est qui l&apos;a
+                  construit.</strong>{" "}Le champ éditeur nomme d&apos;abord le constructeur, puis
+                  la plateforme, parce que ce sont deux faits distincts et que seul le premier
+                  répond à «&nbsp;de qui est cet agent&nbsp;?&nbsp;». Une entreprise qui a construit
+                  le sien se lit «&nbsp;Interne&nbsp;», la plateforme entre parenthèses quand une
+                  source la nomme. Une plateforme seule signifie que la plateforme a construit la
+                  chose. Qu&apos;une étude de cas soit publiée par un fournisseur de cloud
+                  renseigne sur la technologie, jamais sur qui a écrit l&apos;agent.
+                </>
+              }
+            />
+          </li>
+          <li className="rounded-xl border border-lavender-line p-4">
+            <Bi
+              en={
+                <>
                   <strong className="text-ink">Claimed is not confirmed.</strong>{" "}Every source is
                   typed: company official, earnings call, news media, conference talk, vendor case
                   study, press release, or other. Vendor case studies and press releases are

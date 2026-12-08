@@ -70,6 +70,26 @@ export interface Entry {
   solution_name: string;
   /** false = confirmed deployment whose agent has no public name (the "unnamed" collection). Absent means named. */
   solution_named?: boolean;
+  /**
+   * Who built the agent, and what it runs on.
+   *
+   * The field was never defined, and it drifted: 104 fiches named a
+   * hyperscaler as the vendor of a solution carrying the customer's own name,
+   * while 121 others wrote the opposite convention for the same arrangement —
+   * "Santen Pharmaceutical (in-house, on Microsoft Copilot)", "University of
+   * Leicester (in-house, on Microsoft 365 Copilot)". Both cannot be right
+   * about the same thing, and the second is the one the corpus practises.
+   *
+   * So: the builder first, the platform after it. "In-house" when the company
+   * built it itself, with the platform in parentheses when a source names one.
+   * A third party that built it is named as the builder, the platform behind
+   * it in parentheses. "Google Cloud" alone means Google built the thing.
+   *
+   * Empty when no source says — the methodology's rule, and the convention of
+   * the 104 fiches that already use it. Never inferred from the fact that a
+   * deployment runs on a platform: that a case study is published by Microsoft
+   * is evidence about the technology, not about whose engineers wrote it.
+   */
   vendor: string;
   use_case: string;
   /**
