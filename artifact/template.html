@@ -697,10 +697,16 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
 </div>
 
 <script id="data" type="application/json">__ENTRIES_JSON__</script>
+<script id="vendor-fr" type="application/json">__VENDOR_FR_JSON__</script>
 <script>
 (function(){
   var STORE = JSON.parse(document.getElementById("data").textContent);
   var ENTRIES = STORE.entries;
+  /* The vendor field, in French, injected from src/lib/labels.ts by gen.mjs.
+     The field is the one free text on a fiche with no French of its own, and
+     it prints on the card, in the modal and on the exported slide. */
+  var VENDOR_FR = JSON.parse(document.getElementById("vendor-fr").textContent);
+  function vendorFr(v){ return VENDOR_FR[v] || v; }
   var MKT = { vendor_case_study:1, press_release:1 };
 
   /* ---- i18n ---- */
@@ -1022,7 +1028,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
   });
 
   function cardHtml(e, i){
-    var vend = (e.vendor && e.vendor!==e.solution_name) ? ' <span class="vendor">· '+esc(e.vendor)+"</span>" : "";
+    var vend = (e.vendor && e.vendor!==e.solution_name) ? ' <span class="vendor">· '+bi(esc(e.vendor),esc(vendorFr(e.vendor)))+"</span>" : "";
     return '<li><button class="card card-in" style="--i:'+Math.min(i||0,12)+'" data-id="'+esc(e.id)+'">'+
       '<div class="top"><div><div class="company">'+esc(e.company)+"</div>"+
       '<div class="sol">'+esc(e.solution_name)+vend+"</div></div>"+
@@ -1257,7 +1263,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
   function fact(kHtml,v,vHtml){ return '<div class="f"><div class="k">'+kHtml+'</div><div class="v">'+(vHtml||esc(v)||"-")+"</div></div>"; }
   function openModal(id){
     var e=ENTRIES.filter(function(x){return x.id===id;})[0]; if(!e) return; lastFocus=document.activeElement;
-    var vend=(e.vendor && e.vendor!==e.solution_name)?' <span class="vendor">· '+bi("vendor:","éditeur :")+" "+esc(e.vendor)+"</span>":"";
+    var vend=(e.vendor && e.vendor!==e.solution_name)?' <span class="vendor">· '+bi("vendor:","éditeur :")+" "+bi(esc(e.vendor),esc(vendorFr(e.vendor)))+"</span>":"";
     var out = e.reported_outcomes.length ? e.reported_outcomes.map(function(o){
       var claimed = MKT[o.source_type];
       return '<div class="o"><div><div class="metric">'+bi(esc(o.metric),esc(o.metric_fr||o.metric))+'</div><div class="value">'+bi(esc(o.value),esc(o.value_fr||o.value))+'</div></div>'+
@@ -1287,7 +1293,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
            "Le déploiement est vérifié par des sources non marketing, mais l'agent n'a pas de nom public. Le descriptif ci-dessus est le nôtre ; rien n'est deviné.")+"</p>":"")+
       "<h4>"+bi("What the agent does","Ce que fait l'agent")+"</h4><p class=\"use\">"+bi(esc(e.use_case),esc(e.use_case_fr||e.use_case))+"</p>"+
       '<div class="facts">'+fact(bi("Sector","Secteur"),e.sector)+fact(bi("Industry","Industrie"),e.industry,e.industry?bi(esc(e.industry),esc(e.industry_fr||e.industry)):null)+
-        fact(bi("Department","Département"),e.department,e.department?bi(esc(e.department),esc(e.department_fr||e.department)):null)+fact(bi("Vendor","Éditeur"),e.vendor)+
+        fact(bi("Department","Département"),e.department,e.department?bi(esc(e.department),esc(e.department_fr||e.department)):null)+fact(bi("Vendor","Éditeur"),e.vendor,e.vendor?bi(esc(e.vendor),esc(vendorFr(e.vendor))):null)+
         fact(bi("Country","Pays"),e.company_country)+fact(bi("Region","Région"),e.region)+
         fact(bi("First catalogued","Ajouté le"),null,fmtDual(e.first_seen_date))+"</div>"+
       scoreCardHtml(e)+
@@ -1316,7 +1322,9 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     c.fillStyle="#6b2bd9";c.font="700 30px "+F;c.fillText("AGENTIPEDIA · HUB INSTITUTE",x,96);
     c.fillStyle="#8b93a3";c.font="600 26px "+F;c.fillText([e.sector,e.region,e.company_country].filter(Boolean).join("   ·   ").toUpperCase(),x,150);
     c.fillStyle="#14161c";c.font="800 100px "+F;var y=_wrap(c,e.company,x,268,MW,108,2)+14;
-    c.fillStyle="#3a3f4b";c.font="600 46px "+F;y=_wrap(c,e.solution_name+(e.vendor&&e.vendor!==e.solution_name?"  ·  "+e.vendor:""),x,y+24,MW,56,2)+16;
+    /* The slide is French throughout (it reads value_fr and metric_fr below),
+       so the vendor on it is the French one too. */
+    c.fillStyle="#3a3f4b";c.font="600 46px "+F;y=_wrap(c,e.solution_name+(e.vendor&&e.vendor!==e.solution_name?"  ·  "+vendorFr(e.vendor):""),x,y+24,MW,56,2)+16;
     if(e.coda){var d=codaDeclared(e.coda),sc=codaScope(e.coda.links),q=quadOf(d,sc),qo=CODA[q]||{},lv=LEVELS[d]||{};
       var lab=(lv.n||("N"+d))+"   "+(qo.fr||q)+"   ·   portée "+sc+"/10";
       c.font="700 34px "+F;var tw=c.measureText(lab).width,cw=tw+64,ch=74,cyy=y+14;
