@@ -129,6 +129,9 @@ const json = (obj, status = 200, request = null) =>
     status,
     headers: {
       "content-type": "application/json; charset=utf-8",
+      // The form reads this answer as JSON; nothing should ever sniff it into
+      // something a browser would run.
+      "x-content-type-options": "nosniff",
       ...(request ? corsHeaders(request) : {}),
     },
   });
@@ -302,6 +305,61 @@ async function addCase(request, env) {
 const IMMUTABLE = "public, max-age=31536000, immutable";
 const FRESH = "public, max-age=0, s-maxage=60, stale-while-revalidate=300";
 
+/**
+ * Security headers.
+ *
+ * Cloudflare Pages ignores a public/_headers file as soon as a _worker.js is
+ * present, so this is the only place the site can set them, and until now it
+ * set none: the deployed pages carried no CSP, no HSTS, no nosniff and no
+ * referrer policy.
+ *
+ * The policy allows inline script, and that is a real limit worth stating
+ * rather than hiding: the site is a static Next export, every page ships its
+ * hydration payload in inline <script> tags, and a nonce cannot be minted for
+ * HTML that was built hours earlier by `next build`. What the policy does buy
+ * is not nothing. No script, style, font or image may come from another
+ * origin, nothing may be loaded over http, the only host the page may talk to
+ * is HubSpot's form endpoint (the two lead forms post straight to it), <base>
+ * cannot be rewritten, plugins are off, and the page may only be framed by
+ * hubinstitute.com, which is what keeps the index out of a frame on somebody
+ * else's site with their own buttons over it.
+ *
+ * Every value here is one the site itself needs: the list was read off the
+ * build output, not copied from a template.
+ */
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self' https://api.hsforms.com",
+  "form-action 'self' https://api.hsforms.com",
+  "frame-ancestors 'self' https://*.hubinstitute.com",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "upgrade-insecure-requests",
+].join("; ");
+
+// includeSubDomains covers agentipedia.hubinstitute.com and anything under it,
+// never the parent zone: a subdomain cannot speak for hubinstitute.com. No
+// preload directive, which would be a commitment the apex has not made.
+const SECURITY = {
+  "content-security-policy": CSP,
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "permissions-policy":
+    "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
+  "cross-origin-opener-policy": "same-origin",
+};
+
+/** Adds the headers above to a response, leaving everything else untouched. */
+function harden(headers) {
+  for (const [k, v] of Object.entries(SECURITY)) headers.set(k, v);
+  return headers;
+}
+
 /** Entry URLs that moved, built by scripts/redirects.mjs. Read once per isolate. */
 let redirects = null;
 async function movedTo(pathname, env) {
@@ -342,13 +400,14 @@ export default {
         if (to) {
           return new Response(null, {
             status: 301,
-            headers: { location: to + url.search, "cache-control": FRESH },
+            headers: harden(new Headers({ location: to + url.search, "cache-control": FRESH })),
           });
         }
       }
 
       const out = new Response(asset.body, asset);
       out.headers.set("cache-control", url.pathname.startsWith("/_next/static/") ? IMMUTABLE : FRESH);
+      harden(out.headers);
       return out;
     } catch {
       // Never let the header pass stand between a reader and the page.
