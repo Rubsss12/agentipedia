@@ -829,7 +829,11 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
   function host(u){ try { return new URL(u).hostname.replace(/^www\./,""); } catch(e){ return u; } }
   function uniq(k){ var s={}; ENTRIES.forEach(function(e){ if(e[k]) s[e[k]]=1; }); return Object.keys(s).sort(function(a,b){return a.localeCompare(b);}); }
   function vendorSourced(e){ return e.sources.length>0 && e.sources.every(function(s){ return MKT[s.source_type]; }); }
+  /* English glues the percent sign to the digit, French puts a space before
+     it. One formatter for both printed "Confiance 55 %" as "Confiance 55%"
+     on every fiche and on the exported slide, which is French throughout. */
   function pct(c){ return Math.round(c*100)+"%"; }
+  function pctFr(c){ return Math.round(c*100)+" %"; }
   function fmtLoc(d,loc){ if(!d) return ""; var x=new Date(d+"T00:00:00Z");
     return x.toLocaleDateString(loc,{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}); }
   function fmtDual(d){ if(!d) return "-"; return bi(esc(fmtLoc(d,"en-GB")),esc(fmtLoc(d,"fr-FR"))); }
@@ -872,7 +876,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
        answered in the language the reader did not choose. */
     function side(lg){
       return '<span class="lang-'+lg+' badge '+cls+'" title="'+esc(lg==="fr"?cr.fr:cr.en)+'">'+
-        esc(lg==="fr"?lab.fr:lab.en)+"<span>· "+pct(c)+"</span></span>"; }
+        esc(lg==="fr"?lab.fr:lab.en)+"<span>· "+(lg==="fr"?pctFr(c):pct(c))+"</span></span>"; }
     return side("en")+side("fr"); }
   function unnamedBadge(e){ return e.solution_named===false
     ? '<span class="badge b-unnamed">'+bi("Unnamed agent","Agent sans nom")+"</span>" : ""; }
@@ -1300,7 +1304,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       (function(){ var rg=regimeOf(e); if(!rg) return "";
         return '<div class="conf" style="margin-top:12px"><h4 style="margin:0;color:var(--text)">'+bi("AI regulation context","Cadre réglementaire IA")+"</h4><p><b>"+bi(esc(rg.en),esc(rg.fr))+"</b> · "+bi(esc(rg.nEn),esc(rg.nFr))+" "+bi("Derived from the organization's home country; jurisdictional context, not a compliance assessment.","Déduit du pays de l'organisation ; contexte juridictionnel, pas une évaluation de conformité.")+"</p></div>"; })()+
       "<h4>"+bi("Reported outcomes","Résultats rapportés")+"</h4><div class=\"out\">"+out+"</div>"+
-      '<div class="conf"><h4 style="margin:0;color:var(--text)">'+bi("Confidence: ","Confiance : ")+pct(e.confidence)+"</h4><p>"+(function(){var cr=confReason(e);return bi(esc(cr.en),esc(cr.fr));})()+"</p>"+vendNote+"</div>"+
+      '<div class="conf"><h4 style="margin:0;color:var(--text)">'+bi("Confidence: "+pct(e.confidence),"Confiance : "+pctFr(e.confidence))+"</h4><p>"+(function(){var cr=confReason(e);return bi(esc(cr.en),esc(cr.fr));})()+"</p>"+vendNote+"</div>"+
       "<h4>Sources</h4><div class=\"sources\">"+srcs+"</div>";
     overlay.classList.add("open"); document.getElementById("close").focus();
     openEntryId=id; writeHash();
@@ -1344,7 +1348,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       c.fillStyle="#6b7280";c.font="500 28px "+F;_wrap(c,o.metric_fr||o.metric,x,by+40,MW*0.6,34,2);}
     else{c.fillStyle="#9aa3b2";c.font="italic 30px "+F;c.fillText("Aucun résultat chiffré rapporté.",x,by);}
     c.textAlign="right";c.fillStyle="#8b93a3";c.font="600 26px "+F;
-    c.fillText("Confiance "+Math.round((e.confidence||0)*100)+"%   ·   "+((e.sources&&e.sources[0])?host(e.sources[0].url):""),W-PAD,by);
+    c.fillText("Confiance "+pctFr(e.confidence||0)+"   ·   "+((e.sources&&e.sources[0])?host(e.sources[0].url):""),W-PAD,by);
     c.textAlign="left";c.fillStyle="#8b93a3";c.font="600 24px "+F;
     c.fillText("agentipedia.hubinstitute.com  ·  Index Live  ·  scoré sur la matrice CODA™ du HUB Institute",x,H-50);
     return cv;

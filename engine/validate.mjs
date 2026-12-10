@@ -413,12 +413,20 @@ const outcomeNums = (s) =>
     .map((n) => n.replace(/[.,\u00a0 ]/g, ""))
     .sort()
     .join("|");
-const WORDY = /[A-Za-z]{3,}/;
+// A value needs a French when a French reader would otherwise read English.
+// This used to ask for three letters, which is narrower than the question: "up
+// to 50%", "up 40%", "2,000 to 4,000" and "76% vs 72%" have no three-letter
+// word and shipped untranslated, and so did 180 values carrying no word at all
+// but written in English notation -- French puts a space before the percent
+// sign (99 of the 99 stored French values do), a space in the thousands (105
+// do), a comma on the decimal, and the currency after the amount. So two
+// letters is a word, and English notation needs a French form too.
+const VALUE_NEEDS_FR = /[A-Za-z]{2,}|\d%|\d,\d{3}|\d\.\d|[$€]/;
 for (const e of store.entries) {
   for (const [i, o] of (e.reported_outcomes || []).entries()) {
     const pairs = [
       ["metric", o.metric, o.metric_fr, true],
-      ["value", o.value, o.value_fr, WORDY.test(o.value || "")],
+      ["value", o.value, o.value_fr, VALUE_NEEDS_FR.test(o.value || "")],
     ];
     for (const [field, en, fr, required] of pairs) {
       if (!(en || "").trim()) continue;
@@ -463,6 +471,50 @@ for (const e of [...store.entries, ...manual]) {
   if (e.coda?.basis_fr && !ACCENT.test(e.coda.basis_fr)) {
     failures++;
     console.error(`✗ ${e.id}: coda.basis_fr has no accented character, so it is not written in French`);
+  }
+}
+
+// French notation, in every French field that carries a figure.
+//
+// The store held both conventions at once. coda.basis_fr wrote the percent
+// glued to the digit 66 times and spaced 41 times, and wrote magnitudes both
+// "70M" and "100 M de clients"; Naranja X printed the same figure as
+// "plus de 80 %" in its use_case_fr and "plus de 80%" in its basis_fr, on one
+// page. French puts a space before the percent sign and before a magnitude
+// unit, a comma on the decimal and a space in the thousands, and says
+// "contre", not "vs". The English notation is what a value_fr falls back to
+// when it is missing, so this is the same defect as a missing translation.
+//
+// A number written the English way in a French field is therefore a failure,
+// not a style. "140K" is not caught: JPMorgan writes it that way in both
+// languages, and changing one side alone would break the number parity the
+// check above enforces.
+const FR_NOTATION = [
+  [/\d%/, 'a percent sign glued to the digit (French puts a space before it)'],
+  [/\d(?:Md|M)\b/, 'a magnitude unit glued to the digit (French puts a space before it)'],
+  [/\d,\d{3}(?!\d)/, 'an English thousands comma (French uses a space, and a comma is its decimal)'],
+  [/\s\bvs\.?\s/i, '"vs" (French says "contre")'],
+  [/\bup to\b/i, '"up to" (French says "jusqu\'à")'],
+];
+for (const e of [...store.entries, ...manual]) {
+  const fields = [
+    ["use_case_fr", e.use_case_fr],
+    ["confidence_reason_fr", e.confidence_reason_fr],
+    ["coda.basis_fr", e.coda?.basis_fr],
+    ...(e.reported_outcomes || []).flatMap((o, i) => [
+      [`reported_outcomes[${i}].metric_fr`, o.metric_fr],
+      [`reported_outcomes[${i}].value_fr`, o.value_fr],
+    ]),
+  ];
+  for (const [name, v] of fields) {
+    if (!v) continue;
+    for (const [re, what] of FR_NOTATION) {
+      const m = v.match(re);
+      if (m) {
+        failures++;
+        console.error(`\u2717 ${e.id}: ${name} contains ${what}: "${m[0]}" in \u2026${v.slice(Math.max(0, m.index - 30), m.index + 30)}\u2026`);
+      }
+    }
   }
 }
 

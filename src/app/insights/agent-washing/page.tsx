@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAgentWashing, insightBySlug } from "@/lib/insight";
 import { LOCKS } from "@/lib/coda";
 import { sectorFr } from "@/lib/labels";
+import { percent } from "@/lib/format";
 import Bi from "@/components/Bi";
 import JsonLd from "@/components/JsonLd";
 import ShareLinkedIn from "@/components/ShareLinkedIn";
@@ -68,12 +69,12 @@ export default function AgentWashingInsight() {
           en={
             n === observedN3Plus
               ? `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3Plus} are observed acting with delegated autonomy, at N3 or above: they execute and commit without a person validating each step. Not one of them documents all three locks that level requires. Every declared level is capped at N2.`
-              : `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3Plus} are observed acting with delegated autonomy, at N3 or above: they execute and commit without a person validating each step. Yet ${n} of them, ${pctOfN3} %, do not document the governance that level requires. Their declared level is capped at N2.`
+              : `Among the ${total} AI deployments scored on the CODA™ matrix, ${observedN3Plus} are observed acting with delegated autonomy, at N3 or above: they execute and commit without a person validating each step. Yet ${n} of them, ${percent(pctOfN3, false)}, do not document the governance that level requires. Their declared level is capped at N2.`
           }
           fr={
             n === observedN3Plus
               ? `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3Plus} sont observés en autonomie déléguée, à N3 ou au-delà : ils exécutent et engagent sans qu'un humain valide chaque étape. Aucun d'entre eux ne documente les trois verrous qu'exige ce niveau. Tous les niveaux déclarés sont plafonnés à N2.`
-              : `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3Plus} sont observés en autonomie déléguée, à N3 ou au-delà : ils exécutent et engagent sans qu'un humain valide chaque étape. Or ${n} d'entre eux, soit ${pctOfN3} %, ne documentent pas la gouvernance qu'exige ce niveau. Leur niveau déclaré est plafonné à N2.`
+              : `Sur les ${total} déploiements IA scorés sur la matrice CODA™, ${observedN3Plus} sont observés en autonomie déléguée, à N3 ou au-delà : ils exécutent et engagent sans qu'un humain valide chaque étape. Or ${n} d'entre eux, soit ${percent(pctOfN3, true)}, ne documentent pas la gouvernance qu'exige ce niveau. Leur niveau déclaré est plafonné à N2.`
           }
         />
       </p>
@@ -81,7 +82,11 @@ export default function AgentWashingInsight() {
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         {[
           { v: n, en: "agents above their governance", fr: "agents au-dessus de leur gouvernance" },
-          { v: `${pctOfN3} %`, en: "of the agents observed at N3 or above", fr: "des agents observés à N3 ou au-delà" },
+          {
+            v: <Bi en={percent(pctOfN3, false)} fr={percent(pctOfN3, true)} />,
+            en: "of the agents observed at N3 or above",
+            fr: "des agents observés à N3 ou au-delà",
+          },
           { v: noLocks, en: "document none of the three locks", fr: "ne documentent aucun des trois verrous" },
         ].map((k) => (
           <div key={k.en} className="rounded-2xl border border-lavender-line bg-paper p-5">

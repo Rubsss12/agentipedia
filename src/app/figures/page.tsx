@@ -4,6 +4,7 @@ import { getFigures } from "@/lib/figures";
 import { getStore } from "@/lib/data";
 import { sectorSlug } from "@/lib/sectors";
 import { sectorFr, regionFr, countryFr, vendorFr } from "@/lib/labels";
+import { percent } from "@/lib/format";
 import { formatTimestamp } from "@/lib/format";
 import Bi from "@/components/Bi";
 import JsonLd from "@/components/JsonLd";
@@ -79,7 +80,14 @@ function Table({
                   </td>
                   <td className="py-2 text-right font-black tabular-nums">{r.n}</td>
                   <td className="py-2 text-right tabular-nums text-muted">
-                    {total ? `${Math.round((r.n / total) * 100)}%` : "n/a"}
+                    {total ? (
+                      <Bi
+                        en={percent(Math.round((r.n / total) * 100), false)}
+                        fr={percent(Math.round((r.n / total) * 100), true)}
+                      />
+                    ) : (
+                      "n/a"
+                    )}
                   </td>
                 </tr>
               );
@@ -191,7 +199,7 @@ export default function FiguresPage() {
               fr={
                 declaredN3Plus === 0
                   ? `L'autonomie est revendiquée, pas acquise : aucun des ${f.scored} déploiements scorés n'est déclaré à N3 ou au-delà. ${f.observedN3Plus} y sont observés, et tous sont plafonnés parce que leur gouvernance publiée n'autorise pas ce niveau.`
-                  : `L'autonomie reste rare : ${declaredN3Plus} des ${f.scored} déploiements scorés (${Math.round((declaredN3Plus / Math.max(1, f.scored)) * 100)}%) sont déclarés à N3 ou au-delà, contre ${f.observedN3Plus} qui y sont observés. Les autres font encore valider chaque action par un humain.`
+                  : `L'autonomie reste rare : ${declaredN3Plus} des ${f.scored} déploiements scorés (${percent(Math.round((declaredN3Plus / Math.max(1, f.scored)) * 100), true)}) sont déclarés à N3 ou au-delà, contre ${f.observedN3Plus} qui y sont observés. Les autres font encore valider chaque action par un humain.`
               }
             />
           </li>

@@ -18,7 +18,8 @@
           "metric": "Share of chat engagements resolved autonomously during 2025 tax week",
           "value": "70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des échanges de conversation résolus de façon autonome pendant la semaine fiscale 2025"
+          "metric_fr": "Part des échanges de conversation résolus de façon autonome pendant la semaine fiscale 2025",
+          "value_fr": "70 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -204,7 +205,8 @@
           "value": "5%",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Hausse attendue de la fidélisation des adhérents grâce au ciblage de ventes croisées et additionnelles"
+          "metric_fr": "Hausse attendue de la fidélisation des adhérents grâce au ciblage de ventes croisées et additionnelles",
+          "value_fr": "5 %"
         }
       ],
       "first_seen_date": "2026-08-31",
@@ -693,7 +695,8 @@
           "metric": "Satisfaction rate in pilot",
           "value": "76%",
           "source_type": "company_official",
-          "metric_fr": "Taux de satisfaction lors du pilote"
+          "metric_fr": "Taux de satisfaction lors du pilote",
+          "value_fr": "76 %"
         }
       ],
       "sources": [
@@ -1345,7 +1348,8 @@
           "metric": "Applicable submissions reviewed",
           "value": "100%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Dossiers éligibles examinés"
+          "metric_fr": "Dossiers éligibles examinés",
+          "value_fr": "100 %"
         },
         {
           "metric": "Lines of business using it",
@@ -1372,7 +1376,8 @@
           "metric": "Submissions bound in Lexington Middle Market Property, as of 31 March 2026",
           "value": "up 40%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Dossiers souscrits chez Lexington Middle Market Property, au 31 mars 2026"
+          "metric_fr": "Dossiers souscrits chez Lexington Middle Market Property, au 31 mars 2026",
+          "value_fr": "en hausse de 40 %"
         }
       ],
       "sources": [
@@ -1448,13 +1453,15 @@
           "metric": "Share of interactions fully automated",
           "value": "97%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des interactions entièrement automatisée"
+          "metric_fr": "Part des interactions entièrement automatisée",
+          "value_fr": "97 %"
         },
         {
           "metric": "Escalation to human agents",
           "value": "3%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Escalade vers des conseillers humains"
+          "metric_fr": "Escalade vers des conseillers humains",
+          "value_fr": "3 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -1526,7 +1533,8 @@
           "metric": "Meal trays analysed",
           "value": "≈30,000",
           "source_type": "news_media",
-          "metric_fr": "Plateaux-repas analysés"
+          "metric_fr": "Plateaux-repas analysés",
+          "value_fr": "≈30 000"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -1702,7 +1710,8 @@
           "metric": "intents classified",
           "value": "1,000+",
           "source_type": "news_media",
-          "metric_fr": "intentions classées"
+          "metric_fr": "intentions classées",
+          "value_fr": "plus de 1 000"
         },
         {
           "metric": "offer-to-product conversion rate",
@@ -1748,7 +1757,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Akbank Asistan classifies 1,000+ intents and autonomously performs 200+ banking transactions by text or voice; offer-to-product conversion rose from 2% to 18%.",
-        "basis_fr": "Akbank Asistan classe 1 000+ intentions et exécute de façon autonome 200+ transactions bancaires par texte ou voix; conversion offre-produit passée de 2% à 18%."
+        "basis_fr": "Akbank Asistan classe 1 000+ intentions et exécute de façon autonome 200+ transactions bancaires par texte ou voix; conversion offre-produit passée de 2 % à 18 %."
       },
       "confidence_reason_fr": "Assistant et entreprise nommés et confirmés ; le taux de conversion et le périmètre transactionnel sont rapportés par la couverture des prix Global Finance 2025.",
       "department_fr": "Banque de détail / numérique",
@@ -1892,7 +1901,8 @@
           "metric": "Inquiries handled, first phase",
           "value": "up 30%",
           "source_type": "earnings_call",
-          "metric_fr": "Demandes traitées, première phase"
+          "metric_fr": "Demandes traitées, première phase",
+          "value_fr": "en hausse de 30 %"
         }
       ],
       "sources": [
@@ -2134,7 +2144,8 @@
           "metric": "Share of ASC chat volume handled, ASC being the Affordable Simple and Connected product suite rather than all auto service chat",
           "value": "15%",
           "source_type": "earnings_call",
-          "metric_fr": "Part du volume de conversations ASC traitée, ASC désignant la gamme Affordable Simple and Connected plutôt que l'ensemble des conversations du service après-vente automobile"
+          "metric_fr": "Part du volume de conversations ASC traitée, ASC désignant la gamme Affordable Simple and Connected plutôt que l'ensemble des conversations du service après-vente automobile",
+          "value_fr": "15 %"
         },
         {
           "metric": "Calls handled by Smart Concierge",
@@ -2348,7 +2359,8 @@
           "metric": "Monthly average user growth (YoY)",
           "value": "+149%",
           "source_type": "company_official",
-          "metric_fr": "Croissance des utilisateurs mensuels moyens (en glissement annuel)"
+          "metric_fr": "Croissance des utilisateurs mensuels moyens (en glissement annuel)",
+          "value_fr": "+149 %"
         },
         {
           "metric": "Estimated additional annualized sales",
@@ -2361,7 +2373,8 @@
           "metric": "Purchase likelihood when used during a session",
           "value": "+60%",
           "source_type": "news_media",
-          "metric_fr": "Probabilité d'achat lorsqu'il est utilisé pendant une session"
+          "metric_fr": "Probabilité d'achat lorsqu'il est utilisé pendant une session",
+          "value_fr": "+60 %"
         },
         {
           "metric": "Users reached in 2025 (reported at the May 2026 rebrand)",
@@ -2467,7 +2480,8 @@
           "metric": "Fraud detection accuracy in specific segments",
           "value": "+ up to 6%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Précision de détection de fraude sur certains segments"
+          "metric_fr": "Précision de détection de fraude sur certains segments",
+          "value_fr": "+ jusqu'à 6 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -2638,7 +2652,8 @@
           "metric": "Conversations reaching the agent that are resolved autonomously",
           "value": "79%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Conversations parvenant à l'agent et résolues de façon autonome"
+          "metric_fr": "Conversations parvenant à l'agent et résolues de façon autonome",
+          "value_fr": "79 %"
         }
       ],
       "sources": [
@@ -3028,14 +3043,16 @@
           "value": "70%",
           "source_type": "vendor_case_study",
           "metric_fr": "Réduction du délai d'identification de touches sur un projet de découverte de cible protéique membranaire, mesurée avec Boltz-2 plutôt qu'avec cette solution",
-          "off_deployment": true
+          "off_deployment": true,
+          "value_fr": "70 %"
         },
         {
           "metric": "Assays avoided on that same single project, measured with Boltz-2 rather than with this solution",
           "value": "90%",
           "source_type": "vendor_case_study",
           "metric_fr": "Essais évités sur ce même projet, mesurés avec Boltz-2 plutôt qu'avec cette solution",
-          "off_deployment": true
+          "off_deployment": true,
+          "value_fr": "90 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -3067,7 +3084,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "astABpLM predicts antibody properties to improve screening efficiency (claimed 70% faster discovery, 90% fewer assays); analysis feeding researchers, vendor case study only.",
-        "basis_fr": "astABpLM prédit les propriétés d'anticorps pour améliorer le criblage (70% de découverte plus rapide, 90% de tests en moins revendiqués); analyse destinée aux chercheurs, étude de cas fournisseur uniquement."
+        "basis_fr": "astABpLM prédit les propriétés d'anticorps pour améliorer le criblage (70 % de découverte plus rapide, 90 % de tests en moins revendiqués); analyse destinée aux chercheurs, étude de cas fournisseur uniquement."
       },
       "confidence_reason_fr": "Modèle interne nommé confirmé, mais la seule preuve est une étude de cas éditeur NVIDIA.",
       "department_fr": "Recherche sur les anticorps / découverte de médicaments",
@@ -3139,7 +3156,8 @@
           "metric": "Annual saving against the equivalent human coverage",
           "value": "$575,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Économie annuelle par rapport à une couverture humaine équivalente"
+          "metric_fr": "Économie annuelle par rapport à une couverture humaine équivalente",
+          "value_fr": "575 000 $"
         },
         {
           "metric": "Targeted engagement",
@@ -3480,7 +3498,8 @@
           "metric": "Administrative requests resolved by the agent",
           "value": "70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Demandes administratives traitées par l'agent"
+          "metric_fr": "Demandes administratives traitées par l'agent",
+          "value_fr": "70 %"
         }
       ],
       "sources": [
@@ -3634,7 +3653,8 @@
           "metric": "Share of inquiries fully resolved by AI",
           "value": "90%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des demandes entièrement résolues par l'IA"
+          "metric_fr": "Part des demandes entièrement résolues par l'IA",
+          "value_fr": "90 %"
         }
       ],
       "first_seen_date": "2026-07-23",
@@ -3696,7 +3716,8 @@
           "metric": "Employees in first-stage rollout (AXA Group Operations)",
           "value": "1,000",
           "source_type": "press_release",
-          "metric_fr": "Collaborateurs de la première vague de déploiement (AXA Group Operations)"
+          "metric_fr": "Collaborateurs de la première vague de déploiement (AXA Group Operations)",
+          "value_fr": "1 000"
         },
         {
           "metric": "Global rollout target",
@@ -3923,7 +3944,8 @@
           "metric": "Customer self-service handled by AI voice and text bots (Q4 FY26)",
           "value": "72%",
           "source_type": "news_media",
-          "metric_fr": "Self-service client pris en charge par des bots vocaux et textuels (T4 de l'exercice 26)"
+          "metric_fr": "Self-service client pris en charge par des bots vocaux et textuels (T4 de l'exercice 26)",
+          "value_fr": "72 %"
         }
       ],
       "first_seen_date": "2026-09-14",
@@ -4040,7 +4062,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "GenAI assistant (BIA/Bridge) resolves banking queries across app and WhatsApp with an over-80% resolution rate and 70M interactions; it answers/informs (N2). Vendor-case-study-only evidence caps observed at 2.",
-        "basis_fr": "L'assistant GenAI (BIA/Bridge) résout des demandes bancaires sur l'app et WhatsApp avec un taux de résolution supérieur à 80% et 70M d'interactions ; il répond/informe (N2). Preuves uniquement vendeur : plafond à 2."
+        "basis_fr": "L'assistant GenAI (BIA/Bridge) résout des demandes bancaires sur l'app et WhatsApp avec un taux de résolution supérieur à 80 % et 70 M d'interactions ; il répond/informe (N2). Preuves uniquement vendeur : plafond à 2."
       },
       "confidence_reason_fr": "Banque nommée et solution nommée sont bien documentées, mais les chiffres ne viennent que d'études de cas de l'éditeur (Microsoft). Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Service client / opérations",
@@ -4232,7 +4254,8 @@
           "metric": "developers reporting higher productivity",
           "value": "~80%",
           "source_type": "vendor_case_study",
-          "metric_fr": "développeurs déclarant une productivité accrue"
+          "metric_fr": "développeurs déclarant une productivité accrue",
+          "value_fr": "≈80 %"
         },
         {
           "metric": "time to build anti-fraud test cases",
@@ -4271,7 +4294,7 @@
         "observed": 1,
         "locks": [],
         "basis_en": "GitHub Copilot used by ~500 developers to generate banking-feature code and anti-fraud test cases (60% less time); it proposes code a developer reviews (N1). Vendor-case-study source caps observed at 2.",
-        "basis_fr": "GitHub Copilot utilisé par ~500 développeurs pour générer du code de fonctionnalités bancaires et des cas de test anti-fraude (60% de temps en moins) ; il propose du code revu par un développeur (N1). Source vendeur : plafond à 2."
+        "basis_fr": "GitHub Copilot utilisé par ~500 développeurs pour générer du code de fonctionnalités bancaires et des cas de test anti-fraude (60 % de temps en moins) ; il propose du code revu par un développeur (N1). Source vendeur : plafond à 2."
       },
       "confidence_reason_fr": "Outil, entreprise, échelle d'adoption et chiffres documentés ; la seule source est un reportage éditeur Microsoft/GitHub. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Génie logiciel",
@@ -4342,7 +4365,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "ChatGPT Enterprise rolled out to ~15,000 employees plus copilots supporting over 40% of contact-center interactions; assistants answer/prepare, humans validate (N2).",
-        "basis_fr": "ChatGPT Enterprise déployé à ~15 000 employés plus des copilotes soutenant plus de 40% des interactions du centre de contact ; les assistants répondent/préparent, les humains valident (N2)."
+        "basis_fr": "ChatGPT Enterprise déployé à ~15 000 employés plus des copilotes soutenant plus de 40 % des interactions du centre de contact ; les assistants répondent/préparent, les humains valident (N2)."
       },
       "confidence_reason_fr": "Banque nommée et solution nommée (ChatGPT Enterprise / OpenAI), confirmées par le récit de Santander et par une couverture indépendante.",
       "department_fr": "Entreprise / centre de contact",
@@ -4414,13 +4437,15 @@
           "metric": "Customer interactions the agent manages on its own",
           "value": "95%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Interactions clients que l'agent gère seul"
+          "metric_fr": "Interactions clients que l'agent gère seul",
+          "value_fr": "95 %"
         },
         {
           "metric": "Interactions requiring human intervention",
           "value": "4%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Interactions nécessitant une intervention humaine"
+          "metric_fr": "Interactions nécessitant une intervention humaine",
+          "value_fr": "4 %"
         }
       ],
       "company": "Banglalink",
@@ -4611,7 +4636,8 @@
           "metric": "Reduction in IT service desk calls (Erica for Employees)",
           "value": "50%",
           "source_type": "press_release",
-          "metric_fr": "Réduction des appels au support informatique (Erica for Employees)"
+          "metric_fr": "Réduction des appels au support informatique (Erica for Employees)",
+          "value_fr": "50 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -4920,7 +4946,8 @@
           "metric": "Corporate clients reaching the business banking site who use the feature regularly",
           "value": "40%",
           "source_type": "news_media",
-          "metric_fr": "Clients entreprises arrivant sur le site de banque d'entreprise qui utilisent régulièrement la fonction"
+          "metric_fr": "Clients entreprises arrivant sur le site de banque d'entreprise qui utilisent régulièrement la fonction",
+          "value_fr": "40 %"
         }
       ],
       "sources": [
@@ -5077,7 +5104,8 @@
           "metric": "switchboard workload reduction",
           "value": "90%",
           "source_type": "vendor_case_study",
-          "metric_fr": "réduction de la charge du standard"
+          "metric_fr": "réduction de la charge du standard",
+          "value_fr": "90 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -5295,7 +5323,8 @@
           "metric": "Employees covered by the rollout",
           "value": "120,000",
           "source_type": "news_media",
-          "metric_fr": "Collaborateurs couverts par le déploiement"
+          "metric_fr": "Collaborateurs couverts par le déploiement",
+          "value_fr": "120 000"
         },
         {
           "metric": "Custom GPTs created by employees",
@@ -5596,7 +5625,8 @@
           "metric": "Financial fraud loss value on network (per I4C data)",
           "value": "-68.7%",
           "source_type": "news_media",
-          "metric_fr": "Montant des pertes de fraude financière sur le réseau (données I4C)"
+          "metric_fr": "Montant des pertes de fraude financière sur le réseau (données I4C)",
+          "value_fr": "-68,7 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -5994,7 +6024,7 @@
         "observed": 1,
         "locks": [],
         "basis_en": "Nonprofit is building its STAR agent on Agentforce to streamline data-driven decision-making for 1.5M military family members; the source says the agent is being developed and states its administrative-time gains as expected, so nothing is delegated yet (N1).",
-        "basis_fr": "L'ONG construit son agent STAR sur Agentforce pour fluidifier la décision fondée sur les données pour 1,5M de proches de militaires ; la source indique que l'agent est en cours de développement et donne ses gains de temps administratif comme attendus, donc rien n'est encore délégué (N1)."
+        "basis_fr": "L'ONG construit son agent STAR sur Agentforce pour fluidifier la décision fondée sur les données pour 1,5 M de proches de militaires ; la source indique que l'agent est en cours de développement et donne ses gains de temps administratif comme attendus, donc rien n'est encore délégué (N1)."
       },
       "confidence_reason_fr": "Organisation nommée et agent nommé (STAR) ainsi que plateforme (Agentforce) confirmés, mais la preuve est rédigée par Salesforce ; stade précoce ou pilote.",
       "department_fr": "Programmes / opérations",
@@ -6018,7 +6048,8 @@
           "value": "20% to 30%",
           "source_type": "news_media",
           "forecast": true,
-          "metric_fr": "Réduction visée du temps de résolution des demandes clients"
+          "metric_fr": "Réduction visée du temps de résolution des demandes clients",
+          "value_fr": "20 % à 30 %"
         },
         {
           "metric": "Target share of eligible credit refund requests processed automatically",
@@ -6204,7 +6235,8 @@
           "metric": "Employees trained on generative AI, figure given by a bank spokesperson",
           "value": "98%",
           "source_type": "news_media",
-          "metric_fr": "Collaborateurs formés à l'IA générative, chiffre donné par un porte-parole de la banque"
+          "metric_fr": "Collaborateurs formés à l'IA générative, chiffre donné par un porte-parole de la banque",
+          "value_fr": "98 %"
         },
         {
           "metric": "Employees who have completed the ten hour training on the platform",
@@ -6365,7 +6397,8 @@
           "metric": "Orders taken without human intervention",
           "value": ">96%",
           "source_type": "news_media",
-          "metric_fr": "Commandes prises sans intervention humaine"
+          "metric_fr": "Commandes prises sans intervention humaine",
+          "value_fr": ">96 %"
         },
         {
           "metric": "Restaurants running the agent, with an expansion to hundreds more stated as a plan",
@@ -6841,7 +6874,8 @@
           "metric": "lawyers with firmwide access",
           "value": "1,200",
           "source_type": "press_release",
-          "metric_fr": "avocats disposant d'un accès à l'échelle du cabinet"
+          "metric_fr": "avocats disposant d'un accès à l'échelle du cabinet",
+          "value_fr": "1 200"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -6955,7 +6989,8 @@
           "metric": "Customer conversations per week",
           "value": "up to 60,000",
           "source_type": "news_media",
-          "metric_fr": "Conversations clients par semaine"
+          "metric_fr": "Conversations clients par semaine",
+          "value_fr": "jusqu'à 60 000"
         },
         {
           "metric": "Automation success on some journeys",
@@ -7001,7 +7036,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "EE's Aimee handles up to 60,000 routine customer conversations per week and automates common journeys, with automation success approaching 50% on some flows; it answers and triages, escalating the rest.",
-        "basis_fr": "Aimee d'EE traite jusqu'à 60 000 conversations clients routinières par semaine et automatise des parcours courants, avec un taux de réussite proche de 50% sur certains flux; il répond et trie, escaladant le reste."
+        "basis_fr": "Aimee d'EE traite jusqu'à 60 000 conversations clients routinières par semaine et automatise des parcours courants, avec un taux de réussite proche de 50 % sur certains flux; il répond et trie, escaladant le reste."
       },
       "confidence_reason_fr": "Entreprise nommée, assistant nommé (Aimee) et éditeur nommé (Sprinklr), avec des chiffres issus de la salle de presse de l'entreprise et de la presse spécialisée.",
       "department_fr": "Service client",
@@ -7157,19 +7192,22 @@
           "metric": "User interactions handled by the agent",
           "value": "97%",
           "source_type": "other",
-          "metric_fr": "Interactions utilisateurs traitées par l'agent"
+          "metric_fr": "Interactions utilisateurs traitées par l'agent",
+          "value_fr": "97 %"
         },
         {
           "metric": "User queries resolved autonomously",
           "value": "87%",
           "source_type": "other",
-          "metric_fr": "Requêtes utilisateurs résolues de façon autonome"
+          "metric_fr": "Requêtes utilisateurs résolues de façon autonome",
+          "value_fr": "87 %"
         },
         {
           "metric": "User approval rating",
           "value": "90%",
           "source_type": "other",
-          "metric_fr": "Taux d'approbation des utilisateurs"
+          "metric_fr": "Taux d'approbation des utilisateurs",
+          "value_fr": "90 %"
         }
       ],
       "sources": [
@@ -7202,7 +7240,7 @@
           "mandate"
         ],
         "basis_en": "Finn authenticates as the user and carries out actions in their name, resolving 87% of queries without a human, which is delegated execution; bunq describes a scope defined with compliance and legal before each expansion, but the public record documents neither measured data quality nor a named supervisor, so the declared level is held at N2.",
-        "basis_fr": "Finn s'authentifie comme l'utilisateur et exécute des actions en son nom, résolvant 87% des demandes sans humain, ce qui est de l'exécution déléguée; bunq décrit un périmètre défini avec la conformité et le juridique avant chaque extension, mais le public ne documente ni qualité de donnée mesurée ni superviseur nommé, donc le niveau déclaré est maintenu à N2."
+        "basis_fr": "Finn s'authentifie comme l'utilisateur et exécute des actions en son nom, résolvant 87 % des demandes sans humain, ce qui est de l'exécution déléguée; bunq décrit un périmètre défini avec la conformité et le juridique avant chaque extension, mais le public ne documente ni qualité de donnée mesurée ni superviseur nommé, donc le niveau déclaré est maintenu à N2."
       },
       "id": "bunq--finn",
       "confidence_reason_fr": "Un entretien technique détaillé avec le responsable de l'ingénierie machine learning de la banque, qui nomme l'agent et ses chiffres, mais l'article porte une mention sponsorisé, il n'est donc pas traité comme du journalisme indépendant.",
@@ -7959,7 +7997,8 @@
           "metric": "Product sheets enriched with generative AI",
           "value": "2,000+",
           "source_type": "company_official",
-          "metric_fr": "Fiches produits enrichies par IA générative"
+          "metric_fr": "Fiches produits enrichies par IA générative",
+          "value_fr": "plus de 2 000"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -8089,13 +8128,15 @@
           "metric": "Resolution rate measured during a Labor Day sale traffic peak, against over 50% of inquiries in normal running",
           "value": "74%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Taux de résolution mesuré lors d'un pic de trafic pendant les soldes du Labor Day, contre plus de 50 % des demandes en régime normal"
+          "metric_fr": "Taux de résolution mesuré lors d'un pic de trafic pendant les soldes du Labor Day, contre plus de 50 % des demandes en régime normal",
+          "value_fr": "74 %"
         },
         {
           "metric": "Increase in customer engagement, the CSAT rise being close to one point",
           "value": ">20%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Hausse de l'engagement client, la progression du CSAT approchant un point"
+          "metric_fr": "Hausse de l'engagement client, la progression du CSAT approchant un point",
+          "value_fr": ">20 %"
         }
       ],
       "first_seen_date": "2026-07-11",
@@ -8411,7 +8452,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "A multi-agent, physics-informed pilot answers well/field production queries in under 30 seconds with over 90% accuracy; it analyzes and recommends for engineers, staying at answering-level N2.",
-        "basis_fr": "Un pilote multi-agents informé par la physique répond aux requêtes de production puits/champ en moins de 30 secondes avec plus de 90% de précision; il analyse et recommande pour les ingénieurs, restant au niveau réponse N2."
+        "basis_fr": "Un pilote multi-agents informé par la physique répond aux requêtes de production puits/champ en moins de 30 secondes avec plus de 90 % de précision; il analyse et recommande pour les ingénieurs, restant au niveau réponse N2."
       },
       "confidence_reason_fr": "Titre d'une véritable communication SPE Permian Basin 2025 confirmé, mais l'attribution à Chevron et le nom précis du système ne venaient que d'un seul résumé de recherche ; la page du résumé a renvoyé une erreur 403, de sorte que la paternité et le nom n'ont pu être vérifiés de façon indépendante.",
       "department_fr": "Ingénierie de production",
@@ -8785,7 +8826,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Ava Cado chats with candidates, collects information, schedules interviews and sends offers, cutting hiring from 12 to 4 days and lifting completion from ~50% to 85%; it commits scheduling and offers autonomously.",
-        "basis_fr": "Ava Cado dialogue avec les candidats, collecte des informations, planifie les entretiens et envoie les offres, réduisant l'embauche de 12 à 4 jours et portant la complétion de ~50% à 85%; il engage rendez-vous et offres de manière autonome."
+        "basis_fr": "Ava Cado dialogue avec les candidats, collecte des informations, planifie les entretiens et envoie les offres, réduisant l'embauche de 12 à 4 jours et portant la complétion de ~50 % à 85 %; il engage rendez-vous et offres de manière autonome."
       },
       "confidence_reason_fr": "Assistant et éditeur nommés, confirmés par plusieurs médias généralistes et spécialisés, avec des résultats chiffrés.",
       "department_fr": "Ressources humaines / recrutement",
@@ -9158,7 +9199,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Caddy is an adviser co-pilot drawing on gov.uk and Citizens Advice content, with 90% adviser approval and time-to-answer halved in an RCT across 40+ offices; advisers validate before responding, so N2.",
-        "basis_fr": "Caddy est un copilote pour conseillers s'appuyant sur gov.uk et Citizens Advice, avec 90% d'approbation et un temps de réponse divisé par deux en essai randomisé sur 40+ bureaux; les conseillers valident avant de répondre, donc N2."
+        "basis_fr": "Caddy est un copilote pour conseillers s'appuyant sur gov.uk et Citizens Advice, avec 90 % d'approbation et un temps de réponse divisé par deux en essai randomisé sur 40+ bureaux; les conseillers valident avant de répondre, donc N2."
       },
       "confidence_reason_fr": "Outil nommé et organisations nommées ; les résultats viennent d'un blog gouvernemental et d'une couverture indépendante.",
       "department_fr": "Conseil et opérations de relation client",
@@ -9348,7 +9389,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Ambient AI scribe drafts clinical documentation across ambulatory practices (4,000+ clinicians, 1M encounters piloted), saving 14 minutes per clinician per day; clinicians review and sign, so N2.",
-        "basis_fr": "Un scribe IA ambiant rédige la documentation clinique dans les cabinets ambulatoires (4 000+ cliniciens, 1M consultations en pilote), économisant 14 minutes par clinicien par jour; les cliniciens revoient et signent, donc N2."
+        "basis_fr": "Un scribe IA ambiant rédige la documentation clinique dans les cabinets ambulatoires (4 000+ cliniciens, 1 M consultations en pilote), économisant 14 minutes par clinicien par jour; les cliniciens revoient et signent, donc N2."
       },
       "confidence_reason_fr": "Déploiement nommé, confirmé à la fois par la salle de presse du groupe de santé et par une presse spécialisée indépendante.",
       "department_fr": "Opérations cliniques ambulatoires",
@@ -9435,7 +9476,8 @@
           "metric": "Active users",
           "value": "40,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Utilisateurs actifs"
+          "metric_fr": "Utilisateurs actifs",
+          "value_fr": "40 000"
         },
         {
           "metric": "Stated potential reach",
@@ -9549,7 +9591,8 @@
           "metric": "associates to receive Claude",
           "value": "up to 350,000",
           "source_type": "company_official",
-          "metric_fr": "collaborateurs recevant Claude"
+          "metric_fr": "collaborateurs recevant Claude",
+          "value_fr": "jusqu'à 350 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -9618,7 +9661,8 @@
           "metric": "Students served per year in total",
           "value": "25,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Étudiants suivis par an au total"
+          "metric_fr": "Étudiants suivis par an au total",
+          "value_fr": "25 000"
         }
       ],
       "vendor": "Salesforce",
@@ -9954,7 +9998,8 @@
           "metric": "Banking tasks covered",
           "value": "200+",
           "source_type": "company_official",
-          "metric_fr": "Opérations bancaires couvertes"
+          "metric_fr": "Opérations bancaires couvertes",
+          "value_fr": "plus de 200"
         },
         {
           "metric": "Different ways customers can ask for those tasks, as recognised by the assistant",
@@ -9967,7 +10012,8 @@
           "metric": "NetBank customers it was available to at the time of the release, with 6.2 million stated as coming in the following weeks",
           "value": "20%",
           "source_type": "company_official",
-          "metric_fr": "Clients NetBank auxquels il était accessible à la date du communiqué, 6,2 millions devant suivre dans les semaines suivantes"
+          "metric_fr": "Clients NetBank auxquels il était accessible à la date du communiqué, 6,2 millions devant suivre dans les semaines suivantes",
+          "value_fr": "20 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -10440,13 +10486,15 @@
           "metric": "hours saved monthly",
           "value": "15,000+",
           "source_type": "vendor_case_study",
-          "metric_fr": "heures économisées par mois"
+          "metric_fr": "heures économisées par mois",
+          "value_fr": "plus de 15 000"
         },
         {
           "metric": "Increase in support team satisfaction, not employee satisfaction overall",
           "value": "+13%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Hausse de la satisfaction de l'équipe support, non de la satisfaction globale des collaborateurs"
+          "metric_fr": "Hausse de la satisfaction de l'équipe support, non de la satisfaction globale des collaborateurs",
+          "value_fr": "+13 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -10705,7 +10753,8 @@
           "metric": "Transactional decisions automated in email order processing",
           "value": "80%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Décisions transactionnelles automatisées dans le traitement des commandes par e-mail"
+          "metric_fr": "Décisions transactionnelles automatisées dans le traitement des commandes par e-mail",
+          "value_fr": "80 %"
         },
         {
           "metric": "Average customer response time",
@@ -10750,7 +10799,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "The vendor says the agents automate 80% of transactional decisions, which would be execution, but marketing is the only attestation and no bounds or supervision are published, so observed is held at N2.",
-        "basis_fr": "L'éditeur affirme que les agents automatisent 80% des décisions transactionnelles, ce qui serait de l'exécution, mais seule une source marketing l'atteste et aucune borne ni supervision n'est publiée, donc l'observé est maintenu à N2."
+        "basis_fr": "L'éditeur affirme que les agents automatisent 80 % des décisions transactionnelles, ce qui serait de l'exécution, mais seule une source marketing l'atteste et aucune borne ni supervision n'est publiée, donc l'observé est maintenu à N2."
       },
       "id": "danfoss--go-autonomous",
       "confidence_reason_fr": "Constructeur nommé et solution éditeur nommée, avec des chiffres publiés, mais la seule source est la liste de clients de Google Cloud, raison pour laquelle l'autonomie qu'elle revendique n'est pas prise au mot.",
@@ -10774,7 +10823,8 @@
           "metric": "Day to day chat questions resolved accurately by the agent",
           "value": "70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Questions courantes en chat résolues correctement par l'agent"
+          "metric_fr": "Questions courantes en chat résolues correctement par l'agent",
+          "value_fr": "70 %"
         }
       ],
       "vendor": "Salesforce",
@@ -10831,14 +10881,16 @@
           "metric": "Transcription and solutioning accuracy in pilot",
           "value": "≈100%",
           "source_type": "press_release",
-          "metric_fr": "Précision de la transcription et de la résolution lors du pilote"
+          "metric_fr": "Précision de la transcription et de la résolution lors du pilote",
+          "value_fr": "≈100 %"
         },
         {
           "metric": "Expected reduction in call handling time",
           "value": "up to 20%",
           "source_type": "press_release",
           "forecast": true,
-          "metric_fr": "Baisse attendue de la durée de traitement des appels"
+          "metric_fr": "Baisse attendue de la durée de traitement des appels",
+          "value_fr": "jusqu'à 20 %"
         },
         {
           "metric": "Customer service officers equipped",
@@ -11184,7 +11236,8 @@
           "metric": "Share of inbound courier inquiries given a first AI response",
           "value": "100%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des demandes entrantes de coursiers recevant une première réponse de l'IA"
+          "metric_fr": "Part des demandes entrantes de coursiers recevant une première réponse de l'IA",
+          "value_fr": "100 %"
         }
       ],
       "first_seen_date": "2026-08-17",
@@ -11216,7 +11269,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "ALF gives the first AI response to 100% of inbound courier inquiries and executes actions like delivery authorization and item reassignment; capped at N2 as evidence is a single vendor case study.",
-        "basis_fr": "ALF donne la première réponse IA à 100% des demandes entrantes des coursiers et exécute des actions comme l'autorisation de livraison ou la réaffectation ; plafonné à N2 car la preuve est une seule étude de cas éditeur."
+        "basis_fr": "ALF donne la première réponse IA à 100 % des demandes entrantes des coursiers et exécute des actions comme l'autorisation de livraison ou la réaffectation ; plafonné à N2 car la preuve est une seule étude de cas éditeur."
       },
       "confidence_reason_fr": "Le déploiement et les chiffres ne sont documentés que par le cas client de l'éditeur ; aucune couverture de presse indépendante n'a été trouvée lors de ce tour, la confiance est donc plafonnée au titre de la règle sur le marketing éditeur.",
       "department_fr": "Opérations logistiques",
@@ -11247,7 +11300,8 @@
           "metric": "professionals to be Claude-certified",
           "value": "15,000",
           "source_type": "company_official",
-          "metric_fr": "professionnels à certifier sur Claude"
+          "metric_fr": "professionnels à certifier sur Claude",
+          "value_fr": "15 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -12354,7 +12408,8 @@
           "value": "75%",
           "source_type": "news_media",
           "forecast": true,
-          "metric_fr": "Part visée des contacts entièrement automatisés"
+          "metric_fr": "Part visée des contacts entièrement automatisés",
+          "value_fr": "75 %"
         }
       ],
       "sources": [
@@ -12559,7 +12614,8 @@
           "metric": "Chat inquiries deflected for the Duolingo English Test, not the whole support volume",
           "value": "80%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Demandes de chat déviées pour le Duolingo English Test, non l'ensemble du support"
+          "metric_fr": "Demandes de chat déviées pour le Duolingo English Test, non l'ensemble du support",
+          "value_fr": "80 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -12655,7 +12711,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "GoChat GPT is an Azure OpenAI chatbot embedded in a 5M+ download super app that gathers information, writes text and answers questions without sign-in; informational only.",
-        "basis_fr": "GoChat GPT est un chatbot Azure OpenAI intégré à une super app (5M+ téléchargements) qui recueille des informations, rédige des textes et répond aux questions sans connexion ; purement informationnel."
+        "basis_fr": "GoChat GPT est un chatbot Azure OpenAI intégré à une super app (5 M+ téléchargements) qui recueille des informations, rédige des textes et répond aux questions sans connexion ; purement informationnel."
       },
       "confidence_reason_fr": "Chatbot, entreprise et éditeur nommés, confirmés par WAM et par la presse télécom ; lancé mi-2023, un peu avant la fenêtre 2024 à 2026, mais en production depuis.",
       "department_fr": "Numérique / super-app",
@@ -13075,7 +13131,8 @@
           "metric": "Customer interactions EVA answers autonomously",
           "value": "36%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Interactions clients auxquelles EVA répond seule"
+          "metric_fr": "Interactions clients auxquelles EVA répond seule",
+          "value_fr": "36 %"
         },
         {
           "metric": "Adoption of Moonshot recommendations",
@@ -13138,7 +13195,8 @@
           "metric": "Inbound requests handled by the agent",
           "value": "60%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Demandes entrantes traitées par l'agent"
+          "metric_fr": "Demandes entrantes traitées par l'agent",
+          "value_fr": "60 %"
         },
         {
           "metric": "Queries answered since February",
@@ -13316,7 +13374,8 @@
           "metric": "Pilot users who found answers to their questions via the assistant",
           "value": "~90%",
           "source_type": "company_official",
-          "metric_fr": "Utilisateurs du pilote ayant trouvé réponse à leurs questions via l'assistant"
+          "metric_fr": "Utilisateurs du pilote ayant trouvé réponse à leurs questions via l'assistant",
+          "value_fr": "≈90 %"
         }
       ],
       "sources": [
@@ -13355,7 +13414,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Conversational assistant in the Sydney Health app answers coverage questions, gives personalized cost estimates and in-network provider lists for 22M+ members (~90% of pilot users found answers); it answers rather than executes.",
-        "basis_fr": "Assistant conversationnel de l'app Sydney Health répondant aux questions de couverture, estimations de coûts personnalisées et listes de prestataires du réseau pour 22M+ adhérents (~90% des utilisateurs pilotes ont trouvé réponse) ; il répond sans exécuter."
+        "basis_fr": "Assistant conversationnel de l'app Sydney Health répondant aux questions de couverture, estimations de coûts personnalisées et listes de prestataires du réseau pour 22 M+ adhérents (~90 % des utilisateurs pilotes ont trouvé réponse) ; il répond sans exécuter."
       },
       "confidence_reason_fr": "Confirmé à grande échelle par la salle de presse d'Elevance Health et par la presse spécialisée santé indépendante (Becker's Payer Issues), mais aucune source ne nomme l'assistant lui-même, seulement l'application Sydney Health qui l'héberge : il est donc catalogué comme sans nom public, avec une source non marketing, au titre de la règle d'exception.",
       "department_fr": "Services aux adhérents",
@@ -13435,13 +13494,15 @@
           "metric": "Customer calls handled per month",
           "value": "≈500,000",
           "source_type": "news_media",
-          "metric_fr": "Appels clients traités par mois"
+          "metric_fr": "Appels clients traités par mois",
+          "value_fr": "≈500 000"
         },
         {
           "metric": "Speech recognition accuracy (English / Arabic)",
           "value": "≈90% / 86%",
           "source_type": "news_media",
-          "metric_fr": "Précision de reconnaissance vocale (anglais / arabe)"
+          "metric_fr": "Précision de reconnaissance vocale (anglais / arabe)",
+          "value_fr": "≈90 % / 86 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -13511,7 +13572,8 @@
           "metric": "Autonomous case resolution",
           "value": "71%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Résolution autonome des dossiers"
+          "metric_fr": "Résolution autonome des dossiers",
+          "value_fr": "71 %"
         },
         {
           "metric": "Daily conversations handled",
@@ -13524,7 +13586,8 @@
           "metric": "Answer accuracy",
           "value": "83%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Précision des réponses"
+          "metric_fr": "Précision des réponses",
+          "value_fr": "83 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -13556,7 +13619,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Agentforce answers billing/energy/EV questions and reportedly resolves 71% of cases with 1,200+ daily conversations, but the sole source is a vendor case study, capping observed at 2.",
-        "basis_fr": "Agentforce répond aux questions facturation/énergie/recharge et résoudrait 71% des cas avec 1200+ conversations/jour, mais la seule source est une étude de cas fournisseur, plafonnant observed à 2."
+        "basis_fr": "Agentforce répond aux questions facturation/énergie/recharge et résoudrait 71 % des cas avec 1200+ conversations/jour, mais la seule source est une étude de cas fournisseur, plafonnant observed à 2."
       },
       "confidence_reason_fr": "Entreprise nommée et solution nommée, mais la seule preuve est une étude de cas marketing éditeur (Salesforce).",
       "department_fr": "Service client",
@@ -13579,13 +13642,15 @@
           "metric": "Average handle time for support cases",
           "value": "−15%",
           "source_type": "press_release",
-          "metric_fr": "Durée moyenne de traitement des dossiers de support"
+          "metric_fr": "Durée moyenne de traitement des dossiers de support",
+          "value_fr": "−15 %"
         },
         {
           "metric": "Chat cases fully resolved with no human intervention",
           "value": "≈50%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Dossiers de chat entièrement résolus sans intervention humaine"
+          "metric_fr": "Dossiers de chat entièrement résolus sans intervention humaine",
+          "value_fr": "≈50 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -13705,7 +13770,8 @@
           "metric": "employees trained on AI",
           "value": "20,000+",
           "source_type": "vendor_case_study",
-          "metric_fr": "collaborateurs formés à l'IA"
+          "metric_fr": "collaborateurs formés à l'IA",
+          "value_fr": "plus de 20 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -14025,7 +14091,8 @@
           "metric": "tax professionals supported",
           "value": "80,000",
           "source_type": "company_official",
-          "metric_fr": "professionnels de la fiscalité accompagnés"
+          "metric_fr": "professionnels de la fiscalité accompagnés",
+          "value_fr": "80 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -14088,7 +14155,8 @@
           "metric": "copilot agents in use for tax",
           "value": "41,000",
           "source_type": "news_media",
-          "metric_fr": "agents copilotes utilisés en fiscalité"
+          "metric_fr": "agents copilotes utilisés en fiscalité",
+          "value_fr": "41 000"
         },
         {
           "metric": "documents drawn upon",
@@ -14266,13 +14334,15 @@
           "metric": "Corporate employees using it",
           "value": "1,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Collaborateurs du groupe qui l'utilisent"
+          "metric_fr": "Collaborateurs du groupe qui l'utilisent",
+          "value_fr": "1 000"
         },
         {
           "metric": "Active user adoption",
           "value": "95%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Adoption par les utilisateurs actifs"
+          "metric_fr": "Adoption par les utilisateurs actifs",
+          "value_fr": "95 %"
         },
         {
           "metric": "Estimated annual productivity gain",
@@ -14563,7 +14633,8 @@
           "value": "80%",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Questions au service client à automatiser, en objectif"
+          "metric_fr": "Questions au service client à automatiser, en objectif",
+          "value_fr": "80 %"
         },
         {
           "metric": "Onboarding time for a new travel representative, as a target",
@@ -14634,13 +14705,15 @@
           "metric": "Customers served per day",
           "value": "2,000 to 4,000",
           "source_type": "company_official",
-          "metric_fr": "Clients servis par jour"
+          "metric_fr": "Clients servis par jour",
+          "value_fr": "2 000 à 4 000"
         },
         {
           "metric": "Conversation volume growth over 7 months",
           "value": "~7x",
           "source_type": "vendor_case_study",
-          "metric_fr": "Croissance du volume de conversations sur 7 mois"
+          "metric_fr": "Croissance du volume de conversations sur 7 mois",
+          "value_fr": "≈7×"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -14929,7 +15002,8 @@
           "metric": "Global workforce actively using AI tools (Feb 2026)",
           "value": "35%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Effectif mondial utilisant activement des outils d'IA (février 2026)"
+          "metric_fr": "Effectif mondial utilisant activement des outils d'IA (février 2026)",
+          "value_fr": "35 %"
         },
         {
           "metric": "AI interactions in a single month",
@@ -15139,7 +15213,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "'Your Tech Director' answers fan questions on the 2026 regulations, with vendor-reported 80% faster race-day resolution and +22% CTR; it answers rather than executes, so autonomy is N2.",
-        "basis_fr": "'Your Tech Director' répond aux questions des fans sur la réglementation 2026, avec une résolution jour de course 80% plus rapide et +22% de CTR selon le fournisseur; il répond sans exécuter, autonomie N2."
+        "basis_fr": "'Your Tech Director' répond aux questions des fans sur la réglementation 2026, avec une résolution jour de course 80 % plus rapide et +22 % de CTR selon le fournisseur; il répond sans exécuter, autonomie N2."
       },
       "confidence_reason_fr": "Communiqué de presse officiel de la F1 plus cas client éditeur nommant l'agent et les résultats.",
       "department_fr": "Engagement des fans / marketing",
@@ -15565,7 +15639,8 @@
           "metric": "request comprehension after GenAI upgrade",
           "value": "90%",
           "source_type": "company_official",
-          "metric_fr": "compréhension des demandes après le passage à l'IA générative"
+          "metric_fr": "compréhension des demandes après le passage à l'IA générative",
+          "value_fr": "90 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -15604,7 +15679,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "The LLM-upgraded Ugi handles 300+ end-to-end banking transactions via voice and text with 6.4M monthly interactions, 1.6M users and 90% comprehension, executing account and financial actions, so autonomy reaches N3.",
-        "basis_fr": "Ugi, mis à niveau LLM, exécute 300+ transactions bancaires de bout en bout par voix et texte avec 6,4M d'interactions mensuelles, 1,6M d'utilisateurs et 90% de compréhension, exécutant des actions de compte et financières, autonomie N3."
+        "basis_fr": "Ugi, mis à niveau LLM, exécute 300+ transactions bancaires de bout en bout par voix et texte avec 6,4 M d'interactions mensuelles, 1,6 M d'utilisateurs et 90 % de compréhension, exécutant des actions de compte et financières, autonomie N3."
       },
       "confidence_reason_fr": "Solution et entreprise nommées confirmées par plusieurs publications officielles de BBVA ; passage à l'IA générative et chiffres précis rapportés pour 2024 et 2025.",
       "department_fr": "Banque de détail / canaux numériques",
@@ -15768,7 +15843,8 @@
           "metric": "employees equipped with Microsoft 365 Copilot (Generali France)",
           "value": "3,700",
           "source_type": "vendor_case_study",
-          "metric_fr": "collaborateurs équipés de Microsoft 365 Copilot (Generali France)"
+          "metric_fr": "collaborateurs équipés de Microsoft 365 Copilot (Generali France)",
+          "value_fr": "3 700"
         },
         {
           "metric": "business use cases in production",
@@ -15936,7 +16012,8 @@
           "metric": "employees with internal Claude access",
           "value": "28,500",
           "source_type": "company_official",
-          "metric_fr": "collaborateurs ayant un accès interne à Claude"
+          "metric_fr": "collaborateurs ayant un accès interne à Claude",
+          "value_fr": "28 500"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -16072,7 +16149,8 @@
           "metric": "employees using the assistant before full rollout",
           "value": "~10,000",
           "source_type": "news_media",
-          "metric_fr": "collaborateurs utilisant l'assistant avant le déploiement complet"
+          "metric_fr": "collaborateurs utilisant l'assistant avant le déploiement complet",
+          "value_fr": "≈10 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -16602,19 +16680,22 @@
           "metric": "Increase in direct patient interaction time measured across nine NHS sites in the sponsored study, not at this hospital alone",
           "value": "23.5%",
           "source_type": "news_media",
-          "metric_fr": "Hausse du temps d'échange direct avec les patients mesurée sur neuf sites du NHS dans l'étude sponsorisée, pas dans ce seul hôpital"
+          "metric_fr": "Hausse du temps d'échange direct avec les patients mesurée sur neuf sites du NHS dans l'étude sponsorisée, pas dans ce seul hôpital",
+          "value_fr": "23,5 %"
         },
         {
           "metric": "reduction in appointment length",
           "value": "8.2%",
           "source_type": "news_media",
-          "metric_fr": "réduction de la durée des rendez-vous"
+          "metric_fr": "réduction de la durée des rendez-vous",
+          "value_fr": "8,2 %"
         },
         {
           "metric": "patient encounters evaluated in trial",
           "value": "17,000+",
           "source_type": "news_media",
-          "metric_fr": "consultations de patients évaluées lors de l'essai"
+          "metric_fr": "consultations de patients évaluées lors de l'essai",
+          "value_fr": "plus de 17 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -16660,7 +16741,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Ambient scribe transcribes consultations and drafts clinical notes across outpatient services (17,000+ encounters in trial, +23.5% patient-interaction time); the clinician validates/signs before impact.",
-        "basis_fr": "Le scribe ambiant transcrit les consultations et rédige les notes cliniques en ambulatoire (17 000+ rencontres en essai, +23,5% de temps d'interaction); le clinicien valide/signe avant impact."
+        "basis_fr": "Le scribe ambiant transcrit les consultations et rédige les notes cliniques en ambulatoire (17 000+ rencontres en essai, +23,5 % de temps d'interaction); le clinicien valide/signe avant impact."
       },
       "confidence_reason_fr": "Hôpital nommé, éditeur nommé (TORTUS), mise en service en octobre 2025 et chiffres d'essai confirmés par des sources hospitalières et indépendantes.",
       "department_fr": "Services cliniques ambulatoires",
@@ -16684,13 +16765,15 @@
           "metric": "wait time reduction",
           "value": "up to 50%",
           "source_type": "press_release",
-          "metric_fr": "réduction du temps d'attente"
+          "metric_fr": "réduction du temps d'attente",
+          "value_fr": "jusqu'à 50 %"
         },
         {
           "metric": "faster question resolution",
           "value": "30%",
           "source_type": "press_release",
-          "metric_fr": "résolution des questions plus rapide"
+          "metric_fr": "résolution des questions plus rapide",
+          "value_fr": "30 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -16722,7 +16805,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Vertex-AI assistant answers customer questions and suggests personalized products, cutting wait time up to 50% and speeding resolution 30%; press-release-only, and it answers rather than executes.",
-        "basis_fr": "L'assistant Vertex AI répond aux clients et suggère des produits personnalisés, réduisant l'attente jusqu'à 50% et la résolution de 30%; source communiqué uniquement, il répond sans exécuter."
+        "basis_fr": "L'assistant Vertex AI répond aux clients et suggère des produits personnalisés, réduisant l'attente jusqu'à 50 % et la résolution de 30 %; source communiqué uniquement, il répond sans exécuter."
       },
       "confidence_reason_fr": "Solution et chiffres nommés issus d'un communiqué de presse de Google Cloud (éditeur) ; source éditeur unique. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Service client / e-commerce",
@@ -16753,13 +16836,15 @@
           "metric": "service requests resolved autonomously",
           "value": "60%",
           "source_type": "vendor_case_study",
-          "metric_fr": "demandes de service résolues de façon autonome"
+          "metric_fr": "demandes de service résolues de façon autonome",
+          "value_fr": "60 %"
         },
         {
           "metric": "digital customer-service interactions on WhatsApp (Colombia)",
           "value": "70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "interactions numériques de service client sur WhatsApp (Colombie)"
+          "metric_fr": "interactions numériques de service client sur WhatsApp (Colombie)",
+          "value_fr": "70 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -16791,7 +16876,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "WhatsApp agents answer FAQs/order-status and resolve 60% of service requests autonomously in natural Spanish; vendor-only evidence caps observed at 2 and action maillons at 1.",
-        "basis_fr": "Les agents WhatsApp répondent aux FAQ/statuts de commande et résolvent 60% des demandes en espagnol; preuve fournisseur uniquement, plafonnant observed à 2 et les maillons d'action à 1."
+        "basis_fr": "Les agents WhatsApp répondent aux FAQ/statuts de commande et résolvent 60 % des demandes en espagnol; preuve fournisseur uniquement, plafonnant observed à 2 et les maillons d'action à 1."
       },
       "confidence_reason_fr": "Déploiement nommé avec des chiffres, mais la seule preuve est un témoignage client Salesforce (marketing). Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Service client",
@@ -16815,7 +16900,8 @@
           "metric": "Retention-rate increase vs previous bot",
           "value": "+22%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Hausse du taux de rétention par rapport à l'agent conversationnel précédent"
+          "metric_fr": "Hausse du taux de rétention par rapport à l'agent conversationnel précédent",
+          "value_fr": "+22 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -16847,7 +16933,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "The +22% retention gain over the previous bot is the vendor's figure; documented work is subscriber conversation. Observed N2.",
-        "basis_fr": "Le gain de rétention de +22 % vs l'ancien bot est le chiffre de l'éditeur ; le travail documenté est la conversation avec l'abonné. Observé N2."
+        "basis_fr": "Le gain de rétention de +22 % contre l'ancien bot est le chiffre de l'éditeur ; le travail documenté est la conversation avec l'abonné. Observé N2."
       },
       "confidence_reason_fr": "Client nommé et chiffre, mais la seule preuve trouvée est la page de témoignage de l'éditeur ; plafonné en attendant une confirmation indépendante.",
       "department_fr": "Service client",
@@ -16870,7 +16956,8 @@
           "metric": "Accuracy of plans before development starts",
           "value": "+33%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Précision des plans avant le début du développement"
+          "metric_fr": "Précision des plans avant le début du développement",
+          "value_fr": "+33 %"
         },
         {
           "metric": "Validation time",
@@ -17246,7 +17333,8 @@
           "metric": "workflow improvement in pilot",
           "value": "up to 96%",
           "source_type": "news_media",
-          "metric_fr": "amélioration du flux de travail lors du pilote"
+          "metric_fr": "amélioration du flux de travail lors du pilote",
+          "value_fr": "jusqu'à 96 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -17278,7 +17366,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Pilot watsonx assistant helps IT staff manage APIs, answer interface-availability questions and resolve HTTP errors (up to 96% workflow improvement); it assists/answers, humans act.",
-        "basis_fr": "Assistant watsonx en pilote aidant l'IT à gérer les API, répondre sur la disponibilité des interfaces et résoudre les erreurs HTTP (jusqu'à 96% d'amélioration); il assiste/répond, les humains agissent."
+        "basis_fr": "Assistant watsonx en pilote aidant l'IT à gérer les API, répondre sur la disponibilité des interfaces et résoudre les erreurs HTTP (jusqu'à 96 % d'amélioration); il assiste/répond, les humains agissent."
       },
       "confidence_reason_fr": "Solution nommée (Haapi Assistant) et plateforme IBM watsonx vérifiées par récupération de l'article ; chiffre de 96 % d'amélioration des flux issu du pilote. Le cas d'usage relève de la gestion d'interfaces et d'API plutôt que d'opérations physiques.",
       "department_fr": "Numérique / gestion des interfaces informatiques",
@@ -17301,7 +17389,8 @@
           "metric": "Increase in total placements across four manufacturing sites, approximate and reported by the vendor",
           "value": "+30%",
           "source_type": "news_media",
-          "metric_fr": "Hausse du total des placements sur quatre sites de production, approximative et rapportée par l'éditeur"
+          "metric_fr": "Hausse du total des placements sur quatre sites de production, approximative et rapportée par l'éditeur",
+          "value_fr": "+30 %"
         },
         {
           "metric": "Defects per million units",
@@ -17612,7 +17701,8 @@
           "value": "75%",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Dossiers censés passer sans contrôle manuel"
+          "metric_fr": "Dossiers censés passer sans contrôle manuel",
+          "value_fr": "75 %"
         }
       ],
       "vendor": "Salesforce",
@@ -17669,7 +17759,8 @@
           "metric": "Core shopper journeys handled by the agent",
           "value": "90%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Parcours d'achat principaux pris en charge par l'agent"
+          "metric_fr": "Parcours d'achat principaux pris en charge par l'agent",
+          "value_fr": "90 %"
         },
         {
           "metric": "Time from start to going live",
@@ -17852,7 +17943,8 @@
           "metric": "reduction in time to equip enterprises with AI systems",
           "value": "30%",
           "source_type": "company_official",
-          "metric_fr": "réduction du délai d'équipement des entreprises en systèmes d'IA"
+          "metric_fr": "réduction du délai d'équipement des entreprises en systèmes d'IA",
+          "value_fr": "30 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -17884,7 +17976,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "HARC agentic platform spans concept-to-deployment lifecycle for building AI systems, cutting time to equip enterprises 30%; company-stated, vague scope, assists delivery rather than executing unattended.",
-        "basis_fr": "La plateforme agentique HARC couvre le cycle concept-à-déploiement des systèmes IA, réduisant de 30% le temps d'équipement; source interne, périmètre vague, assiste la delivery sans exécuter sans surveillance."
+        "basis_fr": "La plateforme agentique HARC couvre le cycle concept-à-déploiement des systèmes IA, réduisant de 30 % le temps d'équipement; source interne, périmètre vague, assiste la delivery sans exécuter sans surveillance."
       },
       "confidence_reason_fr": "Entreprise nommée et plateforme nommée (HARC Agents) ; la source est le blog de lancement de l'éditeur, donc à tonalité marketing.",
       "department_fr": "Hitachi Digital Services",
@@ -18070,7 +18162,8 @@
           "metric": "patients served annually",
           "value": "~200,000",
           "source_type": "press_release",
-          "metric_fr": "patients pris en charge par an"
+          "metric_fr": "patients pris en charge par an",
+          "value_fr": "≈200 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -18866,7 +18959,8 @@
           "metric": "restaurants using the tool in testing phase",
           "value": "10,000+",
           "source_type": "company_official",
-          "metric_fr": "restaurants utilisant l'outil en phase de test"
+          "metric_fr": "restaurants utilisant l'outil en phase de test",
+          "value_fr": "plus de 10 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -19042,7 +19136,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Conversational bot resolves repetitive service queries (order status, stock, returns), handling 74% of queries (up from 47%) and freeing 8,500 staff to become design advisors; it answers and triages, humans validate impact.",
-        "basis_fr": "Le bot conversationnel traite les demandes répétitives (statut de commande, stock, retours), gérant 74% des requêtes (contre 47%) et libérant 8 500 agents devenus conseillers déco; il répond et trie, l'humain valide."
+        "basis_fr": "Le bot conversationnel traite les demandes répétitives (statut de commande, stock, retours), gérant 74 % des requêtes (contre 47 %) et libérant 8 500 agents devenus conseillers déco; il répond et trie, l'humain valide."
       },
       "confidence_reason_fr": "Agent nommé bien documenté dans la presse spécialisée et dans la salle de presse d'IKEA, avec des chiffres opérationnels cohérents.",
       "department_fr": "Service client",
@@ -19115,7 +19209,8 @@
           "metric": "Reduction in customer-service agent workload, from early results of the soft launch",
           "value": "75%",
           "source_type": "news_media",
-          "metric_fr": "Réduction de la charge de travail des conseillers du service client, d'après les premiers résultats du lancement progressif"
+          "metric_fr": "Réduction de la charge de travail des conseillers du service client, d'après les premiers résultats du lancement progressif",
+          "value_fr": "75 %"
         },
         {
           "metric": "languages",
@@ -19160,7 +19255,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Generative chat assistant in 10 languages books tickets, add-ons, web check-in and seat selection across web and mobile, with early soft-launch results showing agent workload down 75%; booking and check-in are committed account actions.",
-        "basis_fr": "Assistant conversationnel en 10 langues réservant billets, options, enregistrement et sièges sur web et mobile, les premiers résultats du lancement progressif donnant une charge des agents en baisse de 75%; réservation et enregistrement sont des actions engagées."
+        "basis_fr": "Assistant conversationnel en 10 langues réservant billets, options, enregistrement et sièges sur web et mobile, les premiers résultats du lancement progressif donnant une charge des agents en baisse de 75 %; réservation et enregistrement sont des actions engagées."
       },
       "confidence_reason_fr": "Sources officielles de l'entreprise et de presse pour un agent nommé avec des chiffres ; lancement initial fin 2023, légèrement en dehors de la fenêtre retenue.",
       "department_fr": "Numérique / service client",
@@ -19248,7 +19343,8 @@
           "metric": "AI-powered use cases",
           "value": "200+",
           "source_type": "news_media",
-          "metric_fr": "Cas d'usage propulsés par l'IA"
+          "metric_fr": "Cas d'usage propulsés par l'IA",
+          "value_fr": "plus de 200"
         },
         {
           "metric": "AI calls per year",
@@ -19261,7 +19357,8 @@
           "metric": "workloads supported (equivalent employees)",
           "value": "45,000",
           "source_type": "news_media",
-          "metric_fr": "charges de travail couvertes (équivalents temps plein)"
+          "metric_fr": "charges de travail couvertes (équivalents temps plein)",
+          "value_fr": "45 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -19436,7 +19533,8 @@
           "metric": "Use cases completed successfully in user testing, up 36.6 points on the previous assistant",
           "value": "97%",
           "source_type": "news_media",
-          "metric_fr": "Cas d'usage menés à bien lors des tests utilisateurs, en hausse de 36,6 points par rapport à l'assistant précédent"
+          "metric_fr": "Cas d'usage menés à bien lors des tests utilisateurs, en hausse de 36,6 points par rapport à l'assistant précédent",
+          "value_fr": "97 %"
         },
         {
           "metric": "Customer Effort Score",
@@ -19847,7 +19945,8 @@
           "metric": "Clients with access after the July 27, 2026 broad release",
           "value": "300,000",
           "source_type": "news_media",
-          "metric_fr": "Clients ayant accès après l'ouverture large du 27 juillet 2026"
+          "metric_fr": "Clients ayant accès après l'ouverture large du 27 juillet 2026",
+          "value_fr": "300 000"
         }
       ],
       "sources": [
@@ -20119,7 +20218,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "AI shopping assistant helps 50M+ users find, compare and buy products conversationally; it drives discovery/comparison and prepares purchases, customer confirms.",
-        "basis_fr": "Assistant d'achat IA aidant 50M+ d'utilisateurs à trouver, comparer et acheter par conversation; il pilote découverte/comparaison et prépare l'achat, le client confirme."
+        "basis_fr": "Assistant d'achat IA aidant 50 M+ d'utilisateurs à trouver, comparer et acheter par conversation; il pilote découverte/comparaison et prépare l'achat, le client confirme."
       },
       "confidence_reason_fr": "Agent nommé et nombre d'utilisateurs rapportés par un seul média spécialisé ; aucune source officielle d'entreprise corroborante n'a été trouvée.",
       "department_fr": "E-commerce / produit",
@@ -20149,7 +20248,8 @@
           "metric": "Parcel tracking accuracy of the robotic arms deployed in sorting centres, a separate system from this agent",
           "value": "99.9%",
           "source_type": "news_media",
-          "metric_fr": "Précision de suivi des colis des bras robotisés déployés dans les centres de tri, un système distinct de cet agent"
+          "metric_fr": "Précision de suivi des colis des bras robotisés déployés dans les centres de tri, un système distinct de cet agent",
+          "value_fr": "99,9 %"
         }
       ],
       "sources": [
@@ -20207,7 +20307,8 @@
           "metric": "Voice-placed service requests handled independently",
           "value": "40%",
           "source_type": "news_media",
-          "metric_fr": "Demandes de service passées à la voix traitées de façon autonome"
+          "metric_fr": "Demandes de service passées à la voix traitées de façon autonome",
+          "value_fr": "40 %"
         },
         {
           "metric": "Properties covered",
@@ -20318,7 +20419,8 @@
           "metric": "Employees using LLM Suite",
           "value": "200,000",
           "source_type": "news_media",
-          "metric_fr": "Collaborateurs utilisant LLM Suite"
+          "metric_fr": "Collaborateurs utilisant LLM Suite",
+          "value_fr": "200 000"
         },
         {
           "metric": "Estimated time saved per user per week",
@@ -20571,7 +20673,8 @@
           "metric": "Customer queries Kate solves independently, across the group's five markets",
           "value": "70%",
           "source_type": "company_official",
-          "metric_fr": "Demandes clients que Kate résout seule, sur les cinq marchés du groupe"
+          "metric_fr": "Demandes clients que Kate résout seule, sur les cinq marchés du groupe",
+          "value_fr": "70 %"
         },
         {
           "metric": "Equivalent full-time employees of work handled",
@@ -21682,7 +21785,8 @@
           "metric": "attorneys with access",
           "value": "3,600+",
           "source_type": "press_release",
-          "metric_fr": "avocats ayant accès"
+          "metric_fr": "avocats ayant accès",
+          "value_fr": "plus de 3 600"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -22191,14 +22295,16 @@
           "metric": "Share of fan support cases deflected by Venue Agent",
           "value": "95%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des demandes d'assistance des fans déviée par Venue Agent"
+          "metric_fr": "Part des demandes d'assistance des fans déviée par Venue Agent",
+          "value_fr": "95 %"
         },
         {
           "metric": "Annual fan inquiries projected to be automated",
           "value": "300,000+",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Demandes annuelles de fans dont l'automatisation est prévue"
+          "metric_fr": "Demandes annuelles de fans dont l'automatisation est prévue",
+          "value_fr": "plus de 300 000"
         }
       ],
       "first_seen_date": "2026-08-31",
@@ -22230,7 +22336,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Salesforce's case study reports Venue Agent deflecting 95% of fan support cases and automating 300,000+ annual inquiries across 120 venues, with defined Slack escalation rules for humans; vendor-only evidence caps observed at N2.",
-        "basis_fr": "Le cas client Salesforce rapporte que Venue Agent traite 95% des demandes de support des fans et automatise plus de 300 000 requêtes annuelles sur 120 salles, avec des règles d'escalade Slack définies vers l'humain ; une preuve uniquement éditeur plafonne l'observé à N2."
+        "basis_fr": "Le cas client Salesforce rapporte que Venue Agent traite 95 % des demandes de support des fans et automatise plus de 300 000 requêtes annuelles sur 120 salles, avec des règles d'escalade Slack définies vers l'humain ; une preuve uniquement éditeur plafonne l'observé à N2."
       },
       "confidence_reason_fr": "Entreprise nommée et plateforme nommée, avec des chiffres de déflexion concrets, mais la seule preuve trouvée est la page de témoignage client de Salesforce ; plafonné en attendant une confirmation indépendante.",
       "department_fr": "Service client",
@@ -22310,13 +22416,15 @@
           "metric": "employees using Athena",
           "value": "21,000",
           "source_type": "news_media",
-          "metric_fr": "collaborateurs utilisant Athena"
+          "metric_fr": "collaborateurs utilisant Athena",
+          "value_fr": "21 000"
         },
         {
           "metric": "reduction in average search time",
           "value": "66%",
           "source_type": "news_media",
-          "metric_fr": "réduction du temps de recherche moyen"
+          "metric_fr": "réduction du temps de recherche moyen",
+          "value_fr": "66 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -22355,7 +22463,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Generative-AI knowledge hub used by 21,000 staff to search policies and answer customer queries, cutting average search time 66%; it retrieves and answers to support agents, who act.",
-        "basis_fr": "Hub de connaissances IA utilisé par 21 000 collaborateurs pour chercher les politiques et répondre aux clients, réduisant le temps de recherche de 66%; il retrouve et répond en appui aux conseillers."
+        "basis_fr": "Hub de connaissances IA utilisé par 21 000 collaborateurs pour chercher les politiques et répondre aux clients, réduisant le temps de recherche de 66 %; il retrouve et répond en appui aux conseillers."
       },
       "confidence_reason_fr": "Banque nommée et outil nommé (Athena), avec des chiffres rapportés par la presse spécialisée indépendante.",
       "department_fr": "Service client / opérations",
@@ -22435,7 +22543,8 @@
           "metric": "fashion micro-trends identified",
           "value": "200+",
           "source_type": "news_media",
-          "metric_fr": "micro-tendances mode identifiées"
+          "metric_fr": "micro-tendances mode identifiées",
+          "value_fr": "plus de 200"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -22490,13 +22599,15 @@
           "metric": "Transfers to the East Campus since go live",
           "value": "+21%",
           "source_type": "news_media",
-          "metric_fr": "Transferts vers l'East Campus depuis la mise en service"
+          "metric_fr": "Transferts vers l'East Campus depuis la mise en service",
+          "value_fr": "+21 %"
         },
         {
           "metric": "East Campus bed utilisation",
           "value": "+15%",
           "source_type": "news_media",
-          "metric_fr": "Taux d'occupation des lits du campus Est"
+          "metric_fr": "Taux d'occupation des lits du campus Est",
+          "value_fr": "+15 %"
         }
       ],
       "sources": [
@@ -23123,7 +23234,8 @@
           "metric": "Gross merchandise value year on year, credited by the case study to Microsoft Shopping campaigns rather than to the assistant",
           "value": "+42%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Volume d'affaires d'une année sur l'autre, attribué par l'étude de cas aux campagnes Microsoft Shopping plutôt qu'à l'assistant"
+          "metric_fr": "Volume d'affaires d'une année sur l'autre, attribué par l'étude de cas aux campagnes Microsoft Shopping plutôt qu'à l'assistant",
+          "value_fr": "+42 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -23349,7 +23461,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Automated underwriting engine collects questionnaire answers, scores risk and issues automatic approvals in as little as two minutes, deciding 58% of eligible applications instantly; it executes and commits the decision.",
-        "basis_fr": "Moteur de souscription automatisé qui recueille le questionnaire, score le risque et émet des approbations automatiques en 2 minutes, décidant 58% des dossiers éligibles instantanément; il exécute et engage la décision."
+        "basis_fr": "Moteur de souscription automatisé qui recueille le questionnaire, score le risque et émet des approbations automatiques en 2 minutes, décidant 58 % des dossiers éligibles instantanément; il exécute et engage la décision."
       },
       "confidence_reason_fr": "Organisation nommée et moteur nommé (MAUDE), avec des chiffres de 2025 confirmés par deux médias spécialisés.",
       "department_fr": "Souscription",
@@ -23420,7 +23532,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Conversational search interprets a traveller's query, infers trip purpose and returns curated results from ~10,000 verified properties for Bonvoy members; it discovers and answers, member books. Rollout planned to 283M members.",
-        "basis_fr": "Recherche conversationnelle qui interprète la requête, déduit l'objet du voyage et renvoie des résultats curés parmi ~10 000 établissements vérifiés pour les membres Bonvoy; il découvre et répond, le membre réserve. Déploiement prévu à 283M membres."
+        "basis_fr": "Recherche conversationnelle qui interprète la requête, déduit l'objet du voyage et renvoie des résultats curés parmi ~10 000 établissements vérifiés pour les membres Bonvoy; il découvre et répond, le membre réserve. Déploiement prévu à 283 M membres."
       },
       "confidence_reason_fr": "Outil nommé confirmé par un communiqué de l'entreprise et par la presse hôtelière, actuellement en déploiement bêta avec une montée en charge prévue.",
       "department_fr": "Numérique / fidélité",
@@ -23619,7 +23731,8 @@
           "metric": "Time spent on integration design and troubleshooting, early pilot results",
           "value": "up to 60% to 70%",
           "source_type": "press_release",
-          "metric_fr": "Temps consacré à la conception et au dépannage des intégrations, premiers résultats du pilote"
+          "metric_fr": "Temps consacré à la conception et au dépannage des intégrations, premiers résultats du pilote",
+          "value_fr": "jusqu'à 60 à 70 %"
         },
         {
           "metric": "Agent requests a month through the secure gateway",
@@ -23779,7 +23892,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Civic chatbot guides residents through public services and participatory processes; news reports 132,000 votes (89% of digital votes) processed in 13 days and 147,422 consultation entries. It informs and channels participation, so a human still validates outcomes.",
-        "basis_fr": "Chatbot civique qui oriente les habitants dans les services publics et la budgétisation participative ; la presse rapporte 132 000 votes (89% des votes numériques) en 13 jours et 147 422 contributions. Il informe et canalise la participation, l'humain reste décideur."
+        "basis_fr": "Chatbot civique qui oriente les habitants dans les services publics et la budgétisation participative ; la presse rapporte 132 000 votes (89 % des votes numériques) en 13 jours et 147 422 contributions. Il informe et canalise la participation, l'humain reste décideur."
       },
       "confidence_reason_fr": "Organisme municipal nommé et chatbot nommé, avec un usage détaillé ; source unique, une étude de cas indépendante.",
       "department_fr": "Informatique de district / participation citoyenne",
@@ -23974,13 +24087,15 @@
           "metric": "conversion uplift vs. browsing",
           "value": "+22%",
           "source_type": "news_media",
-          "metric_fr": "hausse de conversion contre la navigation simple"
+          "metric_fr": "hausse de conversion contre la navigation simple",
+          "value_fr": "+22 %"
         },
         {
           "metric": "users finding it intuitive",
           "value": "94%",
           "source_type": "news_media",
-          "metric_fr": "utilisateurs le jugeant intuitif"
+          "metric_fr": "utilisateurs le jugeant intuitif",
+          "value_fr": "94 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -24019,7 +24134,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Voice shopping assistant lets tier-2/3 users browse, ask and buy via dialogue in Hindi/English; 1.5M users in month one, +22% conversion vs browsing, 94% found it intuitive (news media). The shopper drives discovery and purchase, so it stays an assistant.",
-        "basis_fr": "Assistant vocal d'achat permettant aux utilisateurs tier-2/3 de parcourir, questionner et acheter par dialogue en hindi/anglais ; 1,5M d'utilisateurs le premier mois, +22% de conversion, 94% le trouvent intuitif (presse). L'acheteur pilote la découverte et l'achat, il reste un assistant."
+        "basis_fr": "Assistant vocal d'achat permettant aux utilisateurs tier-2/3 de parcourir, questionner et acheter par dialogue en hindi/anglais ; 1,5 M d'utilisateurs le premier mois, +22 % de conversion, 94 % le trouvent intuitif (presse). L'acheteur pilote la découverte et l'achat, il reste un assistant."
       },
       "confidence_reason_fr": "Produit nommé avec des chiffres détaillés et une mention sur un portail public ; les sources relèvent des médias et du marketing plutôt que de l'officiel d'entreprise.",
       "department_fr": "Produit / expérience client",
@@ -24173,13 +24288,15 @@
           "metric": "Share of customer-service mediation handled on one major site",
           "value": "10%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part de la médiation du service client traitée sur un grand site"
+          "metric_fr": "Part de la médiation du service client traitée sur un grand site",
+          "value_fr": "10 %"
         },
         {
           "metric": "Developers supported",
           "value": "17,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Développeurs accompagnés"
+          "metric_fr": "Développeurs accompagnés",
+          "value_fr": "17 000"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -24412,7 +24529,8 @@
           "value": "96%",
           "source_type": "news_media",
           "metric_fr": "Taux de réussite de la préparation et de l'emballage, mesuré lors de la preuve de concept antérieure et non lors de l'essai sur le terrain",
-          "off_deployment": true
+          "off_deployment": true,
+          "value_fr": "96 %"
         }
       ],
       "sources": [
@@ -24980,7 +25098,8 @@
           "metric": "Initial internal adoption of mChat",
           "value": "80%",
           "source_type": "news_media",
-          "metric_fr": "Adoption interne initiale de mChat"
+          "metric_fr": "Adoption interne initiale de mChat",
+          "value_fr": "80 %"
         }
       ],
       "first_seen_date": "2026-07-11",
@@ -25106,7 +25225,8 @@
           "metric": "Weekly active users of the company's AI platform, not of this tool alone",
           "value": "25,000",
           "source_type": "news_media",
-          "metric_fr": "Utilisateurs actifs hebdomadaires de la plateforme d'IA de l'entreprise, pas de ce seul outil"
+          "metric_fr": "Utilisateurs actifs hebdomadaires de la plateforme d'IA de l'entreprise, pas de ce seul outil",
+          "value_fr": "25 000"
         },
         {
           "metric": "Factories covered by the data foundation",
@@ -25351,7 +25471,8 @@
           "metric": "Increase in likelihood of identifying malnutrition versus prior process",
           "value": "~2.5 to 3x",
           "source_type": "news_media",
-          "metric_fr": "Hausse de la probabilité de repérer une dénutrition par rapport au processus antérieur"
+          "metric_fr": "Hausse de la probabilité de repérer une dénutrition par rapport au processus antérieur",
+          "value_fr": "≈2,5 à 3×"
         },
         {
           "metric": "2024 Hearst Health Prize",
@@ -25642,7 +25763,8 @@
           "metric": "Industry-specific prebuilt actions in the vendor's catalogue, cited by its own executive rather than measured on this deployment",
           "value": "200+",
           "source_type": "press_release",
-          "metric_fr": "Actions préconstruites par secteur dans le catalogue de l'éditeur, citées par son propre dirigeant plutôt que mesurées sur ce déploiement"
+          "metric_fr": "Actions préconstruites par secteur dans le catalogue de l'éditeur, citées par son propre dirigeant plutôt que mesurées sur ce déploiement",
+          "value_fr": "plus de 200"
         }
       ],
       "first_seen_date": "2026-08-17",
@@ -25895,7 +26017,8 @@
           "metric": "troubleshooting time reduction",
           "value": "50%",
           "source_type": "vendor_case_study",
-          "metric_fr": "réduction du temps de dépannage"
+          "metric_fr": "réduction du temps de dépannage",
+          "value_fr": "50 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -25927,7 +26050,7 @@
         "observed": 1,
         "locks": [],
         "basis_en": "Coding assistant actively used by about 560 users, more than 80% of the developers, for credit-product development and automated testing, saving 2 to 3 hours a day and cutting time spent troubleshooting specific tasks by 50%. Copilot proposing code a developer reworks, so N1; single vendor case study.",
-        "basis_fr": "Assistant de code utilisé activement par environ 560 personnes, plus de 80% des développeurs, pour le développement produit et les tests automatisés, 2 à 3h économisées par jour et -50% de temps passé à déboguer certaines tâches. Copilote proposant du code retravaillé par le développeur, donc N1 ; une seule étude de cas fournisseur."
+        "basis_fr": "Assistant de code utilisé activement par environ 560 personnes, plus de 80 % des développeurs, pour le développement produit et les tests automatisés, 2 à 3h économisées par jour et -50 % de temps passé à déboguer certaines tâches. Copilote proposant du code retravaillé par le développeur, donc N1 ; une seule étude de cas fournisseur."
       },
       "confidence_reason_fr": "Outil, entreprise, échelle d'adoption et chiffres documentés ; la seule source est un reportage éditeur Microsoft/GitHub. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Génie logiciel",
@@ -26063,7 +26186,8 @@
           "metric": "combine prospects evaluated with Azure AI",
           "value": "300+",
           "source_type": "company_official",
-          "metric_fr": "prospects moissonneuses-batteuses évalués avec Azure AI"
+          "metric_fr": "prospects moissonneuses-batteuses évalués avec Azure AI",
+          "value_fr": "plus de 300"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -26234,7 +26358,8 @@
           "metric": "searches per minute",
           "value": "~400",
           "source_type": "vendor_case_study",
-          "metric_fr": "recherches par minute"
+          "metric_fr": "recherches par minute",
+          "value_fr": "≈400"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -26266,7 +26391,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "AWS AI-based intelligent search assists 1M+ beauty consultants with product searches at ~400 searches/minute. Single vendor case study caps observed at 2; it supports discovery only.",
-        "basis_fr": "Recherche intelligente basée sur l'IA AWS assistant plus d'1M de conseillères beauté (~400 recherches/minute). Une seule étude de cas fournisseur plafonne observed à 2 ; il n'appuie que la découverte."
+        "basis_fr": "Recherche intelligente basée sur l'IA AWS assistant plus d'1 M de conseillères beauté (~400 recherches/minute). Une seule étude de cas fournisseur plafonne observed à 2 ; il n'appuie que la découverte."
       },
       "confidence_reason_fr": "Solution et chiffres issus d'une étude de cas éditeur AWS (marketing) ; davantage un assistant de recherche qu'un agent autonome. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Ventes / outils pour les consultants",
@@ -26443,7 +26568,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "The release announces that the automation will include services such as appointment management for periodic inspections and access to meter reading information, with changes to supply point data left to the future, across 5.5M+ supply points (~70% of Spain's gas consumers). Press release only caps observed at 2.",
-        "basis_fr": "Le communiqué annonce que l'automatisation couvrira des services comme la gestion des rendez-vous d'inspection périodique et l'accès aux données de compteur, la modification des points de fourniture étant renvoyée au futur, sur 5,5M+ points de fourniture (~70% des consommateurs de gaz en Espagne). Communiqué seul, observed plafonne à 2."
+        "basis_fr": "Le communiqué annonce que l'automatisation couvrira des services comme la gestion des rendez-vous d'inspection périodique et l'accès aux données de compteur, la modification des points de fourniture étant renvoyée au futur, sur 5,5 M+ points de fourniture (~70 % des consommateurs de gaz en Espagne). Communiqué seul, observed plafonne à 2."
       },
       "confidence_reason_fr": "L'organisation nommée et la solution éditeur sont claires, mais la seule preuve est un communiqué de presse d'IBM.",
       "department_fr": "Service client",
@@ -26466,7 +26591,8 @@
           "metric": "Share of all customer service handled by the assistant alone",
           "value": "50%",
           "source_type": "press_release",
-          "metric_fr": "Part de l'ensemble du service client traitée par l'assistant seul"
+          "metric_fr": "Part de l'ensemble du service client traitée par l'assistant seul",
+          "value_fr": "50 %"
         },
         {
           "metric": "Complete cases closed per day",
@@ -26536,13 +26662,15 @@
           "metric": "North American employees using the tool in the three months before the one year review",
           "value": "7,000+",
           "source_type": "news_media",
-          "metric_fr": "Collaborateurs nord-américains ayant utilisé l'outil dans les trois mois précédant le bilan d'un an"
+          "metric_fr": "Collaborateurs nord-américains ayant utilisé l'outil dans les trois mois précédant le bilan d'un an",
+          "value_fr": "plus de 7 000"
         },
         {
           "metric": "Prompts generated in that period",
           "value": "230,000+",
           "source_type": "news_media",
-          "metric_fr": "Requêtes générées sur cette période"
+          "metric_fr": "Requêtes générées sur cette période",
+          "value_fr": "plus de 230 000"
         }
       ],
       "first_seen_date": "2026-07-11",
@@ -26759,7 +26887,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "AI chatbot answers common OMNY fare-payment and account questions to reduce call-center volume; a ~$3M contract modification was approved May 2025. It answers and surfaces account info, so N2.",
-        "basis_fr": "Chatbot IA répondant aux questions courantes de paiement et de compte OMNY pour réduire le volume du centre d'appels ; modification de contrat de ~3M$ approuvée en mai 2025. Il répond et restitue des infos de compte, donc N2."
+        "basis_fr": "Chatbot IA répondant aux questions courantes de paiement et de compte OMNY pour réduire le volume du centre d'appels ; modification de contrat de ~3 M$ approuvée en mai 2025. Il répond et restitue des infos de compte, donc N2."
       },
       "confidence_reason_fr": "Autorité de transport nommée et chatbot OMNY nommé avec son éditeur, d'après la presse locale ; le système est décrit comme bogué mais en production.",
       "department_fr": "Paiement des titres / service client",
@@ -26784,7 +26912,8 @@
           "value": "505,000",
           "source_type": "company_official",
           "forecast": true,
-          "metric_fr": "Licences en cours d'attribution dans le cadre d'un plan d'intégration de douze mois, le déploiement complet étant visé pour octobre 2026"
+          "metric_fr": "Licences en cours d'attribution dans le cadre d'un plan d'intégration de douze mois, le déploiement complet étant visé pour octobre 2026",
+          "value_fr": "505 000"
         },
         {
           "metric": "Admin time saved per staff/day (trial)",
@@ -26798,7 +26927,8 @@
           "value": "200,000",
           "source_type": "company_official",
           "forecast": true,
-          "metric_fr": "Utilisateurs intégrés au cours des six premiers mois (objectif)"
+          "metric_fr": "Utilisateurs intégrés au cours des six premiers mois (objectif)",
+          "value_fr": "200 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -27013,7 +27143,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Ambient AI turns patient conversations into draft clinical notes across 28 hospitals and 3M+ patients; the clinician validates every note before it enters the record, so it prepares (N2).",
-        "basis_fr": "L'IA ambiante transforme les conversations en brouillons de comptes rendus dans 28 hôpitaux et 3M+ de patients; le clinicien valide chaque note avant enregistrement, donc N2 (préparation)."
+        "basis_fr": "L'IA ambiante transforme les conversations en brouillons de comptes rendus dans 28 hôpitaux et 3 M+ de patients; le clinicien valide chaque note avant enregistrement, donc N2 (préparation)."
       },
       "confidence_reason_fr": "Organisation nommée et éditeur ou solution nommés confirmés par un communiqué de presse de l'entreprise et par plusieurs médias, octobre 2025.",
       "department_fr": "Opérations cliniques / documentation médicale",
@@ -27158,7 +27288,8 @@
           "metric": "Tier-1 inquiries resolved by the AI assistant",
           "value": "55%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Demandes de niveau 1 résolues par l'assistant IA"
+          "metric_fr": "Demandes de niveau 1 résolues par l'assistant IA",
+          "value_fr": "55 %"
         },
         {
           "metric": "Monthly chats handled",
@@ -27463,7 +27594,8 @@
           "metric": "employees given access globally",
           "value": "30,000",
           "source_type": "company_official",
-          "metric_fr": "collaborateurs ayant reçu un accès dans le monde"
+          "metric_fr": "collaborateurs ayant reçu un accès dans le monde",
+          "value_fr": "30 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -27525,7 +27657,8 @@
           "metric": "Customer satisfaction vs human replies",
           "value": "76% vs 72%",
           "source_type": "company_official",
-          "metric_fr": "Satisfaction client contre réponses humaines"
+          "metric_fr": "Satisfaction client contre réponses humaines",
+          "value_fr": "76 % contre 72 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -27568,7 +27701,7 @@
           "supervision"
         ],
         "basis_en": "≈8,000 straightforward emails a week answered autonomously, every reply labelled, escalation on demand, satisfaction measured against humans (76% vs 72%): the rare case whose bounds are public. The autonomy itself stays informational: answering is not executing. Observed N2 with the locks already documented.",
-        "basis_fr": "≈8 000 courriels simples par semaine traités en autonomie, chaque réponse étiquetée, escalade à la demande, satisfaction mesurée contre les humains (76 % vs 72 %) : le cas rare dont les bornes sont publiques. L'autonomie reste informationnelle : répondre n'est pas exécuter. Observé N2, verrous déjà documentés."
+        "basis_fr": "≈8 000 courriels simples par semaine traités en autonomie, chaque réponse étiquetée, escalade à la demande, satisfaction mesurée contre les humains (76 % contre 72 %) : le cas rare dont les bornes sont publiques. L'autonomie reste informationnelle : répondre n'est pas exécuter. Observé N2, verrous déjà documentés."
       },
       "confidence_reason_fr": "Annonce de l'entreprise reprise par la presse tech ; des chiffres portant sur un essai de trois mois, la fiche est donc enregistrée comme un pilote avec son propre repère de satisfaction.",
       "department_fr": "Service client",
@@ -27662,7 +27795,8 @@
           "metric": "Inquiries resolved without human intervention",
           "value": "≈70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Demandes résolues sans intervention humaine"
+          "metric_fr": "Demandes résolues sans intervention humaine",
+          "value_fr": "≈70 %"
         }
       ],
       "first_seen_date": "2026-07-11",
@@ -27902,7 +28036,8 @@
           "metric": "Share of restaurant web queries handled after three weeks",
           "value": "73%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Part des requêtes web des restaurants traitée après trois semaines"
+          "metric_fr": "Part des requêtes web des restaurants traitée après trois semaines",
+          "value_fr": "73 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -28234,7 +28369,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Member-facing agent pulls records and benefits to explain medications, results and symptoms and handle refills for 2.1M members; primarily answers with human-validated actions, so N2.",
-        "basis_fr": "Agent adhérent qui exploite dossiers et garanties pour expliquer médicaments, résultats et symptômes et gérer les renouvellements pour 2,1M d'adhérents; principalement des réponses avec actions validées, donc N2."
+        "basis_fr": "Agent adhérent qui exploite dossiers et garanties pour expliquer médicaments, résultats et symptômes et gérer les renouvellements pour 2,1 M d'adhérents; principalement des réponses avec actions validées, donc N2."
       },
       "confidence_reason_fr": "Agent nommé confirmé par le blog IA d'Oscar et par un communiqué aux relations investisseurs.",
       "department_fr": "Expérience des adhérents",
@@ -28298,7 +28433,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Pilot conversational shopping assistant searches 18M+ products by text/voice plus a service assistant on orders, delivery, returns and invoices; guided discovery and service validated by users, N2.",
-        "basis_fr": "Assistant d'achat conversationnel en pilote sur 18M+ de produits par texte/voix plus un assistant de service (commandes, livraison, retours, factures); découverte guidée et service validés, N2."
+        "basis_fr": "Assistant d'achat conversationnel en pilote sur 18 M+ de produits par texte/voix plus un assistant de service (commandes, livraison, retours, factures); découverte guidée et service validés, N2."
       },
       "confidence_reason_fr": "Enseigne nommée et assistant nommé fondé sur Gemini ; stade de bêta, corroboré par la presse spécialisée et par le groupe Otto.",
       "department_fr": "E-commerce / service client",
@@ -28456,7 +28591,8 @@
           "metric": "Labor hours saved",
           "value": "~35,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Heures de travail économisées"
+          "metric_fr": "Heures de travail économisées",
+          "value_fr": "≈35 000"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -28512,19 +28648,22 @@
           "metric": "Employees covered in Japan",
           "value": "12,500",
           "source_type": "news_media",
-          "metric_fr": "Collaborateurs couverts au Japon"
+          "metric_fr": "Collaborateurs couverts au Japon",
+          "value_fr": "12 500"
         },
         {
           "metric": "Questions asked per day",
           "value": "≈5,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Questions posées par jour"
+          "metric_fr": "Questions posées par jour",
+          "value_fr": "≈5 000"
         },
         {
           "metric": "Annual working hours saved (2024)",
           "value": "448,000",
           "source_type": "other",
-          "metric_fr": "Heures de travail économisées par an (2024)"
+          "metric_fr": "Heures de travail économisées par an (2024)",
+          "value_fr": "448 000"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -28594,13 +28733,15 @@
           "metric": "Customer cases the agents deflect autonomously",
           "value": "60%",
           "source_type": "press_release",
-          "metric_fr": "Dossiers clients déviés de façon autonome par les agents"
+          "metric_fr": "Dossiers clients déviés de façon autonome par les agents",
+          "value_fr": "60 %"
         },
         {
           "metric": "Net promoter score improvement with agent first service",
           "value": "10%",
           "source_type": "press_release",
-          "metric_fr": "Amélioration du score de recommandation avec un service assuré d'abord par l'agent"
+          "metric_fr": "Amélioration du score de recommandation avec un service assuré d'abord par l'agent",
+          "value_fr": "10 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -28766,7 +28907,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "LLM safety-net copilot flags history-taking, diagnostic and treatment errors during consultations, cutting diagnostic errors 16% and treatment errors 13% across 39,849 visits; it alerts clinicians who decide, so N2.",
-        "basis_fr": "Copilote filet de sécurité LLM qui signale erreurs d'anamnèse, de diagnostic et de traitement en consultation, réduisant de 16% et 13% les erreurs sur 39 849 visites; il alerte le clinicien qui décide, donc N2."
+        "basis_fr": "Copilote filet de sécurité LLM qui signale erreurs d'anamnèse, de diagnostic et de traitement en consultation, réduisant de 16 % et 13 % les erreurs sur 39 849 visites; il alerte le clinicien qui décide, donc N2."
       },
       "confidence_reason_fr": "Un outil nommé, étayé par une étude publiée en conditions réelles et couvert par des médias indépendants ; les trois chiffres portés ici viennent tous de la page de l'éditeur, et la couverture de presse cadre l'étude autrement, en donnant environ 20 000 visites dans chaque bras sur 16 cliniques.",
       "department_fr": "Aide à la décision clinique en soins primaires",
@@ -28936,7 +29077,8 @@
           "metric": "Workers supported",
           "value": "100,000+",
           "source_type": "company_official",
-          "metric_fr": "Travailleurs accompagnés"
+          "metric_fr": "Travailleurs accompagnés",
+          "value_fr": "plus de 100 000"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -28993,7 +29135,8 @@
           "metric": "Reservoir modeling stage duration",
           "value": "-80%",
           "source_type": "news_media",
-          "metric_fr": "Durée de l'étape de modélisation de réservoir"
+          "metric_fr": "Durée de l'étape de modélisation de réservoir",
+          "value_fr": "-80 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -29099,7 +29242,8 @@
           "metric": "expanded collaboration value",
           "value": "$610M",
           "source_type": "press_release",
-          "metric_fr": "valeur de la collaboration élargie"
+          "metric_fr": "valeur de la collaboration élargie",
+          "value_fr": "610 M$"
         },
         {
           "metric": "preclinical milestones",
@@ -29145,7 +29289,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Generative-chemistry platform performs synthesis-aware design of small molecules and ADC payloads under a $610M expanded collaboration; it proposes and analyses candidates chemists validate, so N2.",
-        "basis_fr": "Plateforme de chimie générative pour la conception synthèse-consciente de petites molécules et charges d'ADC dans une collaboration élargie à 610M$; elle propose et analyse des candidats validés par les chimistes, donc N2."
+        "basis_fr": "Plateforme de chimie générative pour la conception synthèse-consciente de petites molécules et charges d'ADC dans une collaboration élargie à 610 M$; elle propose et analyse des candidats validés par les chimistes, donc N2."
       },
       "confidence_reason_fr": "Entreprise nommée, plateforme nommée (Proton) et éditeur (PostEra) confirmés ; le déploiement est une collaboration nommée et active, janvier 2025.",
       "department_fr": "Découverte de médicaments / R&D",
@@ -29223,7 +29367,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "AI service representatives handle 1,702M services (~80% of all customer service) with ~90M monthly active customers and an AI Doctor at 95.1% accuracy; at this scale agents execute and resolve service within bounds, reaching N3.",
-        "basis_fr": "Les représentants IA traitent 1 702 millions de services (~80% du service client) avec ~90M de clients actifs mensuels et un AI Doctor à 95,1% de précision; à cette échelle les agents exécutent et résolvent le service, donc N3."
+        "basis_fr": "Les représentants IA traitent 1 702 millions de services (~80 % du service client) avec ~90 M de clients actifs mensuels et un AI Doctor à 95,1 % de précision; à cette échelle les agents exécutent et résolvent le service, donc N3."
       },
       "confidence_reason_fr": "Organisation nommée avec plusieurs agents IA nommés et des chiffres précis, confirmés dans la publication des résultats 2025 de Ping An elle-même.",
       "department_fr": "Service client / sinistres / santé",
@@ -29247,7 +29391,8 @@
           "metric": "Safety evaluations in the AI readiness audit the vendor credits to Pinterest",
           "value": "300+",
           "source_type": "vendor_case_study",
-          "metric_fr": "Évaluations de sécurité dans l'audit de maturité IA que l'éditeur attribue à Pinterest"
+          "metric_fr": "Évaluations de sécurité dans l'audit de maturité IA que l'éditeur attribue à Pinterest",
+          "value_fr": "plus de 300"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -29366,7 +29511,8 @@
           "metric": "Estimated annual saving in administrative overhead, per 5,000 patients",
           "value": "$80,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Économie annuelle estimée sur les frais administratifs, pour 5 000 patients"
+          "metric_fr": "Économie annuelle estimée sur les frais administratifs, pour 5 000 patients",
+          "value_fr": "80 000 $"
         }
       ],
       "vendor": "Salesforce",
@@ -29423,7 +29569,8 @@
           "metric": "Average A1C (blood sugar marker) change in a 50-patient rural Louisiana pilot over 12 weeks",
           "value": "9.6% to 6.4%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Évolution moyenne de l'A1C (marqueur de glycémie) dans un pilote rural de Louisiane auprès de 50 patients sur 12 semaines"
+          "metric_fr": "Évolution moyenne de l'A1C (marqueur de glycémie) dans un pilote rural de Louisiane auprès de 50 patients sur 12 semaines",
+          "value_fr": "9,6 % à 6,4 %"
         }
       ],
       "first_seen_date": "2026-08-31",
@@ -29462,7 +29609,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Salesforce's case study credits Agentforce with automating routine patient communication and scheduling in Precina's diabetes program, alongside a reported A1C drop from 9.6% to 6.4% in a 50-patient pilot; vendor-only evidence caps observed at N2 and the clinical result reflects the program, not the agent alone.",
-        "basis_fr": "Le cas client Salesforce attribue à Agentforce l'automatisation de la communication patient et de la prise de rendez-vous dans le programme diabète de Precina, avec une baisse d'HbA1c de 9,6% à 6,4% sur un pilote de 50 patients ; une preuve uniquement éditeur plafonne l'observé à N2, et le résultat clinique reflète le programme, pas seulement l'agent."
+        "basis_fr": "Le cas client Salesforce attribue à Agentforce l'automatisation de la communication patient et de la prise de rendez-vous dans le programme diabète de Precina, avec une baisse d'HbA1c de 9,6 % à 6,4 % sur un pilote de 50 patients ; une preuve uniquement éditeur plafonne l'observé à N2, et le résultat clinique reflète le programme, pas seulement l'agent."
       },
       "confidence_reason_fr": "Entreprise nommée et plateforme nommée, avec un chiffre précis issu d'un pilote clinique, mais toutes les sources trouvées relèvent des études de cas de Salesforce ; le résultat sur l'A1C reflète le programme de soins plus large de Precina, et non l'agent seul, et il est plafonné en attendant une confirmation indépendante.",
       "department_fr": "Relation avec les patients",
@@ -29700,7 +29847,8 @@
           "metric": "first-time users reporting it answered their questions",
           "value": "~85%",
           "source_type": "news_media",
-          "metric_fr": "nouveaux utilisateurs déclarant qu'il a répondu à leurs questions"
+          "metric_fr": "nouveaux utilisateurs déclarant qu'il a répondu à leurs questions",
+          "value_fr": "≈85 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -29732,7 +29880,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "AI assistant generates life-insurance underwriting quotes in minutes (vs days) and surfaces product details and forms, with ~85% of first-time users satisfied; it prepares quotes professionals validate, so N2.",
-        "basis_fr": "Assistant IA générant des devis de tarification vie en minutes (au lieu de jours) et exposant détails produits et formulaires, ~85% des primo-utilisateurs satisfaits; il prépare des devis validés par les professionnels, donc N2."
+        "basis_fr": "Assistant IA générant des devis de tarification vie en minutes (au lieu de jours) et exposant détails produits et formulaires, ~85 % des primo-utilisateurs satisfaits; il prépare des devis validés par les professionnels, donc N2."
       },
       "confidence_reason_fr": "Organisation nommée et outil nommé (Just Ask), avec des chiffres confirmés par récupération directe de la source ; un seul média primaire.",
       "department_fr": "Souscription / distribution",
@@ -29870,7 +30018,8 @@
           "metric": "faster workflow build vs traditional",
           "value": "up to 10x",
           "source_type": "company_official",
-          "metric_fr": "construction de flux plus rapide qu'en méthode traditionnelle"
+          "metric_fr": "construction de flux plus rapide qu'en méthode traditionnelle",
+          "value_fr": "jusqu'à 10×"
         },
         {
           "metric": "AI agents deployed across the firm for specific tasks",
@@ -30452,25 +30601,29 @@
           "metric": "Time to purchase with AI Concierge (Jan 2026 A/B vs standard search)",
           "value": "−43%",
           "source_type": "company_official",
-          "metric_fr": "Délai jusqu'à l'achat avec AI Concierge (test A/B de janvier 2026 face à la recherche standard)"
+          "metric_fr": "Délai jusqu'à l'achat avec AI Concierge (test A/B de janvier 2026 face à la recherche standard)",
+          "value_fr": "−43 %"
         },
         {
           "metric": "Average order value with AI Concierge (Jan 2026 A/B)",
           "value": "+41%",
           "source_type": "company_official",
-          "metric_fr": "Panier moyen avec AI Concierge (A/B de janvier 2026)"
+          "metric_fr": "Panier moyen avec AI Concierge (A/B de janvier 2026)",
+          "value_fr": "+41 %"
         },
         {
           "metric": "Purchase decision time, first six months (July 2026 disclosure)",
           "value": "−41%",
           "source_type": "news_media",
-          "metric_fr": "Délai de décision d'achat, six premiers mois (communication de juillet 2026)"
+          "metric_fr": "Délai de décision d'achat, six premiers mois (communication de juillet 2026)",
+          "value_fr": "−41 %"
         },
         {
           "metric": "Average order value, first six months (July 2026 disclosure)",
           "value": "+17%",
           "source_type": "news_media",
-          "metric_fr": "Panier moyen, six premiers mois (publication de juillet 2026)"
+          "metric_fr": "Panier moyen, six premiers mois (publication de juillet 2026)",
+          "value_fr": "+17 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -30658,7 +30811,8 @@
           "metric": "Applications delivered successfully in the first month",
           "value": "62%",
           "source_type": "news_media",
-          "metric_fr": "Applications livrées avec succès le premier mois"
+          "metric_fr": "Applications livrées avec succès le premier mois",
+          "value_fr": "62 %"
         },
         {
           "metric": "Conversion of validated profiles in self triage",
@@ -30887,14 +31041,16 @@
           "value": "10%",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Hausse attendue de la prospection et des réponses"
+          "metric_fr": "Hausse attendue de la prospection et des réponses",
+          "value_fr": "10 %"
         },
         {
           "metric": "Anticipated admin time decrease",
           "value": "10%",
           "source_type": "vendor_case_study",
           "forecast": true,
-          "metric_fr": "Baisse attendue du temps administratif"
+          "metric_fr": "Baisse attendue du temps administratif",
+          "value_fr": "10 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -30926,7 +31082,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Pilot Agentforce agent summarises partner histories and delivers insights for fundraising with anticipated 10% outreach and admin gains; vendor case study, forward-looking, prepares outreach.",
-        "basis_fr": "Agent Agentforce en pilote qui résume les historiques partenaires et fournit des analyses pour la collecte avec des gains anticipés de 10%; étude de cas fournisseur, prospectif, prépare la prospection."
+        "basis_fr": "Agent Agentforce en pilote qui résume les historiques partenaires et fournit des analyses pour la collecte avec des gains anticipés de 10 %; étude de cas fournisseur, prospectif, prépare la prospection."
       },
       "confidence_reason_fr": "Organisation nommée et plateforme nommée (Agentforce) confirmées par le blog de Salesforce ; les résultats sont attendus et viennent de l'éditeur. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Collecte de fonds / développement",
@@ -31070,7 +31226,8 @@
           "value": "80%",
           "source_type": "press_release",
           "metric_fr": "Réduction du travail manuel estimée par l'entreprise, non un résultat mesuré",
-          "off_deployment": true
+          "off_deployment": true,
+          "value_fr": "80 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -31102,7 +31259,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Agentspace contract-analysis agents span 25 hospitals and 400 insurers with an 80% cut in manual effort; press-release only, a legal/compliance analysis aid capped at prepare-level.",
-        "basis_fr": "Agents d'analyse de contrats Agentspace couvrant 25 hôpitaux et 400 assureurs, -80% d'effort manuel; communiqué uniquement, aide juridique/conformité plafonnée au niveau préparation."
+        "basis_fr": "Agents d'analyse de contrats Agentspace couvrant 25 hôpitaux et 400 assureurs, -80 % d'effort manuel; communiqué uniquement, aide juridique/conformité plafonnée au niveau préparation."
       },
       "confidence_reason_fr": "Plateforme, entreprise et chiffre issus d'un communiqué de presse éditeur de Google Cloud ; source unique. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Gestion des contrats / opérations",
@@ -31126,19 +31283,22 @@
           "metric": "ROI in first four months",
           "value": "517%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Retour sur investissement sur les quatre premiers mois"
+          "metric_fr": "Retour sur investissement sur les quatre premiers mois",
+          "value_fr": "517 %"
         },
         {
           "metric": "authorization processing time reduction",
           "value": "66%",
           "source_type": "vendor_case_study",
-          "metric_fr": "réduction du délai de traitement des autorisations"
+          "metric_fr": "réduction du délai de traitement des autorisations",
+          "value_fr": "66 %"
         },
         {
           "metric": "surgery start-time reduction",
           "value": "33%",
           "source_type": "vendor_case_study",
-          "metric_fr": "réduction du délai de démarrage des interventions"
+          "metric_fr": "réduction du délai de démarrage des interventions",
+          "value_fr": "33 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -31542,7 +31702,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "In-app assistant covers spending analysis, investment tracking, subscription management, card freezing and travel support for 13M UK customers; mostly informs, with user-driven account actions validated on request.",
-        "basis_fr": "Assistant in-app couvrant analyse des dépenses, suivi des investissements, gestion des abonnements, blocage de carte et support voyage pour 13M de clients UK; surtout informatif, avec actions sur compte pilotées par l'utilisateur à la demande."
+        "basis_fr": "Assistant in-app couvrant analyse des dépenses, suivi des investissements, gestion des abonnements, blocage de carte et support voyage pour 13 M de clients UK; surtout informatif, avec actions sur compte pilotées par l'utilisateur à la demande."
       },
       "confidence_reason_fr": "Fintech nommée et assistant nommé (AIR), en cours de déploiement auprès des clients selon plusieurs articles de presse spécialisée.",
       "department_fr": "Banque de détail / produit",
@@ -31648,7 +31808,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Decagon support agent connected to internal APIs resolves conversations, lifting chat deflection from 38% to over 50%; vendor case study caps delegation at prepare/answer with account actions.",
-        "basis_fr": "Agent de support Decagon connecté aux API internes qui résout des conversations, portant le deflection de 38% à plus de 50%; l'étude de cas fournisseur plafonne la délégation au niveau préparation/réponse avec actions sur compte."
+        "basis_fr": "Agent de support Decagon connecté aux API internes qui résout des conversations, portant le deflection de 38 % à plus de 50 %; l'étude de cas fournisseur plafonne la délégation au niveau préparation/réponse avec actions sur compte."
       },
       "confidence_reason_fr": "Une seule étude de cas éditeur constitue la seule preuve.",
       "department_fr": "Support client",
@@ -31678,13 +31838,15 @@
           "metric": "Sales chats resolved on first contact (Drive & Control)",
           "value": "76%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Conversations commerciales résolues au premier contact (Drive & Control)"
+          "metric_fr": "Conversations commerciales résolues au premier contact (Drive & Control)",
+          "value_fr": "76 %"
         },
         {
           "metric": "AI agents deployed internally/externally",
           "value": "90+",
           "source_type": "vendor_case_study",
-          "metric_fr": "Agents IA déployés en interne et en externe"
+          "metric_fr": "Agents IA déployés en interne et en externe",
+          "value_fr": "plus de 90"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -31716,7 +31878,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Bosch runs 90+ Cognigy agents including ROB HR assistant supporting 400,000 employees in Teams and a contact-centre Agent Copilot (76% first-contact resolution); HR self-service and agent-assist, vendor case study caps at N2.",
-        "basis_fr": "Bosch exploite plus de 90 agents Cognigy dont l'assistant RH ROB pour 400 000 employés dans Teams et un Agent Copilot en centre de contact (76% de résolution au premier contact); self-service RH et assistance agent, étude de cas fournisseur plafonnée à N2."
+        "basis_fr": "Bosch exploite plus de 90 agents Cognigy dont l'assistant RH ROB pour 400 000 employés dans Teams et un Agent Copilot en centre de contact (76 % de résolution au premier contact); self-service RH et assistance agent, étude de cas fournisseur plafonnée à N2."
       },
       "confidence_reason_fr": "Entreprise nommée et agents nommés, mais la preuve est une étude de cas éditeur (Cognigy).",
       "department_fr": "RH / support client",
@@ -31789,7 +31951,8 @@
           "metric": "purchase agreements with EMD processed by the agent",
           "value": "80%",
           "source_type": "press_release",
-          "metric_fr": "contrats d'achat avec dépôt de garantie traités par l'agent"
+          "metric_fr": "contrats d'achat avec dépôt de garantie traités par l'agent",
+          "value_fr": "80 %"
         },
         {
           "metric": "hours saved annually",
@@ -31835,7 +31998,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Rocket Logic automatically verifies documentation and traces earnest-money-deposit funds inside the loan-origination system, processing 80% of EMD purchase agreements and saving nearly 20,000 hours yearly; disclosed via press release and earnings call, so it executes and commits within bounds.",
-        "basis_fr": "Rocket Logic vérifie automatiquement les documents et trace les fonds de dépôt de garantie dans le système d'origination, traitant 80% des accords d'achat avec EMD et économisant près de 20 000 heures par an; divulgué via communiqué et résultats, donc exécute et engage dans un cadre défini."
+        "basis_fr": "Rocket Logic vérifie automatiquement les documents et trace les fonds de dépôt de garantie dans le système d'origination, traitant 80 % des accords d'achat avec EMD et économisant près de 20 000 heures par an; divulgué via communiqué et résultats, donc exécute et engage dans un cadre défini."
       },
       "confidence_reason_fr": "Prêteur nommé et plateforme nommée (Rocket Logic) confirmés par un communiqué de presse de l'entreprise et par ses résultats trimestriels, même si les chiffres sont déclarés par elle.",
       "department_fr": "Opérations de crédit immobilier",
@@ -31914,7 +32077,8 @@
           "metric": "Campaign ready assets the creative teams can now produce",
           "value": "up to 200,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Contenus prêts pour campagne que les équipes créatives peuvent désormais produire"
+          "metric_fr": "Contenus prêts pour campagne que les équipes créatives peuvent désormais produire",
+          "value_fr": "jusqu'à 200 000"
         }
       ],
       "company": "RTL Deutschland",
@@ -32359,7 +32523,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "In-house Gauss2 models serve ~60% of the global workforce as productivity agents for drafting, translation and coding, plus a dedicated DS Assistant for the chip division; employees validate outputs, so it prepares (N2).",
-        "basis_fr": "Les modèles internes Gauss2 servent ~60% des effectifs mondiaux comme agents de productivité (rédaction, traduction, code), avec un DS Assistant dédié à la division semi-conducteurs; les employés valident, donc N2 (préparation)."
+        "basis_fr": "Les modèles internes Gauss2 servent ~60 % des effectifs mondiaux comme agents de productivité (rédaction, traduction, code), avec un DS Assistant dédié à la division semi-conducteurs; les employés valident, donc N2 (préparation)."
       },
       "confidence_reason_fr": "Modèles internes nommés et déploiement interne confirmés par plusieurs médias, même s'il s'agit de presse plutôt que d'un communiqué de l'entreprise.",
       "department_fr": "Entreprise / R&D",
@@ -32462,7 +32626,8 @@
           "value": "85%",
           "source_type": "news_media",
           "metric_fr": "Utilisateurs actifs hebdomadaires, programme Copilot dans son ensemble",
-          "off_deployment": true
+          "off_deployment": true,
+          "value_fr": "85 %"
         }
       ],
       "sources": [
@@ -32818,7 +32983,8 @@
           "metric": "engineering time reduction",
           "value": "up to 50%",
           "source_type": "press_release",
-          "metric_fr": "réduction du temps d'ingénierie"
+          "metric_fr": "réduction du temps d'ingénierie",
+          "value_fr": "jusqu'à 50 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -32857,7 +33023,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Industrial copilot assists manufacturing engineering with diagnosis and intervention/planning suggestions (up to 50% engineering time claimed); announced and press-based, engineers act, so N2.",
-        "basis_fr": "Le copilote industriel assiste l'ingénierie de production par diagnostic et suggestions d'intervention/planification (jusqu'à 50% de temps revendiqué); annoncé et basé sur communiqué, les ingénieurs agissent, donc N2."
+        "basis_fr": "Le copilote industriel assiste l'ingénierie de production par diagnostic et suggestions d'intervention/planification (jusqu'à 50 % de temps revendiqué); annoncé et basé sur communiqué, les ingénieurs agissent, donc N2."
       },
       "confidence_reason_fr": "La capacité nommée et l'éditeur sont clairs, mais la preuve est un communiqué de presse de l'entreprise et les chiffres sont rapportés par l'éditeur.",
       "department_fr": "Production / automatisation industrielle",
@@ -32987,7 +33153,8 @@
           "metric": "Agents developed by employees, which the source calls low-level AI agents",
           "value": "3,100",
           "source_type": "news_media",
-          "metric_fr": "Agents développés par les collaborateurs, que la source appelle des agents IA de bas niveau"
+          "metric_fr": "Agents développés par les collaborateurs, que la source appelle des agents IA de bas niveau",
+          "value_fr": "3 100"
         },
         {
           "metric": "Employees trained in agentic AI",
@@ -33000,7 +33167,8 @@
           "metric": "Daily engagement among the 1,210 holders of a Copilot Premium licence",
           "value": "98%",
           "source_type": "news_media",
-          "metric_fr": "Usage quotidien parmi les 1 210 détenteurs d'une licence Copilot Premium"
+          "metric_fr": "Usage quotidien parmi les 1 210 détenteurs d'une licence Copilot Premium",
+          "value_fr": "98 %"
         }
       ],
       "sources": [
@@ -33150,7 +33318,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Windsurf agentic coding rolled out to ~7,000 engineers with ~10% productivity gain; it generates and helps review/test code that engineers validate, so N2.",
-        "basis_fr": "Windsurf, codage agentique déployé à ~7 000 ingénieurs avec ~10% de gain de productivité; il génère et aide à relire/tester le code validé par les ingénieurs, donc N2."
+        "basis_fr": "Windsurf, codage agentique déployé à ~7 000 ingénieurs avec ~10 % de gain de productivité; il génère et aide à relire/tester le code validé par les ingénieurs, donc N2."
       },
       "confidence_reason_fr": "Entreprise nommée, outil nommé, échelle et chiffre rapportés par un média tech indépendant.",
       "department_fr": "Ingénierie",
@@ -33659,7 +33827,8 @@
           "metric": "SCDF officers NEXA is deployed to",
           "value": "6,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "agents de la SCDF auprès desquels NEXA est déployé"
+          "metric_fr": "agents de la SCDF auprès desquels NEXA est déployé",
+          "value_fr": "6 000"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -35191,13 +35360,15 @@
           "metric": "professionals onboarded",
           "value": "1,000+",
           "source_type": "press_release",
-          "metric_fr": "professionnels intégrés"
+          "metric_fr": "professionnels intégrés",
+          "value_fr": "plus de 1 000"
         },
         {
           "metric": "specializations",
           "value": "100+",
           "source_type": "press_release",
-          "metric_fr": "spécialisations"
+          "metric_fr": "spécialisations",
+          "value_fr": "plus de 100"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -35253,19 +35424,22 @@
           "metric": "Routing accuracy",
           "value": "96%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Précision d'acheminement"
+          "metric_fr": "Précision d'acheminement",
+          "value_fr": "96 %"
         },
         {
           "metric": "Faster at addressing concerns",
           "value": "60%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Plus rapide pour traiter les préoccupations"
+          "metric_fr": "Plus rapide pour traiter les préoccupations",
+          "value_fr": "60 %"
         },
         {
           "metric": "Callers rating AI agent 4 or 5 out of 5",
           "value": "73%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Appelants notant l'agent IA 4 ou 5 sur 5"
+          "metric_fr": "Appelants notant l'agent IA 4 ou 5 sur 5",
+          "value_fr": "73 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -35297,7 +35471,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Voice agent replaces the IVR, understands callers in natural language and routes them across divisions at 96% routing accuracy; it triages and directs to humans rather than committing account actions. Vendor case study only caps autonomy at N2.",
-        "basis_fr": "L'agent vocal remplace le SVI, comprend les appelants en langage naturel et les oriente entre divisions avec 96% de précision de routage; il trie et dirige vers des humains sans engager d'actions. Source uniquement vendeur, plafond N2."
+        "basis_fr": "L'agent vocal remplace le SVI, comprend les appelants en langage naturel et les oriente entre divisions avec 96 % de précision de routage; il trie et dirige vers des humains sans engager d'actions. Source uniquement vendeur, plafond N2."
       },
       "confidence_reason_fr": "Entreprise nommée et solution nommée, mais la seule preuve est une étude de cas marketing éditeur (Parloa).",
       "department_fr": "Relation client",
@@ -36209,19 +36383,22 @@
           "metric": "Agents reporting increased effectiveness (One Sentence Summary pilot)",
           "value": "90%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Conseillers déclarant une efficacité accrue (pilote One Sentence Summary)"
+          "metric_fr": "Conseillers déclarant une efficacité accrue (pilote One Sentence Summary)",
+          "value_fr": "90 %"
         },
         {
           "metric": "Reduction in call follow-ups",
           "value": "20%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Réduction des rappels après appel"
+          "metric_fr": "Réduction des rappels après appel",
+          "value_fr": "20 %"
         },
         {
           "metric": "Agents reporting positive customer-interaction impact (Ask Telstra pilot)",
           "value": "80%+",
           "source_type": "vendor_case_study",
-          "metric_fr": "Conseillers déclarant un effet positif sur les échanges clients (pilote Ask Telstra)"
+          "metric_fr": "Conseillers déclarant un effet positif sur les échanges clients (pilote Ask Telstra)",
+          "value_fr": "plus de 80 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -36530,13 +36707,15 @@
           "metric": "Engagement rate",
           "value": "86%",
           "source_type": "press_release",
-          "metric_fr": "Taux d'engagement"
+          "metric_fr": "Taux d'engagement",
+          "value_fr": "86 %"
         },
         {
           "metric": "Interactions resolved by the agent alone",
           "value": "20%",
           "source_type": "press_release",
-          "metric_fr": "Interactions résolues par l'agent seul"
+          "metric_fr": "Interactions résolues par l'agent seul",
+          "value_fr": "20 %"
         },
         {
           "metric": "Fan accounts unified into SpursID profiles",
@@ -36608,7 +36787,8 @@
           "metric": "powertrain engineers with access",
           "value": "~800",
           "source_type": "vendor_case_study",
-          "metric_fr": "ingénieurs groupe motopropulseur disposant d'un accès"
+          "metric_fr": "ingénieurs groupe motopropulseur disposant d'un accès",
+          "value_fr": "≈800"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -36720,7 +36900,8 @@
           "metric": "Queries handled to completion, the rest connected to the customer service team",
           "value": "88%",
           "source_type": "news_media",
-          "metric_fr": "Requêtes traitées jusqu'au bout, les autres étant mises en relation avec l'équipe du service client"
+          "metric_fr": "Requêtes traitées jusqu'au bout, les autres étant mises en relation avec l'équipe du service client",
+          "value_fr": "88 %"
         },
         {
           "metric": "Availability",
@@ -36845,19 +37026,22 @@
           "metric": "AI-assisted order volume growth (YoY)",
           "value": "≈+400%",
           "source_type": "press_release",
-          "metric_fr": "Croissance du volume de commandes assistées par l'IA (en glissement annuel)"
+          "metric_fr": "Croissance du volume de commandes assistées par l'IA (en glissement annuel)",
+          "value_fr": "≈+400 %"
         },
         {
           "metric": "Growth in use of core TripGenie tools (YoY)",
           "value": "≈+300%",
           "source_type": "press_release",
-          "metric_fr": "Croissance de l'usage des outils TripGenie principaux (en glissement annuel)"
+          "metric_fr": "Croissance de l'usage des outils TripGenie principaux (en glissement annuel)",
+          "value_fr": "≈+300 %"
         },
         {
           "metric": "Clicks saved by hotel-comparison feature",
           "value": "-80%",
           "source_type": "press_release",
-          "metric_fr": "Clics évités par la comparaison d'hôtels"
+          "metric_fr": "Clics évités par la comparaison d'hôtels",
+          "value_fr": "-80 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -37604,7 +37788,8 @@
           "metric": "Conversations opened by the agent and closed in under 30 minutes",
           "value": "73%",
           "source_type": "news_media",
-          "metric_fr": "Conversations ouvertes par l'agent et closes en moins de 30 minutes"
+          "metric_fr": "Conversations ouvertes par l'agent et closes en moins de 30 minutes",
+          "value_fr": "73 %"
         }
       ],
       "sources": [
@@ -37716,7 +37901,8 @@
           "metric": "Orders passing through with no manual work, in the pilot markets",
           "value": "95%",
           "source_type": "news_media",
-          "metric_fr": "Commandes passant sans travail manuel, sur les marchés pilotes"
+          "metric_fr": "Commandes passant sans travail manuel, sur les marchés pilotes",
+          "value_fr": "95 %"
         },
         {
           "metric": "Refund claim settlement",
@@ -37818,7 +38004,8 @@
           "metric": "live AI models in operation",
           "value": "80+",
           "source_type": "news_media",
-          "metric_fr": "modèles d'IA en production"
+          "metric_fr": "modèles d'IA en production",
+          "value_fr": "plus de 80"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -38195,7 +38382,8 @@
           "metric": "inbound member questions contained without human escalation",
           "value": "~78%",
           "source_type": "other",
-          "metric_fr": "questions entrantes d'adhérents traitées sans escalade humaine"
+          "metric_fr": "questions entrantes d'adhérents traitées sans escalade humaine",
+          "value_fr": "≈78 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -38234,7 +38422,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Member-facing virtual assistant contains ~78% of inbound insurance and banking questions without human escalation; it answers and informs rather than executing, so it stays at N2.",
-        "basis_fr": "Assistant virtuel pour membres qui contient environ 78% des questions assurance et banque sans escalade humaine; il répond et informe sans exécuter, donc N2."
+        "basis_fr": "Assistant virtuel pour membres qui contient environ 78 % des questions assurance et banque sans escalade humaine; il répond et informe sans exécuter, donc N2."
       },
       "confidence_reason_fr": "Assureur nommé et assistant nommé (Eva) sont documentés, mais Eva est antérieure à l'IA générative et le chiffre de traitement sans escalade vient d'un blog tiers. La chaîne des éditeurs est plus mince qu'elle n'y paraît : Nuance comme constructeur en 2013, et l'extension à IBM watsonx et Google Gemini, ne viennent que de ce même blog tiers, qui est la publication marketing d'une entreprise d'IA. L'article de la MIT Sloan Management Review ne nomme aucun des trois, et ne nomme pas Eva.",
       "department_fr": "Service client",
@@ -38364,7 +38552,8 @@
           "metric": "Sales through the 28,000-person service team since deployment",
           "value": "+≈40%",
           "source_type": "news_media",
-          "metric_fr": "Ventes réalisées par l'équipe de service de 28 000 personnes depuis le déploiement"
+          "metric_fr": "Ventes réalisées par l'équipe de service de 28 000 personnes depuis le déploiement",
+          "value_fr": "+≈40 %"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -38427,7 +38616,8 @@
           "metric": "Weekly use among staff who have access",
           "value": "67.5%",
           "source_type": "news_media",
-          "metric_fr": "Usage hebdomadaire parmi le personnel qui y a accès"
+          "metric_fr": "Usage hebdomadaire parmi le personnel qui y a accès",
+          "value_fr": "67,5 %"
         },
         {
           "metric": "Running and development cost over 2025 and 2026",
@@ -38598,7 +38788,8 @@
           "metric": "time saved",
           "value": "95%",
           "source_type": "news_media",
-          "metric_fr": "temps économisé"
+          "metric_fr": "temps économisé",
+          "value_fr": "95 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -38637,7 +38828,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "iBot answers customer queries 24/7 and internal Genie handled ~350,000 knowledge lookups in two months with 95% time saved; both inform/answer, so N2.",
-        "basis_fr": "iBot répond aux clients 24/7 et Genie interne a traité environ 350000 requêtes en deux mois avec 95% de temps gagné; les deux informent, donc N2."
+        "basis_fr": "iBot répond aux clients 24/7 et Genie interne a traité environ 350000 requêtes en deux mois avec 95 % de temps gagné; les deux informent, donc N2."
       },
       "confidence_reason_fr": "Les deux produits nommés apparaissent dans la presse du secteur bancaire avec un chiffre interne concret ; la seconde source citée ne mentionne la banque que dans une liste de participants à un atelier et ne corrobore rien, et aucune source officielle d'entreprise ni éditeur n'a été trouvée.",
       "department_fr": "Service client / opérations",
@@ -38830,13 +39021,15 @@
           "metric": "engineering cost reduction",
           "value": "50%",
           "source_type": "vendor_case_study",
-          "metric_fr": "réduction des coûts d'ingénierie"
+          "metric_fr": "réduction des coûts d'ingénierie",
+          "value_fr": "50 %"
         },
         {
           "metric": "developer productivity",
           "value": "up to 2x",
           "source_type": "vendor_case_study",
-          "metric_fr": "productivité des développeurs"
+          "metric_fr": "productivité des développeurs",
+          "value_fr": "jusqu'à 2×"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -38868,7 +39061,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Devin migrates legacy .NET and PHP apps to the cloud with claimed 50% engineering cost cut and 2x productivity; vendor case study only caps observed at 2 and action maillons at 1.",
-        "basis_fr": "Devin migre des applications .NET et PHP legacy vers le cloud avec une baisse de coûts de 50% et une productivité x2 revendiquées; étude de cas fournisseur uniquement, donc plafond N2 et maillons d'action à 1."
+        "basis_fr": "Devin migre des applications .NET et PHP legacy vers le cloud avec une baisse de coûts de 50 % et une productivité x2 revendiquées; étude de cas fournisseur uniquement, donc plafond N2 et maillons d'action à 1."
       },
       "confidence_reason_fr": "Le cas client Microsoft nomme Visma avec des chiffres, même s'il s'agit de marketing proche de l'éditeur. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Ingénierie",
@@ -39197,13 +39390,15 @@
           "metric": "Average order value of Sparky users vs non-users",
           "value": "+≈35%",
           "source_type": "news_media",
-          "metric_fr": "Panier moyen des utilisateurs de Sparky contre les autres"
+          "metric_fr": "Panier moyen des utilisateurs de Sparky contre les autres",
+          "value_fr": "+≈35 %"
         },
         {
           "metric": "Shoppers who used Sparky to check products before purchasing (Walmart survey)",
           "value": "81%",
           "source_type": "news_media",
-          "metric_fr": "Acheteurs ayant utilisé Sparky pour vérifier des produits avant d'acheter (enquête Walmart)"
+          "metric_fr": "Acheteurs ayant utilisé Sparky pour vérifier des produits avant d'acheter (enquête Walmart)",
+          "value_fr": "81 %"
         }
       ],
       "first_seen_date": "2026-07-23",
@@ -39338,7 +39533,8 @@
           "metric": "hours saved monthly",
           "value": "300+",
           "source_type": "vendor_case_study",
-          "metric_fr": "heures économisées par mois"
+          "metric_fr": "heures économisées par mois",
+          "value_fr": "plus de 300"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -39394,13 +39590,15 @@
           "metric": "Cases resolved by the agent in its first week",
           "value": "~70%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Dossiers résolus par l'agent sa première semaine"
+          "metric_fr": "Dossiers résolus par l'agent sa première semaine",
+          "value_fr": "≈70 %"
         },
         {
           "metric": "customer satisfaction score",
           "value": "4.6/5",
           "source_type": "vendor_case_study",
-          "metric_fr": "score de satisfaction client"
+          "metric_fr": "score de satisfaction client",
+          "value_fr": "4,6/5"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -39439,7 +39637,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Sierra conversational agent handles ~70% of member support sessions with a 4.6/5 CSAT; it answers and supports members, so N2.",
-        "basis_fr": "Agent conversationnel Sierra gère environ 70% des sessions de support membres avec un CSAT de 4,6/5; il répond et accompagne, donc N2."
+        "basis_fr": "Agent conversationnel Sierra gère environ 70 % des sessions de support membres avec un CSAT de 4,6/5; il répond et accompagne, donc N2."
       },
       "confidence_reason_fr": "Nommé sur la page d'étude de cas de Sierra elle-même (marketing), avec une corroboration par un profil de recherche indépendant.",
       "department_fr": "Support client",
@@ -39519,7 +39717,7 @@
           "data"
         ],
         "basis_en": "In-app assistant handled over 245M interactions in 2024 and executes account actions like debit-card reordering via natural language; committing account actions is N3, backed by news media. The bank states the data boundary plainly: no sensitive data reaches the model, speech is scrubbed and tokenised by internal systems before it goes anywhere near the language model, and the account APIs never pass through it.",
-        "basis_fr": "Assistant in-app a traite plus de 245M d'interactions en 2024 et execute des actions de compte comme la recommande de carte de debit; l'execution d'actions de compte releve du N3, atteste par la presse. La banque énonce clairement le périmètre de données : aucune donnée sensible n'atteint le modèle, la parole est nettoyée et tokenisée par les systèmes internes avant d'en approcher, et les API de compte n'y passent jamais."
+        "basis_fr": "Assistant in-app a traite plus de 245 M d'interactions en 2024 et execute des actions de compte comme la recommande de carte de debit; l'execution d'actions de compte releve du N3, atteste par la presse. La banque énonce clairement le périmètre de données : aucune donnée sensible n'atteint le modèle, la parole est nettoyée et tokenisée par les systèmes internes avant d'en approcher, et les API de compte n'y passent jamais."
       },
       "confidence_reason_fr": "Entreprise nommée et assistant nommé (Fargo, Google Gemini), avec des chiffres cohérents dans plusieurs médias indépendants.",
       "department_fr": "Banque de détail / service client",
@@ -39733,13 +39931,15 @@
           "metric": "Calls assisted",
           "value": "20,000+",
           "source_type": "earnings_call",
-          "metric_fr": "Appels assistés"
+          "metric_fr": "Appels assistés",
+          "value_fr": "plus de 20 000"
         },
         {
           "metric": "Employees using the bank's generative AI tools",
           "value": "15,000+",
           "source_type": "earnings_call",
-          "metric_fr": "Collaborateurs utilisant les outils d'IA générative de la banque"
+          "metric_fr": "Collaborateurs utilisant les outils d'IA générative de la banque",
+          "value_fr": "plus de 15 000"
         }
       ],
       "first_seen_date": "2026-07-13",
@@ -39863,7 +40063,8 @@
           "metric": "Order completion rate",
           "value": "~90%+",
           "source_type": "vendor_case_study",
-          "metric_fr": "Taux de commandes abouties"
+          "metric_fr": "Taux de commandes abouties",
+          "value_fr": "≈90 % et plus"
         },
         {
           "metric": "Average order processing time",
@@ -39923,7 +40124,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Julia takes drive-thru orders end-to-end without human intervention at ~90%+ completion in 60 seconds across ~40 locations; committing the order is N3, per news media.",
-        "basis_fr": "Julia prend les commandes de drive de bout en bout sans intervention humaine avec un taux d'achèvement d'environ 90%+ en 60 secondes sur ~40 sites; la validation de la commande relève du N3, selon la presse."
+        "basis_fr": "Julia prend les commandes de drive de bout en bout sans intervention humaine avec un taux d'achèvement d'environ 90 %+ en 60 secondes sur ~40 sites; la validation de la commande relève du N3, selon la presse."
       },
       "confidence_reason_fr": "Entreprise nommée et agent nommé (Julia), confirmés par la presse et par une étude de cas éditeur ; les chiffres sont rapportés par l'éditeur.",
       "department_fr": "Opérations en restaurant",
@@ -39947,7 +40148,8 @@
           "metric": "inbound calls handled by AI agents",
           "value": "42%",
           "source_type": "vendor_case_study",
-          "metric_fr": "appels entrants traités par des agents IA"
+          "metric_fr": "appels entrants traités par des agents IA",
+          "value_fr": "42 %"
         },
         {
           "metric": "concurrent calls supported",
@@ -40071,13 +40273,15 @@
           "metric": "First time case resolution",
           "value": "75%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Résolution au premier contact"
+          "metric_fr": "Résolution au premier contact",
+          "value_fr": "75 %"
         },
         {
           "metric": "Guests with round the clock access to meeting support",
           "value": "3,000",
           "source_type": "vendor_case_study",
-          "metric_fr": "Clients disposant d'un accompagnement de réunion accessible en continu"
+          "metric_fr": "Clients disposant d'un accompagnement de réunion accessible en continu",
+          "value_fr": "3 000"
         }
       ],
       "vendor": "Salesforce",
@@ -40269,7 +40473,8 @@
           "metric": "Inbound calls handled by agents",
           "value": "28%",
           "source_type": "news_media",
-          "metric_fr": "Appels entrants traités par les agents"
+          "metric_fr": "Appels entrants traités par les agents",
+          "value_fr": "28 %"
         },
         {
           "metric": "Average handling time",
@@ -40282,7 +40487,8 @@
           "metric": "Franchisee requests resolved without human intervention",
           "value": "20%",
           "source_type": "news_media",
-          "metric_fr": "Demandes de franchisés résolues sans intervention humaine"
+          "metric_fr": "Demandes de franchisés résolues sans intervention humaine",
+          "value_fr": "20 %"
         },
         {
           "metric": "Franchisee call volume",
@@ -40453,14 +40659,16 @@
           "value": "50%",
           "source_type": "press_release",
           "forecast": true,
-          "metric_fr": "Baisse attendue du temps administratif du personnel"
+          "metric_fr": "Baisse attendue du temps administratif du personnel",
+          "value_fr": "50 %"
         },
         {
           "metric": "Expected CSAT improvement",
           "value": "20%",
           "source_type": "press_release",
           "forecast": true,
-          "metric_fr": "Amélioration attendue du CSAT"
+          "metric_fr": "Amélioration attendue du CSAT",
+          "value_fr": "20 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -40492,7 +40700,7 @@
         "observed": 1,
         "locks": [],
         "basis_en": "Agentforce member-services agent is announced to help 400,000 participants navigate programs with expected 50% admin-time and 20% CSAT gains; not yet live and press release only, so N1.",
-        "basis_fr": "L'agent Agentforce de services aux membres est annoncé pour aider 400000 participants avec des gains attendus de 50% de temps admin et 20% de CSAT; pas encore en production et communiqué de presse uniquement, donc N1."
+        "basis_fr": "L'agent Agentforce de services aux membres est annoncé pour aider 400000 participants avec des gains attendus de 50 % de temps admin et 20 % de CSAT; pas encore en production et communiqué de presse uniquement, donc N1."
       },
       "confidence_reason_fr": "Organisation nommée et plateforme nommée (Agentforce) confirmées ; l'agent n'a pas de nom de marque distinct et les résultats sont projetés et issus de l'éditeur. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Services aux adhérents",
@@ -40587,7 +40795,8 @@
           "metric": "Increase in product clicks",
           "value": "23%",
           "source_type": "vendor_case_study",
-          "metric_fr": "Hausse des clics sur les produits"
+          "metric_fr": "Hausse des clics sur les produits",
+          "value_fr": "23 %"
         },
         {
           "metric": "Increase in products added to the wishlist",
@@ -40633,7 +40842,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Generative shopping assistant helped ~10 million interactions with product discovery and personalized recommendations, cutting returns up to 7%; it discovers and recommends, so N2.",
-        "basis_fr": "Assistant d'achat génératif a accompagné environ 10 millions d'interactions de découverte et de recommandations personnalisées, réduisant les retours jusqu'à 7%; il découvre et recommande, donc N2."
+        "basis_fr": "Assistant d'achat génératif a accompagné environ 10 millions d'interactions de découverte et de recommandations personnalisées, réduisant les retours jusqu'à 7 %; il découvre et recommande, donc N2."
       },
       "confidence_reason_fr": "Agent et éditeur nommés, confirmés par une étude de cas OpenAI et par la presse spécialisée, mais les chiffres mis en avant proviennent de l'éditeur.",
       "department_fr": "E-commerce / expérience numérique",
@@ -40706,7 +40915,8 @@
           "metric": "agents created",
           "value": "3,400+",
           "source_type": "vendor_case_study",
-          "metric_fr": "agents créés"
+          "metric_fr": "agents créés",
+          "value_fr": "plus de 3 400"
         },
         {
           "metric": "time saved per employee weekly",
@@ -40719,7 +40929,8 @@
           "metric": "employees regularly using Glean",
           "value": "80%",
           "source_type": "vendor_case_study",
-          "metric_fr": "collaborateurs utilisant régulièrement Glean"
+          "metric_fr": "collaborateurs utilisant régulièrement Glean",
+          "value_fr": "80 %"
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -40758,7 +40969,7 @@
         "observed": 2,
         "locks": [],
         "basis_en": "Employees built 3,400+ Glean agents across HR, engineering and UX with 80% weekly usage saving ~1.5 hours each; they synthesize knowledge and answer, so N2.",
-        "basis_fr": "Les employés ont créé plus de 3400 agents Glean en RH, ingénierie et UX avec 80% d'usage hebdomadaire économisant environ 1,5 heure chacun; ils synthétisent et répondent, donc N2."
+        "basis_fr": "Les employés ont créé plus de 3400 agents Glean en RH, ingénierie et UX avec 80 % d'usage hebdomadaire économisant environ 1,5 heure chacun; ils synthétisent et répondent, donc N2."
       },
       "confidence_reason_fr": "Étude de cas éditeur renforcée par une publication de la salle de presse de Zillow Group elle-même.",
       "department_fr": "Transverse",
@@ -40789,7 +41000,8 @@
           "metric": "Customer queries the company says it is designed to handle autonomously, a stated capability rather than a measured result",
           "value": "up to 80%",
           "source_type": "news_media",
-          "metric_fr": "Demandes clients que l'entreprise dit l'agent conçu pour traiter seul, une capacité annoncée plutôt qu'un résultat mesuré"
+          "metric_fr": "Demandes clients que l'entreprise dit l'agent conçu pour traiter seul, une capacité annoncée plutôt qu'un résultat mesuré",
+          "value_fr": "jusqu'à 80 %"
         }
       ],
       "first_seen_date": "2026-07-10",
@@ -40859,7 +41071,8 @@
           "metric": "developers",
           "value": "400+",
           "source_type": "company_official",
-          "metric_fr": "développeurs"
+          "metric_fr": "développeurs",
+          "value_fr": "plus de 400"
         },
         {
           "metric": "suggestion acceptance rate",
@@ -40872,7 +41085,8 @@
           "metric": "developer satisfaction",
           "value": "72%",
           "source_type": "company_official",
-          "metric_fr": "satisfaction des développeurs"
+          "metric_fr": "satisfaction des développeurs",
+          "value_fr": "72 %"
         },
         {
           "metric": "time savings",
@@ -40911,7 +41125,7 @@
         "observed": 1,
         "locks": [],
         "basis_en": "GitHub Copilot deployed to 400+ developers with 33% suggestion acceptance and 72% satisfaction; it proposes code the developer reworks, so N1.",
-        "basis_fr": "GitHub Copilot déployé auprès de plus de 400 développeurs avec 33% d'acceptation des suggestions et 72% de satisfaction; il propose du code retravaillé par le développeur, donc N1."
+        "basis_fr": "GitHub Copilot déployé auprès de plus de 400 développeurs avec 33 % d'acceptation des suggestions et 72 % de satisfaction; il propose du code retravaillé par le développeur, donc N1."
       },
       "confidence_reason_fr": "Entreprise nommée et outil nommé, avec des chiffres rigoureux publiés sur le blog d'ingénierie du client lui-même.",
       "department_fr": "Ingénierie",

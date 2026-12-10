@@ -19,9 +19,22 @@ export function formatTimestamp(iso: string): string {
   );
 }
 
+// A percentage is punctuated differently in the two languages: English glues
+// the sign to the digit, French puts a space before it. The site had one
+// formatter for both, so every fiche printed "Confiance 55%" in French next to
+// prose that said "plafonnée à 50 %", and the agent-washing page had the
+// mirror of it, an English sentence reading "32 %". Two formatters, so the
+// call site has to say which language it is writing.
 export function confidencePercent(c: number): string {
   return `${Math.round(c * 100)}%`;
 }
+
+export function confidencePercentFr(c: number): string {
+  return `${Math.round(c * 100)} %`;
+}
+
+/** A whole-number percentage, punctuated for the language asked for. */
+export const percent = (n: number, fr: boolean): string => (fr ? `${n} %` : `${n}%`);
 
 export function hostOf(url: string): string {
   try {

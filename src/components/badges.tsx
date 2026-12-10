@@ -6,7 +6,7 @@ import {
   STAGE_LABELS,
   STAGE_LABELS_FR,
 } from "@/lib/types";
-import { confidencePercent } from "@/lib/format";
+import { confidencePercent, confidencePercentFr } from "@/lib/format";
 import { confidenceReason } from "@/lib/confidence-reason";
 import Bi from "@/components/Bi";
 
@@ -71,6 +71,7 @@ export function ConfidenceBadge({
       : { en: "Reported", fr: "Rapporté" };
   const cls = `inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[0.7rem] font-bold ${tone}`;
   const pct = <span>· {confidencePercent(c)}</span>;
+  const pctFr = <span>· {confidencePercentFr(c)}</span>;
   return (
     <>
       <span className={`lang-en ${cls}`} title={reason.en}>
@@ -79,7 +80,7 @@ export function ConfidenceBadge({
       </span>
       <span className={`lang-fr ${cls}`} title={reason.fr}>
         {label.fr}
-        {pct}
+        {pctFr}
       </span>
     </>
   );

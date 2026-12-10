@@ -5,7 +5,7 @@ import { getEntries, getEntry, isVendorSourced } from "@/lib/data";
 import { SOURCE_TYPE_LABELS, SOURCE_TYPE_LABELS_FR, isMarketingType } from "@/lib/types";
 import { ConfidenceBadge, StageBadge, SourceTypeChip, UnnamedBadge, ManualBadge } from "@/components/badges";
 import { sectorSlug } from "@/lib/sectors";
-import { confidencePercent, formatDate, hostOf, metaDescription } from "@/lib/format";
+import { confidencePercent, confidencePercentFr, formatDate, hostOf, metaDescription } from "@/lib/format";
 import { regimeOf } from "@/lib/regulation";
 import { CodaBadge } from "@/components/badges";
 import CodaCard from "@/components/CodaCard";
@@ -293,7 +293,11 @@ export default async function EntryPage({ params }: Props) {
 
       <section className="mt-10 rounded-2xl border border-lavender-line bg-lilac-soft p-5">
         <h2 className="text-xl font-black uppercase tracking-tight">
-          <Bi en="Confidence:" fr="Confiance :" /> {confidencePercent(entry.confidence)}
+          <Bi en="Confidence:" fr="Confiance :" />{" "}
+          <Bi
+            en={confidencePercent(entry.confidence)}
+            fr={confidencePercentFr(entry.confidence)}
+          />
         </h2>
         {/* Curator prose comes from confidence_reason_fr for a French
             reader; the sentences the generators write are paired into both

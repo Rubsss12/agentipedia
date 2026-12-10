@@ -22,6 +22,9 @@ export interface Takeaway {
 }
 
 const pct = (c: number) => `${Math.round(c * 100)}%`;
+// French puts a space before the percent sign; this line is the only place
+// the takeaways print one.
+const pctFr = (c: number) => `${Math.round(c * 100)} %`;
 
 function sourceKinds(e: Entry): { en: string; fr: string } {
   const publishers = [...new Set(e.sources.map((s) => s.publisher).filter(Boolean))];
@@ -98,7 +101,7 @@ export function takeaways(e: Entry): Takeaway[] {
         `Evidence: ${e.sources.length} public source${e.sources.length > 1 ? "s" : ""} (${k.en}), confidence ${pct(e.confidence)}.` +
         (vendor ? " Vendor-marketing only, which caps the observed level at N2." : ""),
       fr:
-        `Preuves : ${e.sources.length} source${e.sources.length > 1 ? "s" : ""} publique${e.sources.length > 1 ? "s" : ""} (${k.fr}), confiance ${pct(e.confidence)}.` +
+        `Preuves : ${e.sources.length} source${e.sources.length > 1 ? "s" : ""} publique${e.sources.length > 1 ? "s" : ""} (${k.fr}), confiance ${pctFr(e.confidence)}.` +
         (vendor ? " Sources uniquement éditeur, ce qui plafonne l'observé à N2." : ""),
     });
   }
