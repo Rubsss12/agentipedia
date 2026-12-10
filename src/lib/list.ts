@@ -19,9 +19,12 @@
 //             cards show a count and the host of the first source, and the
 //             filters ask one question: is every source vendor marketing? So
 //             the count, that host and that answer ship, and nothing else.
-//             marketing_only keeps the empty-array reading of `every`, which
-//             is what excludes a client-sourced fiche from "independently
-//             sourced".
+//             That question needs the publisher as well as the type -- a
+//             vendor's earnings letter about its customer is the vendor's
+//             evidence whatever its format -- so the projection asks
+//             isVendorSourced instead of testing the types here, and keeps
+//             the empty-array case explicit: a client-sourced fiche with no
+//             public source is excluded from "independently sourced" too.
 //   outcomes  was every outcome value with its forecast flag, 8 KB gzipped,
 //             to answer "does a measured outcome carry a digit?". The answer
 //             ships instead. A target is an intention, not a result, so a
@@ -35,7 +38,7 @@
 // the full outcomes, the department as written) lives on the fiche page,
 // which serves it on demand.
 import type { Entry } from "./types";
-import { isMarketingType } from "./types";
+import { isVendorSourced } from "./types";
 import type { CodaScore } from "./coda";
 import { functionOf, hasQuantifiedResult } from "./taxonomy";
 import { hostOf } from "./format";
@@ -88,7 +91,7 @@ export function toListEntry(e: Entry): ListEntry {
     ...(e.evidence_date ? { evidence_date: e.evidence_date } : {}),
     source_count: e.sources.length,
     ...(e.sources[0]?.url ? { source_host: hostOf(e.sources[0].url) } : {}),
-    ...(e.sources.every((s) => isMarketingType(s.source_type)) ? { marketing_only: true as const } : {}),
+    ...(isVendorSourced(e) || e.sources.length === 0 ? { marketing_only: true as const } : {}),
     confidence: e.confidence,
     confidence_reason: e.confidence_reason,
   };

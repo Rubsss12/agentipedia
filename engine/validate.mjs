@@ -165,6 +165,30 @@ for (const k of vendorFrKeys) {
   }
 }
 
+// Whether every source is the vendor's own is now a question about the
+// publisher, not only the source_type, and the rule lives in three places
+// that have to agree: engine/schema.mjs for the cap, src/lib/types.ts for the
+// site, artifact/template.html for the offline copy -- the reader's filter
+// and the /admin form both. The vendor field's French drifted exactly this
+// way, the artifact keeping the English after the site had been fixed, so
+// this is a tripwire rather than a hope: each file has to carry the test.
+const RULE_HOLDERS = [
+  ["engine/schema.mjs", 1],
+  ["src/lib/types.ts", 1],
+  ["artifact/template.html", 2],
+];
+for (const [file, want] of RULE_HOLDERS) {
+  const text = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const found = (text.match(/publishedByVendor|indexOf\(x\)/g) || []).length;
+  if (found < want) {
+    failures++;
+    console.error(
+      `✗ ${file} no longer carries the published-by-the-vendor test (${found} of ${want}): ` +
+        "the three copies of the rule have to agree",
+    );
+  }
+}
+
 // The Cloudflare worker behind the /admin form validates a hand-added case
 // before committing it, and cannot import from here: a worker is a single
 // file served at the edge. It therefore carries a copy of the rule's

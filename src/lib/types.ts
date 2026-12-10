@@ -157,8 +157,50 @@ export interface Store {
 
 const MARKETING_TYPES: SourceType[] = ["vendor_case_study", "press_release"];
 
-export function isVendorSourced(entry: { sources: { source_type: SourceType }[] }): boolean {
-  return entry.sources.length > 0 && entry.sources.every((s) => MARKETING_TYPES.includes(s.source_type));
+/**
+ * True when a source was published by the vendor rather than by the company
+ * deploying the agent, or by the press.
+ *
+ * The format of a source is not the same question as who published it, and
+ * the cap below is about the second. Seven fiches said so themselves and were
+ * counted the other way: Alphabet's Q2 2026 earnings letter names Bell Canada,
+ * HSBC, Intel, Macy's, PepsiCo and SIGNAL IDUNA as Gemini Enterprise
+ * customers, and each of those six fiches is sourced to that letter alone,
+ * with a confidence_reason that already read "vendor-stated" or "it is the
+ * vendor naming the client"; Blue Star Families is sourced to a Salesforce
+ * press release and a Salesforce+ episode, and its reason already read
+ * "evidence is Salesforce-authored". An earnings letter is not a case study
+ * and a conference talk is not a press release, so by format none of the seven
+ * was vendor marketing, and all seven counted as independently sourced.
+ *
+ * The publisher is the test, and it comes from the data rather than a list of
+ * domains: a long word of the publisher that appears in the vendor field and
+ * in neither the company nor the solution name. "Google" publishing about
+ * Macy's is the vendor; Macy's publishing about Macy's is not; a newspaper is
+ * neither. Across the 676 fiches this flags those seven and nothing else.
+ */
+function publishedByVendor(e: VendorSourcedEntry, publisher: string | undefined): boolean {
+  const words = (publisher ?? "").toLowerCase().match(/[a-z0-9]{4,}/g) ?? [];
+  if (!words.length) return false;
+  const vendor = (e.vendor ?? "").toLowerCase();
+  const company = (e.company ?? "").toLowerCase();
+  const solution = (e.solution_name ?? "").toLowerCase();
+  return words.some((w) => vendor.includes(w) && !company.includes(w) && !solution.includes(w));
+}
+
+interface VendorSourcedEntry {
+  sources: { source_type: SourceType; publisher?: string }[];
+  vendor?: string;
+  company?: string;
+  solution_name?: string;
+}
+
+/** Every source is the vendor's own: marketing by format, or by who published it. */
+export function isVendorSourced(entry: VendorSourcedEntry): boolean {
+  return (
+    entry.sources.length > 0 &&
+    entry.sources.every((s) => MARKETING_TYPES.includes(s.source_type) || publishedByVendor(entry, s.publisher))
+  );
 }
 
 export function isMarketingType(t: SourceType): boolean {

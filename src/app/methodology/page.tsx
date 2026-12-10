@@ -363,6 +363,11 @@ export default function MethodologyPage() {
                   typed: company official, earnings call, news media, conference talk, vendor case
                   study, press release, or other. Vendor case studies and press releases are
                   marketing: usable, but always labeled, and their metrics are shown as claims.
+                  And because marketing is a question of who published, not of format, a source
+                  the vendor published counts as the vendor&apos;s evidence whatever its type: an
+                  earnings letter in which a cloud provider names its own customers, or an episode
+                  on its own channel, is the vendor speaking about its own sales. A fiche whose
+                  every source is the vendor&apos;s is capped at 50% and says so.
                 </>
               }
               fr={
@@ -371,7 +376,12 @@ export default function MethodologyPage() {
                   source est typée : officiel entreprise, résultats financiers, presse, conférence,
                   cas client éditeur, communiqué, ou autre. Les cas clients et communiqués sont du
                   marketing : utilisables, mais toujours étiquetés, et leurs métriques affichées
-                  comme des déclarations.
+                  comme des déclarations. Et comme le marketing est une question de qui publie et
+                  non de format, une source publiée par l&apos;éditeur compte comme sa preuve quel
+                  que soit son type : une lettre aux actionnaires où un fournisseur cloud nomme ses
+                  propres clients, ou un épisode sur sa propre chaîne, c&apos;est l&apos;éditeur qui
+                  parle de ses ventes. Une fiche dont toutes les sources sont celles de l&apos;éditeur
+                  est plafonnée à 50 % et l&apos;indique.
                 </>
               }
             />

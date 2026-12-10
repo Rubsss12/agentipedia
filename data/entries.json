@@ -6005,8 +6005,8 @@
           "retrieved_date": "2026-08-27"
         }
       ],
-      "confidence": 0.6,
-      "confidence_reason": "Named org and named agent (STAR) plus platform (Agentforce) confirmed, but evidence is Salesforce-authored; early/pilot stage.",
+      "confidence": 0.5,
+      "confidence_reason": "Named org and named agent (STAR) plus platform (Agentforce) confirmed, but evidence is Salesforce-authored; early/pilot stage. Capped at 0.5: only vendor marketing sources.",
       "coda": {
         "chain": "pilotage",
         "links": [
@@ -6026,7 +6026,7 @@
         "basis_en": "Nonprofit is building its STAR agent on Agentforce to streamline data-driven decision-making for 1.5M military family members; the source says the agent is being developed and states its administrative-time gains as expected, so nothing is delegated yet (N1).",
         "basis_fr": "L'ONG construit son agent STAR sur Agentforce pour fluidifier la décision fondée sur les données pour 1,5 M de proches de militaires ; la source indique que l'agent est en cours de développement et donne ses gains de temps administratif comme attendus, donc rien n'est encore délégué (N1)."
       },
-      "confidence_reason_fr": "Organisation nommée et agent nommé (STAR) ainsi que plateforme (Agentforce) confirmés, mais la preuve est rédigée par Salesforce ; stade précoce ou pilote.",
+      "confidence_reason_fr": "Organisation nommée et agent nommé (STAR) ainsi que plateforme (Agentforce) confirmés, mais la preuve est rédigée par Salesforce ; stade précoce ou pilote. Plafonné à 0,5 : uniquement des sources marketing éditeur.",
       "department_fr": "Programmes / opérations",
       "industry_fr": "Association",
       "use_case_fr": "Cette association d'aide aux familles de militaires construit son agent STAR sur Salesforce Agentforce pour fluidifier la prise de décision fondée sur les données au service de 1,5 million de membres de familles de militaires."

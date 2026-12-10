@@ -308,8 +308,8 @@ export default async function EntryPage({ params }: Props) {
         {isVendorSourced(entry) && (
           <p className="mt-3 rounded-lg bg-warn-bg px-3 py-2 text-sm font-semibold text-warn">
             <Bi
-              en="All evidence for this entry comes from vendor marketing (case studies or press releases). Confidence is capped at 50% until an independent source confirms it."
-              fr="Toutes les preuves de cette fiche viennent du marketing de l'éditeur (cas clients ou communiqués). La confiance est plafonnée à 50 % tant qu'une source indépendante ne la confirme pas."
+              en="Every source for this entry was published by the vendor — a case study, a press release, or its own newsroom, earnings letter or channel. Confidence is capped at 50% until an independent source confirms it."
+              fr="Toutes les sources de cette fiche sont publiées par l'éditeur — cas client, communiqué, ou sa propre salle de presse, lettre aux actionnaires ou chaîne. La confiance est plafonnée à 50 % tant qu'une source indépendante ne la confirme pas."
             />
           </p>
         )}

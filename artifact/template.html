@@ -617,7 +617,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       <ul class="std">
         <li><span class="lang-en"><b>No source, no entry.</b> Every entry traces to at least one source retrieved through live web search. A cited URL a run never actually saw is treated as fabricated and rejected.</span><span class="lang-fr"><b>Pas de source, pas de fiche.</b> Chaque fiche remonte à au moins une source récupérée par recherche web en direct. Une URL citée qu'une session n'a jamais vue est traitée comme fabriquée et rejetée.</span></li>
         <li><span class="lang-en"><b>Empty beats invented.</b> If a detail isn’t in a source, the field stays empty. Gaps are never filled with plausible guesses.</span><span class="lang-fr"><b>Vide plutôt qu'inventé.</b> Si un détail n'est pas dans une source, le champ reste vide. Les trous ne sont jamais comblés par des suppositions plausibles.</span></li>
-        <li><span class="lang-en"><b>Claimed is not confirmed.</b> Every source is typed. Vendor case studies and press releases are marketing: usable, but labeled, and their metrics are shown as claims.</span><span class="lang-fr"><b>Déclaré n'est pas confirmé.</b> Chaque source est typée. Cas clients et communiqués sont du marketing : utilisables, mais étiquetés, et leurs métriques affichées comme des déclarations.</span></li>
+        <li><span class="lang-en"><b>Claimed is not confirmed.</b> Every source is typed. Vendor case studies and press releases are marketing: usable, but labeled, and their metrics are shown as claims. Marketing is a question of who published, not of format, so a source the vendor published counts as its evidence whatever its type.</span><span class="lang-fr"><b>Déclaré n'est pas confirmé.</b> Chaque source est typée. Cas clients et communiqués sont du marketing : utilisables, mais étiquetés, et leurs métriques affichées comme des déclarations. Le marketing est une question de qui publie et non de format : une source publiée par l’éditeur compte comme sa preuve quel que soit son type.</span></li>
         <li><span class="lang-en"><b>Conflicts stay visible.</b> When sources disagree, both are kept and the confidence drops.</span><span class="lang-fr"><b>Les conflits restent visibles.</b> Quand les sources divergent, les deux sont conservées et la confiance baisse.</span></li>
       </ul>
       <div class="rulecard" style="border-color:#f2764f">
@@ -828,7 +828,18 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
   function host(u){ try { return new URL(u).hostname.replace(/^www\./,""); } catch(e){ return u; } }
   function uniq(k){ var s={}; ENTRIES.forEach(function(e){ if(e[k]) s[e[k]]=1; }); return Object.keys(s).sort(function(a,b){return a.localeCompare(b);}); }
-  function vendorSourced(e){ return e.sources.length>0 && e.sources.every(function(s){ return MKT[s.source_type]; }); }
+  // Qui publie, pas seulement le format : la lettre de résultats d'Alphabet
+  // citant ses propres clients, ou un épisode Salesforce+, sont la preuve de
+  // l'éditeur quel que soit leur format. Même règle que src/lib/types.ts et
+  // engine/schema.mjs ; les trois doivent concorder.
+  function publishedByVendor(e,publisher){
+    var w=String(publisher||"").toLowerCase().match(/[a-z0-9]{4,}/g);
+    if(!w) return false;
+    var v=String(e.vendor||"").toLowerCase(), c=String(e.company||"").toLowerCase(), n=String(e.solution_name||"").toLowerCase();
+    return w.some(function(x){ return v.indexOf(x)>=0 && c.indexOf(x)<0 && n.indexOf(x)<0; });
+  }
+  function vendorMkt(e,s){ return !!MKT[s.source_type] || publishedByVendor(e,s.publisher); }
+  function vendorSourced(e){ return e.sources.length>0 && e.sources.every(function(s){ return vendorMkt(e,s); }); }
   /* English glues the percent sign to the digit, French puts a space before
      it. One formatter for both printed "Confiance 55 %" as "Confiance 55%"
      on every fiche and on the exported slide, which is French throughout. */
@@ -996,7 +1007,7 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
     if(els.stage.value && e.deployment_stage!==els.stage.value) return false;
     if(els.confidence.value==="high" && e.confidence<0.7) return false;
     if(els.confidence.value==="medium" && e.confidence<0.5) return false;
-    if(els.confidence.value==="independent" && e.sources.every(function(s){return MKT[s.source_type];})) return false;
+    if(els.confidence.value==="independent" && vendorSourced(e)) return false;
     var q=els.q.value.trim().toLowerCase();
     if(q){ var hay=[e.company,e.solution_name,e.vendor,e.use_case,e.use_case_fr||"",e.company_country,e.industry,e.industry_fr||"",e.sector].join(" ").toLowerCase();
       if(hay.indexOf(q)<0) return false; }
@@ -1285,8 +1296,8 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
         '<div class="host">'+esc(host(s.url))+"</div></div>";
     }).join("");
     var vendNote = vendorSourced(e) ? '<div class="vend">'+
-      bi("All evidence for this entry comes from vendor marketing (case studies or press releases). Confidence is capped at 50% until an independent source confirms it.",
-         "Toutes les preuves de cette fiche viennent du marketing de l'éditeur (cas clients ou communiqués). La confiance est plafonnée à 50 % tant qu'une source indépendante ne la confirme pas.")+"</div>" : "";
+      bi("Every source for this entry was published by the vendor — a case study, a press release, or its own newsroom, earnings letter or channel. Confidence is capped at 50% until an independent source confirms it.",
+         "Toutes les sources de cette fiche sont publiées par l'éditeur — cas client, communiqué, ou sa propre salle de presse, lettre aux actionnaires ou chaîne. La confiance est plafonnée à 50 % tant qu'une source indépendante ne la confirme pas.")+"</div>" : "";
     body.innerHTML =
       '<p class="kicker" style="color:var(--accent)">'+esc(e.sector)+" · "+esc(e.region)+" · "+esc(e.company_country)+"</p>"+
       '<h3 class="company" id="m-company">'+esc(e.company)+"</h3>"+
@@ -1769,7 +1780,13 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
               basis_fr:basis,basis_en:basis};
     }
     /* confiance : même politique que le moteur (plafond marketing 0,5) */
-    var onlyMkt=e.sources.length>0&&e.sources.every(function(s){return MKT[s.source_type];});
+    var onlyMkt=e.sources.length>0&&e.sources.every(function(s){
+      if(MKT[s.source_type]) return true;
+      var w=String(s.publisher||"").toLowerCase().match(/[a-z0-9]{4,}/g);
+      if(!w) return false;
+      var v=String(e.vendor||"").toLowerCase(), c=String(e.company||"").toLowerCase(), n=String(e.solution_name||"").toLowerCase();
+      return w.some(function(x){ return v.indexOf(x)>=0 && c.indexOf(x)<0 && n.indexOf(x)<0; });
+    });
     e.confidence=onlyMkt?0.5:0.75;
     e.confidence_reason=onlyMkt
       ? "Ajoutée à la main par l'équipe HUB Institute ; sources marketing uniquement, confiance plafonnée."

@@ -346,9 +346,27 @@ export function validateEntry(e, opts = {}) {
   return { ok: errors.length === 0, errors };
 }
 
+// The format of a source and who published it are two questions, and the cap
+// is about the second. Six fiches were sourced to Alphabet's own Q2 2026
+// earnings letter naming them as Gemini Enterprise customers, typed
+// earnings_call, and one to a Salesforce press release plus a Salesforce+
+// episode, typed conference_talk; by format none was vendor marketing, so all
+// seven escaped this test while their own confidence_reason said "vendor-
+// stated", "the vendor naming the client", "Salesforce-authored". So a source
+// published by the vendor counts as vendor marketing whatever its format.
+// src/lib/types.ts carries the same rule for the site; they have to agree.
+function publishedByVendor(e, publisher) {
+  const words = String(publisher ?? "").toLowerCase().match(/[a-z0-9]{4,}/g) ?? [];
+  if (!words.length) return false;
+  const vendor = String(e.vendor ?? "").toLowerCase();
+  const company = String(e.company ?? "").toLowerCase();
+  const solution = String(e.solution_name ?? "").toLowerCase();
+  return words.some((w) => vendor.includes(w) && !company.includes(w) && !solution.includes(w));
+}
+
 export function onlyMarketingSources(e) {
   return Array.isArray(e.sources) && e.sources.length > 0 &&
-    e.sources.every((s) => MARKETING_SOURCE_TYPES.includes(s?.source_type));
+    e.sources.every((s) => MARKETING_SOURCE_TYPES.includes(s?.source_type) || publishedByVendor(e, s?.publisher));
 }
 
 // Enforce the marketing cap instead of rejecting: called before validation on
