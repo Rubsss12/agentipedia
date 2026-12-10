@@ -23463,7 +23463,7 @@
         "observed": 3,
         "locks": [],
         "basis_en": "Automated underwriting engine collects questionnaire answers, scores risk and issues automatic approvals in as little as two minutes, deciding 58% of eligible applications instantly; it executes and commits the decision.",
-        "basis_fr": "Moteur de souscription automatisé qui recueille le questionnaire, score le risque et émet des approbations automatiques en 2 minutes, décidant 58 % des dossiers éligibles instantanément; il exécute et engage la décision."
+        "basis_fr": "Moteur de souscription automatisé qui recueille le questionnaire, score le risque et émet des approbations automatiques en deux minutes à peine, décidant 58 % des dossiers éligibles instantanément; il exécute et engage la décision."
       },
       "confidence_reason_fr": "Organisation nommée et moteur nommé (MAUDE), avec des chiffres de 2025 confirmés par deux médias spécialisés.",
       "department_fr": "Souscription",
