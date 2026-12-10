@@ -1283,7 +1283,8 @@ document.documentElement.dataset.lang=l;document.documentElement.lang=l;}catch(e
       var claimed = MKT[o.source_type];
       return '<div class="o"><div><div class="metric">'+bi(esc(o.metric),esc(o.metric_fr||o.metric))+'</div><div class="value">'+bi(esc(o.value),esc(o.value_fr||o.value))+'</div></div>'+
         '<div style="text-align:right">'+stype(o.source_type)+'<div class="note">'+
-        (o.off_deployment?bi("measured on something other than this deployment","mesuré sur autre chose que ce déploiement")
+        (o.forecast?bi("a target or projection, not a measured result","un objectif ou une projection, pas un résultat mesuré")
+          :o.off_deployment?bi("measured on something other than this deployment","mesuré sur autre chose que ce déploiement")
           :claimed?bi("claimed, not independently confirmed","déclaré, non confirmé indépendamment")
           :bi("as reported by this source type","tel que rapporté par ce type de source"))+"</div></div></div>";
     }).join("") : '<p style="color:var(--text-muted);font-size:.9rem;margin:8px 0 0">'+

@@ -271,9 +271,18 @@ export default async function EntryPage({ params }: Props) {
                   <SourceTypeChip type={o.source_type} />
                   {/* The metric label already says what the figure measured;
                       this is the same statement where the reader is looking at
-                      the number, and it is the note the count acts on. */}
+                      the number, and it is the note the count acts on. A
+                      forecast had no branch here, so a target read exactly
+                      like a measurement: the count excluded it and the fiche
+                      never said so. It is the first branch because it is the
+                      strongest thing to know about a number. */}
                   <p className="mt-1 text-[0.7rem] text-muted">
-                    {o.off_deployment ? (
+                    {o.forecast ? (
+                      <Bi
+                        en="a target or projection, not a measured result"
+                        fr="un objectif ou une projection, pas un résultat mesuré"
+                      />
+                    ) : o.off_deployment ? (
                       <Bi
                         en="measured on something other than this deployment"
                         fr="mesuré sur autre chose que ce déploiement"

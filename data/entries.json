@@ -9484,7 +9484,8 @@
           "value": "5 million producers nationally",
           "source_type": "vendor_case_study",
           "metric_fr": "Portée potentielle annoncée",
-          "value_fr": "5 millions de producteurs à l'échelle nationale"
+          "value_fr": "5 millions de producteurs à l'échelle nationale",
+          "forecast": true
         }
       ],
       "sources": [
@@ -9592,7 +9593,8 @@
           "value": "up to 350,000",
           "source_type": "company_official",
           "metric_fr": "collaborateurs recevant Claude",
-          "value_fr": "jusqu'à 350 000"
+          "value_fr": "jusqu'à 350 000",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -23493,7 +23495,8 @@
           "value": "283 million Bonvoy members",
           "source_type": "press_release",
           "metric_fr": "déploiement prévu auprès des adhérents",
-          "value_fr": "283 millions de membres Bonvoy"
+          "value_fr": "283 millions de membres Bonvoy",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-08-27",
@@ -24023,7 +24026,8 @@
           "value": "10% of those orders",
           "source_type": "news_media",
           "metric_fr": "Commandes erronées que les balances permettront, selon le communiqué, de repérer et corriger avant qu'elles n'arrivent au client",
-          "value_fr": "10 % de ces commandes"
+          "value_fr": "10 % de ces commandes",
+          "forecast": true
         }
       ],
       "sources": [
@@ -24636,7 +24640,8 @@
           "value": "up to $1 billion",
           "source_type": "vendor_case_study",
           "metric_fr": "Valeur annoncée de la collaboration sur la plateforme agentique avec Google Cloud",
-          "value_fr": "jusqu'à 1 milliard de dollars"
+          "value_fr": "jusqu'à 1 milliard de dollars",
+          "off_deployment": true
         }
       ],
       "first_seen_date": "2026-11-23",
@@ -41001,7 +41006,8 @@
           "value": "up to 80%",
           "source_type": "news_media",
           "metric_fr": "Demandes clients que l'entreprise dit l'agent conçu pour traiter seul, une capacité annoncée plutôt qu'un résultat mesuré",
-          "value_fr": "jusqu'à 80 %"
+          "value_fr": "jusqu'à 80 %",
+          "forecast": true
         }
       ],
       "first_seen_date": "2026-07-10",
